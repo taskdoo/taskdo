@@ -1,0 +1,887 @@
+/**
+ * Edit these values before launching.
+ * Keep the property names unchanged.
+ */
+const SITE_CONFIG = {
+  BRAND_NAME: "TASKDO",
+  FAMILY_FORM_URL: "FAMILY_FORM_URL",
+  STUDENT_FORM_URL: "STUDENT_FORM_URL",
+  WHATSAPP_NUMBER: "+91 7470852682",
+  CONTACT_EMAIL: "contact@taskdo.in",
+};
+
+/**
+ * All English and Hindi copy lives here.
+ * Note: Hindi translations are drafts and need human review before launch.
+ */
+const TRANSLATIONS = {
+  en: {
+    // Metadata
+    meta_title: "{BRAND_NAME} — Coming soon",
+    meta_description:
+      "A planned service where college students (18+) help older parents in India with shopping, phones, companionship and hobbies. Coming soon.",
+    privacy_meta_title: "Privacy notice — {BRAND_NAME}",
+    privacy_meta_description:
+      "Plain-language draft privacy notice explaining what the {BRAND_NAME} waitlist form collects, where it is stored, and how to request deletion.",
+
+    // Shared header & nav
+    skip_to_main: "Skip to main content",
+    brand_home_aria: "{BRAND_NAME} home",
+    lang_group_aria: "Choose language",
+    theme_group_aria: "Choose theme",
+    theme_light: "Light",
+    theme_dark: "Dark",
+    theme_toggle_dark: "Switch to dark mode",
+    theme_toggle_light: "Switch to light mode",
+    theme_teal: "Teal",
+    theme_lavender: "Lavender",
+    nav_visit: "Example visit",
+    nav_help: "What we do",
+    nav_how: "How it works",
+    nav_safety: "Safety",
+    nav_faq: "FAQ",
+    nav_waitlist: "Join waitlist",
+    back_home: "Back to home",
+
+    // Hero
+    hero_eyebrow: "Coming soon in India",
+    hero_title: "A college student nearby, to help your parents.",
+    hero_subtext:
+      "Help with shopping, phones and company, by the hour or day. Coming soon.",
+    hero_btn_family: "For my parents",
+    hero_btn_student: "I'm a student",
+    hero_meta_1: "Students 18+ only",
+    hero_meta_2: "Non-medical, everyday help",
+    hero_meta_3: "Free waitlist",
+    hero_chip_top: "18+ College Students",
+    hero_chip_bottom: "No medical work",
+    hero_card_heading: "One visit, simplified",
+    hero_card_badge: "Example visit",
+    hero_mini_1_time: "10:00",
+    hero_mini_1_text: "Student arrives & family confirms",
+    hero_mini_2_time: "10:15",
+    hero_mini_2_text: "Shopping together nearby",
+    hero_mini_3_time: "11:45",
+    hero_mini_3_text: "Tea and a game of chess",
+    hero_mini_4_time: "12:00",
+    hero_mini_4_text: "Short update sent to family",
+
+    // Placeholder notices
+    config_notice_family:
+      "The family waitlist form link is not set yet. Replace FAMILY_FORM_URL in script.js.",
+    config_notice_student:
+      "The student waitlist form link is not set yet. Replace STUDENT_FORM_URL in script.js.",
+
+    // Activity photo showcase
+    gallery_badge: "Everyday moments",
+    gallery_title: "See what a visit looks like",
+    gallery_intro:
+      "Warm, calm, everyday help — from neighbourhood errands to learning a phone app or sharing a game of chess.",
+    gallery_note:
+      "Illustrative images showing the kinds of everyday, non-medical activities TASKDO plans to offer once launched.",
+    act_1_tag: "Shopping",
+    act_1_title: "Market & grocery errands",
+    act_1_alt:
+      "A smiling Indian college student helping an older Indian woman carry a cloth bag of fresh vegetables at a neighbourhood market.",
+    act_2_tag: "Tech help",
+    act_2_title: "Phone, app & video calls",
+    act_2_alt:
+      "A smiling Indian college student sitting beside an older Indian man on a sofa, showing him how to use his smartphone.",
+    act_3_tag: "Companionship",
+    act_3_title: "Morning walks & chats",
+    act_3_alt:
+      "A smiling Indian college student walking and chatting with an older Indian woman on a sunlit park path.",
+    act_4_tag: "Hobbies",
+    act_4_title: "Tea & a game of chess",
+    act_4_alt:
+      "An older Indian man and a young Indian college student laughing together over a wooden chess board with two cups of chai.",
+
+    // Split-door audience switcher
+    portal_badge: "Two worlds, one platform",
+    portal_title: "Built for both families and college students",
+    portal_intro:
+      "Switch below to see how {BRAND_NAME} is planned to work for your side before we launch.",
+    portal_tab_family: "For families & parents",
+    portal_tab_student: "For college students (18+)",
+    portal_family_title: "Reliable everyday company when you can't be there",
+    portal_family_desc:
+      "Book a nearby college student (18+) by the hour or day for shopping, tech help, conversation, and hobbies — with clear boundaries and no medical work.",
+    portal_family_p1: "Clear arrival and end-of-visit confirmation",
+    portal_family_p2: "Everyday help with groceries, phones, and apps",
+    portal_family_p3: "No handling of cash, cards, PINs, or OTPs",
+    portal_family_cta: "Join family waitlist",
+    portal_student_title: "Meaningful, flexible help near your campus",
+    portal_student_desc:
+      "Spend a couple of hours helping an older neighbour with errands, smartphones, or a game of chess — clear expectations and strictly non-medical.",
+    portal_student_p1: "Open to college students aged 18 or older in India",
+    portal_student_p2: "Flexible visits by the hour or day",
+    portal_student_p3: "Simple everyday tasks, no nursing or lifting",
+    portal_student_cta: "Join student waitlist",
+
+    // Timeline
+    timeline_label: "Example visit",
+    timeline_title: "A visit, hour by hour",
+    timeline_intro:
+      "Every visit is planned around what your parent wants to do that day. Here is one simple two-hour example.",
+    timeline_duration: "2-hour example · 5 clear stops",
+    timeline_1_time: "10:00",
+    timeline_1_title: "Student arrives and the family confirms",
+    timeline_1_desc:
+      "The student reaches home and the family confirms the visit has started.",
+    timeline_2_time: "10:15",
+    timeline_2_title: "Shopping together",
+    timeline_2_desc:
+      "A calm trip to the nearby market or grocery shop for everyday items.",
+    timeline_3_time: "11:15",
+    timeline_3_title: "Help with a phone or app",
+    timeline_3_desc:
+      "Sorting out messages, photos, video calls, or everyday phone settings together.",
+    timeline_4_time: "11:45",
+    timeline_4_title: "Tea and a game of chess",
+    timeline_4_desc:
+      "Unrushed time for conversation, tea, and a favourite hobby or board game.",
+    timeline_5_time: "12:00",
+    timeline_5_title: "Visit ends and the family gets a short note",
+    timeline_5_desc:
+      "Both sides close the visit, and the family receives a brief summary of what happened.",
+    timeline_footnote:
+      "This is only an example of how a visit could look. Actual timing and activities will depend on what your family asks for.",
+
+    // Help / Will not
+    scope_badge: "Clear boundaries",
+    scope_title: "What students will help with, and what they will not",
+    scope_intro:
+      "We want expectations to be clear and respectful for both families and students from day one.",
+    scope_yes_title: "What students will help with",
+    scope_yes_1: "Shopping and everyday errands nearby",
+    scope_yes_2: "Phone, app, and video call help",
+    scope_yes_3: "Companionship, walks, and friendly conversation",
+    scope_yes_4: "Hobbies, reading, chess, and games",
+    scope_no_title: "What students will not do",
+    scope_no_1: "No medical care, nursing, or injections",
+    scope_no_2: "No giving or managing medicines",
+    scope_no_3: "No bathing, lifting, or personal care",
+    scope_no_4: "No handling of cash, cards, PINs, or OTPs",
+
+    // How it will work
+    steps_badge: "Simple flow",
+    steps_title: "How it will work",
+    steps_intro:
+      "We are keeping the planned process simple for families and college students.",
+    step_1_title: "Register",
+    step_1_desc: "Share your basic details and interest on the waitlist form.",
+    step_2_title: "Get verified",
+    step_2_desc: "Before visits begin, participants will complete our planned checks.",
+    step_3_title: "Book",
+    step_3_desc: "Choose a time by the hour or day for the help your parent wants.",
+    step_4_title: "Confirm arrival",
+    step_4_desc: "Both the student and the family confirm when the visit starts.",
+    step_5_title: "Give feedback",
+    step_5_desc: "After the visit, share how it went so we can keep improving.",
+
+    // Planned safety measures
+    safety_label: "Planned, not live yet",
+    safety_title: "Planned safety measures",
+    safety_disclaimer:
+      "These features are planned and do not exist yet. No service can guarantee complete safety. We will clearly explain how each planned measure works before we launch.",
+    safety_tag: "Planned",
+    safety_1_title: "ID and college checks",
+    safety_1_desc: "Planned identity and college checks for participating students (18+) before visits.",
+    safety_2_title: "Two-sided check-in",
+    safety_2_desc: "Planned confirmation by both the student and the family at the start and end of a visit.",
+    safety_3_title: "SOS button",
+    safety_3_desc: "A planned SOS button to quickly alert contacts if help is needed during a visit.",
+    safety_4_title: "Family updates",
+    safety_4_desc: "Planned short updates so the family knows when a visit starts and finishes.",
+
+    // Coming soon
+    soon_badge: "On the roadmap",
+    soon_title: "Coming soon",
+    soon_intro:
+      "Other features we plan to build after our initial rollout:",
+    soon_1_title: "Family account",
+    soon_1_desc: "One simple place for adult children to manage bookings and notes for parents.",
+    soon_2_title: "Booking by phone or WhatsApp",
+    soon_2_desc: "An option to request visits without needing to use a full website or app.",
+    soon_3_title: "Hobby and skill sharing",
+    soon_3_desc: "Matching visits around shared interests like music, reading, gardening, or chess.",
+
+    // FAQ
+    faq_badge: "Questions",
+    faq_title: "Common questions",
+    faq_q1: "When will it start?",
+    faq_a1:
+      "We have not set a launch date yet. This page is only to share the idea and collect waitlist interest. We will contact people on the waitlist when we are ready to start.",
+    faq_q2: "Who can join?",
+    faq_a2:
+      "Adult children looking for help for their older parents, older parents themselves, and college students aged 18 or older in India.",
+    faq_q3: "What can't students do?",
+    faq_a3:
+      "Students will not do any medical or nursing work — no injections, medicines, bathing, or lifting. They also will not handle cash, bank cards, PINs, or OTPs.",
+    faq_q4: "Is there a cost to join the waitlist?",
+    faq_a4:
+      "No. Joining the waitlist is free and does not commit you to booking or working.",
+
+    // Closing CTA banner
+    cta_title: "Interested? Join the free waitlist.",
+    cta_subtext:
+      "Leave your interest today and we will reach out when {BRAND_NAME} is ready to launch.",
+
+    // Footer
+    footer_status:
+      "Not launched yet. Waitlist open for families and college students (18+) in India.",
+    footer_whatsapp_label: "Message us on WhatsApp",
+    footer_whatsapp_placeholder: "WhatsApp (WHATSAPP_NUMBER)",
+    footer_email_label: "Email us",
+    footer_privacy_note:
+      "This website does not use analytics or tracking cookies.",
+    footer_privacy_link: "Read our draft privacy notice",
+
+    // Privacy page
+    privacy_draft_banner:
+      "Draft — needs legal review before public launch. This text explains our planned waitlist practices in plain language.",
+    privacy_title: "Privacy notice",
+    privacy_intro:
+      "This notice explains what information the {BRAND_NAME} waitlist form collects, why we ask for it, where it is stored, and how you can ask us to delete it.",
+    privacy_s1_title: "What the waitlist form collects",
+    privacy_s1_intro: "When you choose to join the waitlist, the form asks for:",
+    privacy_s1_item1: "Your name",
+    privacy_s1_item2: "Your phone number",
+    privacy_s1_item3: "Your area or neighbourhood",
+    privacy_s1_item4: "Your interest (joining for a parent or as a student)",
+    privacy_s2_title: "Why we collect it",
+    privacy_s2_body:
+      "We collect these details only to understand where families and students are interested, and to contact you with updates when {BRAND_NAME} is ready to launch. We do not sell your information.",
+    privacy_s3_title: "Where it is stored",
+    privacy_s3_body:
+      "Waitlist responses are collected and stored in Google Forms. Google's own terms and privacy policies also apply to that storage. This website itself has no backend database, login, or payment system.",
+    privacy_s4_title: "Cookies and analytics",
+    privacy_s4_body:
+      "This website uses no analytics tools, advertising scripts, or tracking cookies. Your theme choice is saved in this browser's local storage. Switching between English and Hindi updates the page text and the link address (?lang=hi).",
+    privacy_s5_title: "How to ask for deletion",
+    privacy_s5_body:
+      "If you want us to delete the details you submitted on the waitlist form, please email us at {CONTACT_EMAIL} with the name and phone number you used so we can find and remove your entry.",
+    privacy_contact_heading: "Contact",
+    privacy_contact_body:
+      "For privacy questions or deletion requests, email {CONTACT_EMAIL}.",
+  },
+
+  hi: {
+    // Metadata
+    meta_title: "{BRAND_NAME} — जल्द आ रहा है",
+    meta_description:
+      "एक प्रस्तावित सेवा जहाँ कॉलेज छात्र (18+) भारत में बुज़ुर्ग माता-पिता की खरीदारी, फ़ोन, साथ और शौक में मदद करेंगे। जल्द आ रहा है।",
+    privacy_meta_title: "गोपनीयता सूचना — {BRAND_NAME}",
+    privacy_meta_description:
+      "{BRAND_NAME} वेटलिस्ट फ़ॉर्म क्या जानकारी लेता है, वह कहाँ सुरक्षित रखी जाती है, और उसे हटवाने का तरीका।",
+
+    // Shared header & nav
+    skip_to_main: "मुख्य सामग्री पर जाएँ",
+    brand_home_aria: "{BRAND_NAME} मुख्य पृष्ठ",
+    lang_group_aria: "भाषा चुनें",
+    theme_group_aria: "थीम चुनें",
+    theme_light: "हल्की",
+    theme_dark: "गहरी",
+    theme_toggle_dark: "डार्क मोड चालू करें",
+    theme_toggle_light: "लाइट मोड चालू करें",
+    theme_teal: "टील",
+    theme_lavender: "लैवेंडर",
+    nav_visit: "उदाहरण मुलाक़ात",
+    nav_help: "हम क्या करेंगे",
+    nav_how: "प्रक्रिया",
+    nav_safety: "सुरक्षा",
+    nav_faq: "सवाल",
+    nav_waitlist: "वेटलिस्ट से जुड़ें",
+    back_home: "मुख्य पृष्ठ पर वापस जाएँ",
+
+    // Hero
+    hero_eyebrow: "भारत में जल्द आ रहा है",
+    hero_title: "आपके माता-पिता की मदद के लिए, पास का एक कॉलेज छात्र।",
+    hero_subtext:
+      "खरीदारी, फ़ोन और साथ में मदद, घंटे या दिन के हिसाब से। जल्द आ रहा है।",
+    hero_btn_family: "मेरे माता-पिता के लिए",
+    hero_btn_student: "मैं एक छात्र हूँ",
+    hero_meta_1: "केवल 18+ छात्र",
+    hero_meta_2: "रोज़मर्रा की गैर-चिकित्सीय मदद",
+    hero_meta_3: "निःशुल्क वेटलिस्ट",
+    hero_chip_top: "18+ कॉलेज छात्र",
+    hero_chip_bottom: "कोई डॉक्टरी काम नहीं",
+    hero_card_heading: "एक मुलाक़ात की झलक",
+    hero_card_badge: "उदाहरण मुलाक़ात",
+    hero_mini_1_time: "10:00",
+    hero_mini_1_text: "छात्र पहुँचता है और परिवार पुष्टि करता है",
+    hero_mini_2_time: "10:15",
+    hero_mini_2_text: "पास में साथ खरीदारी",
+    hero_mini_3_time: "11:45",
+    hero_mini_3_text: "चाय और शतरंज का खेल",
+    hero_mini_4_time: "12:00",
+    hero_mini_4_text: "परिवार को छोटा अपडेट",
+
+    // Placeholder notices
+    config_notice_family:
+      "परिवार वेटलिस्ट फ़ॉर्म का लिंक अभी सेट नहीं है। कृपया script.js में FAMILY_FORM_URL बदलें।",
+    config_notice_student:
+      "छात्र वेटलिस्ट फ़ॉर्म का लिंक अभी सेट नहीं है। कृपया script.js में STUDENT_FORM_URL बदलें।",
+
+    // Activity photo showcase
+    gallery_badge: "रोज़मर्रा के पल",
+    gallery_title: "देखिए एक मुलाक़ात कैसी दिखती है",
+    gallery_intro:
+      "अपनापन, शांत साथ और रोज़मर्रा की मदद — बाज़ार के छोटे कामों से लेकर फ़ोन सीखने या शतरंज खेलने तक।",
+    gallery_note:
+      "ये उदाहरण चित्र हैं जो दिखाते हैं कि लॉन्च के बाद TASKDO किस तरह की गैर-चिकित्सीय मदद की योजना रखता है।",
+    act_1_tag: "खरीदारी",
+    act_1_title: "बाज़ार और किराना के काम",
+    act_1_alt:
+      "एक मुस्कुराता हुआ भारतीय कॉलेज छात्र मोहल्ले के बाज़ार में बुज़ुर्ग महिला को ताज़ी सब्ज़ियों से भरा थैला पकड़ने में मदद कर रहा है।",
+    act_2_tag: "फ़ोन मदद",
+    act_2_title: "फ़ोन, ऐप और वीडियो कॉल",
+    act_2_alt:
+      "एक मुस्कुराती हुई भारतीय कॉलेज छात्रा सोफ़े पर एक बुज़ुर्ग व्यक्ति के साथ बैठकर उन्हें स्मार्टफोन चलाना सिखा रही है।",
+    act_3_tag: "साथ और बातचीत",
+    act_3_title: "सुबह की सैर और गपशप",
+    act_3_alt:
+      "धूप से भरे पार्क के रास्ते पर एक कॉलेज छात्रा और एक बुज़ुर्ग महिला मुस्कुराते हुए साथ टहल और बातचीत कर रही हैं।",
+    act_4_tag: "शौक और खेल",
+    act_4_title: "चाय और शतरंज का खेल",
+    act_4_alt:
+      "एक बुज़ुर्ग व्यक्ति और एक कॉलेज छात्र मेज़ पर चाय के दो कप के साथ शतरंज खेलते हुए हँस रहे हैं।",
+
+    // Split-door audience switcher
+    portal_badge: "दो पक्ष, एक मंच",
+    portal_title: "परिवारों और कॉलेज छात्रों, दोनों के लिए",
+    portal_intro:
+      "लॉन्च से पहले देखने के लिए नीचे चुनें कि {BRAND_NAME} आपके लिए कैसे काम करने की योजना रखता है।",
+    portal_tab_family: "परिवारों और माता-पिता के लिए",
+    portal_tab_student: "कॉलेज छात्रों (18+) के लिए",
+    portal_family_title: "जब आप पास न हों, तब रोज़मर्रा का भरोसेमंद साथ",
+    portal_family_desc:
+      "खरीदारी, फ़ोन मदद, बातचीत और शौक के लिए घंटे या दिन के हिसाब से पास के कॉलेज छात्र (18+) को बुलाएँ — स्पष्ट सीमाओं के साथ और बिना किसी डॉक्टरी काम के।",
+    portal_family_p1: "मुलाक़ात शुरू और समाप्त होने की स्पष्ट पुष्टि",
+    portal_family_p2: "किराना, फ़ोन और ऐप से जुड़े रोज़मर्रा के कामों में मदद",
+    portal_family_p3: "नकद, कार्ड, PIN या OTP को छूना या सँभालना नहीं",
+    portal_family_cta: "परिवार वेटलिस्ट से जुड़ें",
+    portal_student_title: "अपने कैंपस के पास सार्थक और लचीली मदद",
+    portal_student_desc:
+      "कुछ घंटे किसी बुज़ुर्ग पड़ोसी के साथ खरीदारी, स्मार्टफोन समझने या शतरंज खेलने में बिताएँ — साफ़ उम्मीदें और पूरी तरह गैर-चिकित्सीय।",
+    portal_student_p1: "भारत में 18 वर्ष या अधिक उम्र के कॉलेज छात्रों के लिए",
+    portal_student_p2: "घंटे या दिन के हिसाब से लचीला समय",
+    portal_student_p3: "सरल रोज़मर्रा के काम, कोई नर्सिंग या उठाना नहीं",
+    portal_student_cta: "छात्र वेटलिस्ट से जुड़ें",
+
+    // Timeline
+    timeline_label: "उदाहरण मुलाक़ात",
+    timeline_title: "एक मुलाक़ात, घंटे के हिसाब से",
+    timeline_intro:
+      "हर मुलाक़ात इस बात पर आधारित होगी कि उस दिन आपके माता-पिता क्या करना चाहते हैं। यहाँ दो घंटे का एक सरल उदाहरण है।",
+    timeline_duration: "2 घंटे का उदाहरण · 5 स्पष्ट चरण",
+    timeline_1_time: "10:00",
+    timeline_1_title: "छात्र पहुँचता है और परिवार पुष्टि करता है",
+    timeline_1_desc:
+      "छात्र घर पहुँचता है और परिवार मुलाक़ात शुरू होने की पुष्टि करता है।",
+    timeline_2_time: "10:15",
+    timeline_2_title: "साथ में खरीदारी",
+    timeline_2_desc:
+      "रोज़मर्रा की चीज़ों के लिए पास के बाज़ार या किराना दुकान तक आराम से जाना।",
+    timeline_3_time: "11:15",
+    timeline_3_title: "फ़ोन या ऐप में मदद",
+    timeline_3_desc:
+      "मैसेज, फ़ोटो, वीडियो कॉल या फ़ोन की रोज़मर्रा की सेटिंग साथ मिलकर समझना।",
+    timeline_4_time: "11:45",
+    timeline_4_title: "चाय और शतरंज का खेल",
+    timeline_4_desc:
+      "बिना जल्दबाज़ी के बातचीत, चाय और पसंद के शौक या बोर्ड गेम के लिए समय।",
+    timeline_5_time: "12:00",
+    timeline_5_title: "मुलाक़ात समाप्त और परिवार को छोटा नोट",
+    timeline_5_desc:
+      "दोनों पक्ष मुलाक़ात समाप्त करते हैं और परिवार को मुलाक़ात का संक्षिप्त विवरण मिलता है।",
+    timeline_footnote:
+      "यह केवल एक उदाहरण है। असली समय और गतिविधियाँ इस बात पर निर्भर करेंगी कि आपका परिवार क्या चाहता है।",
+
+    // Help / Will not
+    scope_badge: "स्पष्ट सीमाएँ",
+    scope_title: "छात्र किन कामों में मदद करेंगे, और किनमें नहीं",
+    scope_intro:
+      "हम चाहते हैं कि पहले ही दिन से परिवारों और छात्रों, दोनों के लिए उम्मीदें साफ़ रहें।",
+    scope_yes_title: "छात्र इन कामों में मदद करेंगे",
+    scope_yes_1: "खरीदारी और पास के रोज़मर्रा के छोटे काम",
+    scope_yes_2: "फ़ोन, ऐप और वीडियो कॉल में मदद",
+    scope_yes_3: "साथ, टहलना और दोस्ताना बातचीत",
+    scope_yes_4: "शौक, किताब पढ़ना, शतरंज और खेल",
+    scope_no_title: "छात्र ये काम नहीं करेंगे",
+    scope_no_1: "कोई डॉक्टरी देखभाल, नर्सिंग या इंजेक्शन नहीं",
+    scope_no_2: "दवाइयाँ देना या उनकी ज़िम्मेदारी लेना नहीं",
+    scope_no_3: "नहलाना, उठाना या व्यक्तिगत देखभाल नहीं",
+    scope_no_4: "नकद, कार्ड, PIN या OTP को छूना या सँभालना नहीं",
+
+    // How it will work
+    steps_badge: "सरल प्रक्रिया",
+    steps_title: "यह कैसे काम करेगा",
+    steps_intro:
+      "हम परिवारों और कॉलेज छात्रों के लिए इस प्रस्तावित प्रक्रिया को सरल रख रहे हैं।",
+    step_1_title: "पंजीकरण करें",
+    step_1_desc: "वेटलिस्ट फ़ॉर्म पर अपनी बुनियादी जानकारी और रुचि साझा करें।",
+    step_2_title: "सत्यापन हो",
+    step_2_desc: "मुलाक़ातें शुरू होने से पहले प्रतिभागी हमारी प्रस्तावित जाँच पूरी करेंगे।",
+    step_3_title: "बुक करें",
+    step_3_desc: "आपके माता-पिता को जिस मदद की ज़रूरत हो, उसके लिए घंटे या दिन के हिसाब से समय चुनें।",
+    step_4_title: "आने की पुष्टि करें",
+    step_4_desc: "मुलाक़ात शुरू होते समय छात्र और परिवार दोनों पुष्टि करते हैं।",
+    step_5_title: "फ़ीडबैक दें",
+    step_5_desc: "मुलाक़ात के बाद अपना अनुभव बताएँ ताकि हम सेवा बेहतर बना सकें।",
+
+    // Planned safety measures
+    safety_label: "प्रस्तावित, अभी चालू नहीं",
+    safety_title: "प्रस्तावित सुरक्षा उपाय",
+    safety_disclaimer:
+      "ये सभी सुविधाएँ अभी योजना में हैं और चालू नहीं हैं। कोई भी सेवा पूरी सुरक्षा की गारंटी नहीं दे सकती। लॉन्च से पहले हम हर प्रस्तावित उपाय की जानकारी स्पष्ट रूप से साझा करेंगे।",
+    safety_tag: "प्रस्तावित",
+    safety_1_title: "पहचान और कॉलेज जाँच",
+    safety_1_desc: "मुलाक़ातों से पहले भाग लेने वाले छात्रों (18+) की प्रस्तावित पहचान और कॉलेज जाँच।",
+    safety_2_title: "दो-तरफ़ा चेक-इन",
+    safety_2_desc: "मुलाक़ात शुरू और समाप्त होने पर छात्र और परिवार दोनों की प्रस्तावित पुष्टि।",
+    safety_3_title: "SOS बटन",
+    safety_3_desc: "यदि मुलाक़ात के दौरान मदद की ज़रूरत हो, तो संपर्कों को सूचित करने के लिए प्रस्तावित SOS बटन।",
+    safety_4_title: "परिवार को अपडेट",
+    safety_4_desc: "परिवार को यह बताने के लिए प्रस्तावित छोटे अपडेट कि मुलाक़ात कब शुरू और समाप्त हुई।",
+
+    // Coming soon
+    soon_badge: "आने वाली सुविधाएँ",
+    soon_title: "जल्द आ रहा है",
+    soon_intro:
+      "शुरुआत के बाद हम ये अतिरिक्त सुविधाएँ बनाने की योजना बना रहे हैं:",
+    soon_1_title: "परिवार खाता",
+    soon_1_desc: "माता-पिता की बुकिंग और नोट्स देखने के लिए एक सरल जगह।",
+    soon_2_title: "फ़ोन या WhatsApp से बुकिंग",
+    soon_2_desc: "पूरी वेबसाइट या ऐप के बिना मुलाक़ात का अनुरोध करने का विकल्प।",
+    soon_3_title: "शौक और कौशल साझा करना",
+    soon_3_desc: "संगीत, पढ़ना, बाग़वानी या शतरंज जैसी साझा रुचियों के आधार पर मिलान।",
+
+    // FAQ
+    faq_badge: "सवाल-जवाब",
+    faq_title: "आम सवाल",
+    faq_q1: "यह कब शुरू होगा?",
+    faq_a1:
+      "हमने अभी लॉन्च की कोई तारीख़ तय नहीं की है। यह पेज सिर्फ़ विचार साझा करने और वेटलिस्ट रुचि इकट्ठा करने के लिए है। शुरू होने के लिए तैयार होने पर हम वेटलिस्ट में शामिल लोगों से संपर्क करेंगे।",
+    faq_q2: "कौन जुड़ सकता है?",
+    faq_a2:
+      "वे वयस्क बच्चे जो अपने बुज़ुर्ग माता-पिता के लिए मदद चाहते हैं, स्वयं बुज़ुर्ग माता-पिता, और भारत में 18 वर्ष या उससे अधिक उम्र के कॉलेज छात्र।",
+    faq_q3: "छात्र क्या नहीं कर सकते?",
+    faq_a3:
+      "छात्र कोई भी डॉक्टरी या नर्सिंग काम नहीं करेंगे — न इंजेक्शन, न दवाइयाँ, न नहलाना या उठाना। वे नकद, बैंक कार्ड, PIN या OTP भी नहीं सँभालेंगे।",
+    faq_q4: "क्या वेटलिस्ट में जुड़ने का कोई शुल्क है?",
+    faq_a4:
+      "नहीं। वेटलिस्ट में जुड़ना निःशुल्क है और इससे आप किसी बुकिंग या काम के लिए बाध्य नहीं होते।",
+
+    // Closing CTA banner
+    cta_title: "दिलचस्पी है? निःशुल्क वेटलिस्ट से जुड़ें।",
+    cta_subtext:
+      "आज ही अपनी रुचि दर्ज करें — {BRAND_NAME} लॉन्च के लिए तैयार होने पर हम आपसे संपर्क करेंगे।",
+
+    // Footer
+    footer_status:
+      "अभी लॉन्च नहीं हुआ है। भारत में परिवारों और कॉलेज छात्रों (18+) के लिए वेटलिस्ट खुली है।",
+    footer_whatsapp_label: "WhatsApp पर संदेश भेजें",
+    footer_whatsapp_placeholder: "WhatsApp (WHATSAPP_NUMBER)",
+    footer_email_label: "हमें ईमेल करें",
+    footer_privacy_note:
+      "यह वेबसाइट किसी एनालिटिक्स या ट्रैकिंग कुकी का उपयोग नहीं करती।",
+    footer_privacy_link: "हमारी ड्राफ्ट गोपनीयता सूचना पढ़ें",
+
+    // Privacy page
+    privacy_draft_banner:
+      "ड्राफ्ट — सार्वजनिक लॉन्च से पहले क़ानूनी समीक्षा ज़रूरी है। यह पाठ हमारी प्रस्तावित वेटलिस्ट प्रक्रिया को सरल भाषा में बताता है।",
+    privacy_title: "गोपनीयता सूचना",
+    privacy_intro:
+      "यह सूचना बताती है कि {BRAND_NAME} वेटलिस्ट फ़ॉर्म क्या जानकारी लेता है, हम यह क्यों माँगते हैं, यह कहाँ सुरक्षित रखी जाती है, और आप इसे हटवाने का अनुरोध कैसे कर सकते हैं।",
+    privacy_s1_title: "वेटलिस्ट फ़ॉर्म क्या जानकारी लेता है",
+    privacy_s1_intro: "वेटलिस्ट में जुड़ने पर फ़ॉर्म ये जानकारियाँ माँगता है:",
+    privacy_s1_item1: "आपका नाम",
+    privacy_s1_item2: "आपका फ़ोन नंबर",
+    privacy_s1_item3: "आपका इलाका या मोहल्ला",
+    privacy_s1_item4: "आपकी रुचि (माता-पिता के लिए या एक छात्र के रूप में)",
+    privacy_s2_title: "हम यह जानकारी क्यों लेते हैं",
+    privacy_s2_body:
+      "हम यह जानकारी केवल यह समझने के लिए लेते हैं कि किन इलाकों में परिवारों और छात्रों की रुचि है, और {BRAND_NAME} लॉन्च के लिए तैयार होने पर आपसे संपर्क करने के लिए। हम आपकी जानकारी नहीं बेचते।",
+    privacy_s3_title: "यह कहाँ सुरक्षित रखी जाती है",
+    privacy_s3_body:
+      "वेटलिस्ट के उत्तर Google Forms में लिए और सुरक्षित रखे जाते हैं। उस स्टोरेज पर Google की अपनी शर्तें और गोपनीयता नीति भी लागू होती हैं। इस वेबसाइट का अपना कोई डेटाबेस, लॉगिन या भुगतान सिस्टम नहीं है।",
+    privacy_s4_title: "कुकी और एनालिटिक्स",
+    privacy_s4_body:
+      "यह वेबसाइट एनालिटिक्स टूल, विज्ञापन स्क्रिप्ट या ट्रैकिंग कुकी का उपयोग नहीं करती। चुनी गई थीम इस ब्राउज़र के लोकल स्टोरेज में सेव होती है। अंग्रेज़ी और हिन्दी बदलने से पेज का पाठ और लिंक का पता (?lang=hi) बदलता है।",
+    privacy_s5_title: "जानकारी हटवाने का अनुरोध कैसे करें",
+    privacy_s5_body:
+      "यदि आप चाहते हैं कि हम वेटलिस्ट फ़ॉर्म में दी गई आपकी जानकारी हटा दें, तो कृपया {CONTACT_EMAIL} पर ईमेल करें और वह नाम व फ़ोन नंबर लिखें जो आपने फ़ॉर्म में दिया था।",
+    privacy_contact_heading: "संपर्क",
+    privacy_contact_body:
+      "गोपनीयता से जुड़े सवाल या जानकारी हटवाने के अनुरोध के लिए {CONTACT_EMAIL} पर ईमेल करें।",
+  },
+};
+
+let currentLang = "en";
+const THEME_STORAGE_KEY = "taskdo-theme";
+const VALID_THEMES = ["light", "dark", "teal", "lavender"];
+
+function getInitialTheme() {
+  try {
+    const theme = window.localStorage.getItem(THEME_STORAGE_KEY);
+    if (VALID_THEMES.includes(theme)) return theme;
+  } catch (_err) {
+    // Continue with the default theme when storage is unavailable.
+  }
+  return "light";
+}
+
+function applyTheme(theme, persist = false) {
+  const selectedTheme = VALID_THEMES.includes(theme) ? theme : "light";
+  document.documentElement.dataset.theme = selectedTheme;
+
+  document.querySelectorAll("[data-theme-select]").forEach((select) => {
+    select.value = selectedTheme;
+  });
+
+  const isDark = selectedTheme === "dark";
+  const toggleLabel = TRANSLATIONS[currentLang][isDark ? "theme_toggle_light" : "theme_toggle_dark"];
+  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+    button.setAttribute("aria-label", toggleLabel);
+    button.setAttribute("aria-pressed", isDark ? "true" : "false");
+    button.setAttribute("title", toggleLabel);
+  });
+
+  if (persist) {
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, selectedTheme);
+    } catch (_err) {
+      // The selected theme still applies for this page when storage is unavailable.
+    }
+  }
+}
+
+function isConfiguredUrl(value) {
+  return typeof value === "string" && /^https?:\/\//i.test(value.trim());
+}
+
+function isConfiguredEmail(value) {
+  return (
+    typeof value === "string" &&
+    value.trim() !== "" &&
+    value.trim() !== "CONTACT_EMAIL" &&
+    value.includes("@")
+  );
+}
+
+function isConfiguredPhone(value) {
+  if (typeof value !== "string") return false;
+  const digits = value.replace(/\D/g, "");
+  return digits.length >= 8;
+}
+
+function formatText(template) {
+  const emailDisplay = SITE_CONFIG.CONTACT_EMAIL || "CONTACT_EMAIL";
+  const brandDisplay = SITE_CONFIG.BRAND_NAME || "TASKDO";
+  return template
+    .replaceAll("{BRAND_NAME}", brandDisplay)
+    .replaceAll("{CONTACT_EMAIL}", emailDisplay);
+}
+
+function getInitialLanguage() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const paramLang = params.get("lang");
+    if (paramLang === "hi" || paramLang === "en") return paramLang;
+  } catch (_err) {
+    // Default to English
+  }
+  return "en";
+}
+
+function showConfigNotice(messageKey) {
+  const notice = document.getElementById("config-notice");
+  if (!notice) return;
+  const dict = TRANSLATIONS[currentLang];
+  notice.textContent = dict[messageKey] || "";
+  notice.hidden = false;
+  notice.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function hideConfigNotice() {
+  const notice = document.getElementById("config-notice");
+  if (!notice) return;
+  notice.textContent = "";
+  notice.hidden = true;
+}
+
+function wireWaitlistButtons(selector, urlValue, noticeKey) {
+  const configured = isConfiguredUrl(urlValue);
+  document.querySelectorAll(selector).forEach((btn) => {
+    if (configured) {
+      btn.setAttribute("href", urlValue.trim());
+      btn.setAttribute("target", "_blank");
+      btn.setAttribute("rel", "noopener noreferrer");
+      btn.dataset.placeholder = "false";
+    } else {
+      btn.setAttribute("href", "#waitlist");
+      btn.removeAttribute("target");
+      btn.removeAttribute("rel");
+      btn.dataset.placeholder = "true";
+    }
+    btn.dataset.noticeKey = noticeKey;
+  });
+}
+
+function applyConfigLinks() {
+  const dict = TRANSLATIONS[currentLang];
+
+  document.querySelectorAll("[data-config='brand']").forEach((el) => {
+    el.textContent = SITE_CONFIG.BRAND_NAME || "TASKDO";
+  });
+
+  wireWaitlistButtons("[data-waitlist='family']", SITE_CONFIG.FAMILY_FORM_URL, "config_notice_family");
+  wireWaitlistButtons("[data-waitlist='student']", SITE_CONFIG.STUDENT_FORM_URL, "config_notice_student");
+
+  const whatsappLink = document.getElementById("link-whatsapp");
+  if (whatsappLink) {
+    if (isConfiguredPhone(SITE_CONFIG.WHATSAPP_NUMBER)) {
+      const digits = SITE_CONFIG.WHATSAPP_NUMBER.replace(/\D/g, "");
+      whatsappLink.setAttribute("href", `https://wa.me/${digits}`);
+      whatsappLink.setAttribute("target", "_blank");
+      whatsappLink.setAttribute("rel", "noopener noreferrer");
+      whatsappLink.textContent = `${dict.footer_whatsapp_label} (${SITE_CONFIG.WHATSAPP_NUMBER.trim()})`;
+    } else {
+      whatsappLink.setAttribute("href", "#contact");
+      whatsappLink.removeAttribute("target");
+      whatsappLink.removeAttribute("rel");
+      whatsappLink.textContent = dict.footer_whatsapp_placeholder;
+    }
+  }
+
+  document.querySelectorAll("[data-config-link='email']").forEach((link) => {
+    if (isConfiguredEmail(SITE_CONFIG.CONTACT_EMAIL)) {
+      const email = SITE_CONFIG.CONTACT_EMAIL.trim();
+      link.setAttribute(
+        "href",
+        `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`
+      );
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+      link.textContent = email;
+    } else {
+      link.setAttribute("href", "#contact");
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      link.textContent = `${dict.footer_email_label} (CONTACT_EMAIL)`;
+    }
+  });
+}
+
+function updateCrossPageLinks(lang) {
+  const suffix = lang === "hi" ? "?lang=hi" : "";
+  document.querySelectorAll("[data-page-link]").forEach((link) => {
+    const target = link.getAttribute("data-page-link");
+    const hash = link.getAttribute("data-page-hash") || "";
+    if (target) link.setAttribute("href", `${target}${suffix}${hash}`);
+  });
+}
+
+function applyLanguage(lang) {
+  currentLang = lang === "hi" ? "hi" : "en";
+  const dict = TRANSLATIONS[currentLang];
+  const isPrivacyPage = document.body.dataset.page === "privacy";
+
+  document.documentElement.lang = currentLang;
+
+  const titleKey = isPrivacyPage ? "privacy_meta_title" : "meta_title";
+  const descKey = isPrivacyPage ? "privacy_meta_description" : "meta_description";
+  document.title = formatText(dict[titleKey]);
+
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute("content", formatText(dict[descKey]));
+
+  const ogTitle = document.querySelector('meta[property="og:title"]');
+  if (ogTitle) ogTitle.setAttribute("content", formatText(dict[titleKey]));
+
+  const ogDesc = document.querySelector('meta[property="og:description"]');
+  if (ogDesc) ogDesc.setAttribute("content", formatText(dict[descKey]));
+
+  const ogLocale = document.querySelector('meta[property="og:locale"]');
+  if (ogLocale) ogLocale.setAttribute("content", currentLang === "hi" ? "hi_IN" : "en_IN");
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (key && dict[key] !== undefined) el.textContent = formatText(dict[key]);
+  });
+
+  document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-aria");
+    if (key && dict[key] !== undefined) el.setAttribute("aria-label", formatText(dict[key]));
+  });
+
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-alt");
+    if (key && dict[key] !== undefined) el.setAttribute("alt", formatText(dict[key]));
+  });
+
+  const selectedTheme = document.documentElement.dataset.theme || "light";
+  const isDark = selectedTheme === "dark";
+  const toggleLabel = dict[isDark ? "theme_toggle_light" : "theme_toggle_dark"];
+  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+    button.setAttribute("aria-label", toggleLabel);
+    button.setAttribute("aria-pressed", isDark ? "true" : "false");
+    button.setAttribute("title", toggleLabel);
+  });
+
+  document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === currentLang ? "true" : "false");
+  });
+
+  applyConfigLinks();
+  updateCrossPageLinks(currentLang);
+  hideConfigNotice();
+}
+
+function updateUrlLanguageParam(lang) {
+  try {
+    const url = new URL(window.location.href);
+    if (lang === "hi") {
+      url.searchParams.set("lang", "hi");
+    } else {
+      url.searchParams.delete("lang");
+    }
+    window.history.replaceState({}, "", url.toString());
+  } catch (_err) {
+    // Ignore on restricted origins
+  }
+}
+
+function initScrollEffects() {
+  const progressBar = document.getElementById("scroll-progress");
+  const timelineWrap = document.getElementById("timeline-wrap");
+  const timelineFill = document.getElementById("timeline-rail-fill");
+
+  function onScroll() {
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    if (progressBar && docHeight > 0) {
+      const pct = Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100));
+      progressBar.style.width = `${pct.toFixed(2)}%`;
+    }
+
+    if (timelineWrap && timelineFill) {
+      const rect = timelineWrap.getBoundingClientRect();
+      const triggerPoint = window.innerHeight * 0.65;
+      const raw = (triggerPoint - rect.top) / rect.height;
+      const pct = Math.min(100, Math.max(0, raw * 100));
+      timelineFill.style.height = `${pct.toFixed(1)}%`;
+    }
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
+  onScroll();
+}
+
+function initRevealAnimations() {
+  const targets = document.querySelectorAll("[data-reveal]");
+  if (!targets.length) return;
+
+  const prefersReduced =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  if (prefersReduced || !("IntersectionObserver" in window)) {
+    targets.forEach((el) => el.classList.add("is-visible"));
+    return;
+  }
+
+  document.documentElement.classList.add("js-ready");
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  targets.forEach((el) => observer.observe(el));
+}
+
+function initPortalTabs() {
+  const tabs = [...document.querySelectorAll(".portal-tab[role='tab']")];
+  if (!tabs.length) return;
+
+  function activate(tab) {
+    const targetId = tab.getAttribute("aria-controls");
+    tabs.forEach((t) => {
+      const selected = t === tab;
+      t.setAttribute("aria-selected", selected ? "true" : "false");
+      t.tabIndex = selected ? 0 : -1;
+      const panelId = t.getAttribute("aria-controls");
+      const panel = panelId ? document.getElementById(panelId) : null;
+      if (panel) panel.hidden = !selected;
+    });
+    const activePanel = targetId ? document.getElementById(targetId) : null;
+    if (activePanel) {
+      // Restart panel fade smoothly when toggled
+      activePanel.style.animation = "none";
+      void activePanel.offsetWidth;
+      activePanel.style.animation = "";
+    }
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activate(tab));
+    tab.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+        event.preventDefault();
+        const dir = event.key === "ArrowRight" ? 1 : -1;
+        const next = tabs[(index + dir + tabs.length) % tabs.length];
+        activate(next);
+        next.focus();
+      }
+    });
+  });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  applyTheme(getInitialTheme());
+  applyLanguage(getInitialLanguage());
+
+  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const isDark = document.documentElement.dataset.theme === "dark";
+      applyTheme(isDark ? "light" : "dark", true);
+    });
+  });
+
+  document.querySelectorAll("[data-theme-select]").forEach((select) => {
+    select.addEventListener("change", () => {
+      if (select.value) applyTheme(select.value, true);
+    });
+  });
+
+  document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const selected = btn.getAttribute("data-lang");
+      if (selected && selected !== currentLang) {
+        applyLanguage(selected);
+        updateUrlLanguageParam(selected);
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-waitlist]").forEach((btn) => {
+    btn.addEventListener("click", (event) => {
+      if (btn.dataset.placeholder === "true") {
+        event.preventDefault();
+        showConfigNotice(btn.dataset.noticeKey || "config_notice_family");
+      }
+    });
+  });
+
+  initPortalTabs();
+  initScrollEffects();
+  initRevealAnimations();
+});
