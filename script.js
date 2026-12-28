@@ -23,6 +23,12 @@ const TRANSLATIONS = {
     privacy_meta_title: "Privacy notice — {BRAND_NAME}",
     privacy_meta_description:
       "Plain-language draft privacy notice explaining what the {BRAND_NAME} waitlist form collects, where it is stored, and how to request deletion.",
+    students_meta_title: "For students (18+) — {BRAND_NAME}",
+    students_meta_description:
+      "Explore how college students aged 18+ in India can share their time, skills and company with people and families nearby through {BRAND_NAME}. Coming soon.",
+    work_meta_title: "Work with us — {BRAND_NAME}",
+    work_meta_description:
+      "Partner or collaborate with {BRAND_NAME} as a college club, housing society, community group, local business, or volunteer builder. Coming soon in India.",
 
     // Shared header & nav
     skip_to_main: "Skip to main content",
@@ -39,23 +45,33 @@ const TRANSLATIONS = {
     nav_how: "How it works",
     nav_safety: "Safety",
     nav_faq: "FAQ",
+    nav_students: "For students",
+    nav_partners: "Partners",
+    nav_work: "Work with us",
+    nav_home: "Home",
     nav_waitlist: "Join waitlist",
     back_home: "Back to home",
 
     // Hero
     hero_eyebrow: "Coming soon in India",
-    hero_title: "Everyday help for women, men and children — from 18+ college students.",
+    hero_title: "Everyday help,",
+    hero_title_accent: "closer to home.",
     hero_subtext:
-      "A helping hand with daily tasks, learning and companionship for anyone who needs it. Coming soon.",
-    hero_btn_family: "For someone who needs help",
-    hero_btn_student: "I'm a student",
-    hero_meta_1: "Students 18+ only",
-    hero_meta_2: "Non-medical, everyday help",
+      "Trusted, everyday assistance from verified college students (18+) for families, elders and individuals.",
+    hero_btn_family: "Find Help",
+    hero_btn_family_sub: "For you or your family",
+    hero_btn_student: "Join as Student",
+    hero_btn_student_sub: "Offer your support",
+    hero_meta_1: "Students 18+",
+    hero_meta_2: "Everyday help",
     hero_meta_3: "Free waitlist",
-    hero_chip_top: "18+ College Students",
-    hero_chip_bottom: "No medical work",
-    hero_card_heading: "One visit, simplified",
-    hero_card_badge: "Example visit",
+    hero_chip_top: "For Families & Elders",
+    hero_chip_top_desc: "Get help with daily tasks",
+    hero_chip_student: "For Students",
+    hero_chip_student_desc: "Share your time & skills",
+    hero_chip_bottom: "Verified 18+ students",
+    hero_card_heading: "Example visit",
+    hero_card_badge: "2 hours",
     hero_mini_1_time: "10:00",
     hero_mini_1_text: "Student arrives & family confirms",
     hero_mini_2_time: "10:15",
@@ -77,7 +93,7 @@ const TRANSLATIONS = {
     gallery_intro:
       "Warm, calm, everyday help — from neighbourhood errands to learning a phone app or sharing a game of chess.",
     gallery_note:
-      "Illustrative images showing the kinds of everyday, non-medical activities TASKDO plans to offer once launched.",
+      "Illustrative images showing the kinds of everyday activities TASKDO plans to offer once launched.",
     act_1_tag: "Shopping",
     act_1_title: "Market & grocery errands",
     act_1_alt:
@@ -120,7 +136,7 @@ const TRANSLATIONS = {
     services_badge: "Planned services",
     services_title: "Practical help, shaped around your needs",
     services_intro:
-      "TASKDO plans to connect people and families with friendly, non-medical support from college students aged 18+.",
+      "TASKDO plans to connect people and families with friendly, everyday support from college students aged 18+.",
     service_1_title: "Shopping & local errands",
     service_1_desc:
       "Make a grocery run, pick up everyday essentials, or get help with nearby errands.",
@@ -138,7 +154,7 @@ const TRANSLATIONS = {
       "Share a book, play chess or board games, make art, or spend time on a favourite hobby.",
     service_6_title: "Flexible family support",
     service_6_desc:
-      "Choose a visit length and everyday task that suits your household, with clear non-medical boundaries.",
+      "Choose a visit length and everyday task that suits your household, with clear expectations.",
 
     // Split-door audience switcher
     portal_badge: "Two worlds, one platform",
@@ -149,14 +165,14 @@ const TRANSLATIONS = {
     portal_tab_student: "For college students (18+)",
     portal_family_title: "Everyday help for the people who matter to you",
     portal_family_desc:
-      "Arrange a nearby college student (18+) by the hour or day for a woman, man, child or family member who could use help with daily tasks, learning or companionship. Visits are non-medical; a parent or guardian should be involved for children.",
+      "Arrange a nearby college student (18+) by the hour or day for a woman, man, child or family member who could use help with daily tasks, learning or companionship. A parent or guardian should be involved for children.",
     portal_family_p1: "Clear arrival and end-of-visit confirmation",
     portal_family_p2: "Everyday help with groceries, phones, and apps",
     portal_family_p3: "No handling of cash, cards, PINs, or OTPs",
     portal_family_cta: "Join the help waitlist",
     portal_student_title: "Meaningful, flexible help near your campus",
     portal_student_desc:
-      "Spend a couple of hours helping people in your community — women, men or children — with everyday tasks, learning or a shared hobby. Visits are strictly non-medical.",
+      "Spend a couple of hours helping people in your community — women, men or children — with everyday tasks, learning or a shared hobby, with clear expectations for every visit.",
     portal_student_p1: "Open to college students aged 18 or older in India",
     portal_student_p2: "Flexible visits by the hour or day",
     portal_student_p3: "Simple everyday tasks, no nursing or lifting",
@@ -238,6 +254,160 @@ const TRANSLATIONS = {
     safety_4_title: "Family updates",
     safety_4_desc: "Planned short updates so the family knows when a visit starts and finishes.",
 
+    // Partners section (index.html)
+    partners_badge: "Future partners",
+    partners_title: "Growing with our community",
+    partners_intro:
+      "We are opening early conversations with colleges, neighbourhood groups and friendly local spaces across India who want to shape {BRAND_NAME} with us.",
+    partner_1_title: "Colleges & campuses",
+    partner_1_desc:
+      "Student cells, NSS clubs and campus societies helping 18+ students connect with meaningful local visits.",
+    partner_2_title: "Housing societies & RWAs",
+    partner_2_desc:
+      "Resident committees introducing warm, dependable everyday help to families right in their neighbourhood.",
+    partner_3_title: "Senior & hobby clubs",
+    partner_3_desc:
+      "Morning walk circles, reading groups and community clubs where friendly conversations already happen.",
+    partner_4_title: "Local shops & spaces",
+    partner_4_desc:
+      "Bookstores, cafés, markets and welcoming neighbourhood hubs that love bringing generations together.",
+    partners_slots_title: "Founding partner spots are open",
+    partners_slots_sub: "No logos yet — we're just getting started. Say hello to be among the first.",
+    partner_slot_1: "Your college here",
+    partner_slot_2: "Your society here",
+    partner_slot_3: "Your club here",
+    partner_slot_4: "Your community here",
+    partners_cta_work: "Work with us",
+    partners_cta_students: "Explore student page",
+
+    // Students page
+    st_eyebrow: "For college students (18+)",
+    st_title: "Your free hours can",
+    st_title_accent: "brighten someone's day.",
+    st_lead:
+      "Help people and families nearby with shopping, smartphones, walks, learning or a game of chess — clear expectations, local neighbourhoods, and flexible visits.",
+    st_cta_primary: "Join student waitlist",
+    st_cta_secondary: "Pick your vibe",
+    st_collage_1: "Phone & tech help",
+    st_collage_2: "Chess & chai",
+    st_collage_3: "Market errands",
+
+    st_vibe_badge: "Interactive preview",
+    st_vibe_title: "Pick the kind of visits you'd enjoy",
+    st_vibe_intro:
+      "Tap an interest below to see what a typical visit could feel like once {BRAND_NAME} launches.",
+    st_vibe_chip_tech: "Tech & phones",
+    st_vibe_chip_errands: "Shopping & errands",
+    st_vibe_chip_walks: "Walks & chats",
+    st_vibe_chip_chess: "Chess & hobbies",
+    st_vibe_chip_learning: "Reading & learning",
+    st_vibe_chip_home: "Kitchen & garden",
+
+    st_why_badge: "Why students join",
+    st_why_title: "Built around student life",
+    st_why_intro:
+      "We want every visit to feel worthwhile, respectful and easy to fit alongside college.",
+    st_why_1_title: "Fits around lectures",
+    st_why_1_desc: "Planned flexible visits by the hour or day — no rigid shifts getting in the way of exams.",
+    st_why_2_title: "Close to your neighbourhood",
+    st_why_2_desc: "Focused on nearby communities so you spend time helping people, not stuck in long commutes.",
+    st_why_3_title: "Real people skills",
+    st_why_3_desc: "Build patience, communication and empathy while connecting with different generations.",
+    st_why_4_title: "Clear boundaries",
+    st_why_4_desc: "Every visit is scoped clearly in advance — friendly everyday tasks with no surprises.",
+
+    st_journey_badge: "Your journey",
+    st_journey_title: "From waitlist to first visit",
+    st_journey_intro: "Here is the simple flow we are planning for students aged 18+.",
+    st_j1_title: "Join the waitlist",
+    st_j1_desc: "Share your name, phone, area and interests. It's free and takes a minute.",
+    st_j2_title: "Complete planned checks",
+    st_j2_desc: "Before launch visits begin, students will complete planned ID and college checks.",
+    st_j3_title: "Choose visits you like",
+    st_j3_desc: "Pick times and everyday activities that match your comfort and schedule.",
+    st_j4_title: "Visit & share feedback",
+    st_j4_desc: "Confirm arrival, enjoy the visit, close it together and share how it went.",
+
+    st_faq_title: "Questions students ask",
+    st_faq_q1: "Do I need prior experience?",
+    st_faq_a1:
+      "No formal experience is needed — just kindness, patience and a willingness to help with everyday things like phones, errands or conversation.",
+    st_faq_q2: "Can I choose which activities I help with?",
+    st_faq_a2:
+      "That is our plan. When we launch, you'll be able to share your interests — from tech help to chess or walks — so visits feel like a natural fit.",
+    st_faq_q3: "Is joining the waitlist free?",
+    st_faq_a3:
+      "Yes. Joining the waitlist is completely free and does not commit you to taking visits.",
+
+    st_cta_title: "Ready to be part of the first wave?",
+    st_cta_sub:
+      "Join the free student waitlist today — or reach out if you run a college club and want to collaborate.",
+    st_cta_partner: "Running a college club?",
+
+    // Work with us page
+    ww_eyebrow: "Collaborate & partner",
+    ww_title: "Let's build everyday",
+    ww_title_accent: "kindness together.",
+    ww_lead:
+      "We're early, open-minded and building {BRAND_NAME} from the ground up in India. If you care about students, families or stronger neighbourhoods, we'd love to talk.",
+    ww_cta_primary: "Build your intro note",
+    ww_cta_secondary: "Email contact@taskdo.in",
+    ww_hero_c1_title: "Honest early stage",
+    ww_hero_c1_desc: "No inflated numbers — just an idea we care deeply about and want to shape with real people.",
+    ww_hero_c2_title: "Local-first pilots",
+    ww_hero_c2_desc: "Starting neighbourhood by neighbourhood with communities who know their people best.",
+    ww_hero_c3_title: "Open to creative ideas",
+    ww_hero_c3_desc: "Campus drives, weekend hobby circles, pilot societies or product feedback — tell us what you imagine.",
+
+    ww_ways_badge: "How we can team up",
+    ww_ways_title: "Ways to work with us",
+    ww_ways_intro: "Whether you represent a group or simply want to pitch in personally, there's a spot for you.",
+    ww_way_1_title: "Campus & college partnerships",
+    ww_way_1_desc: "Host an awareness chat, share the waitlist with student clubs, or help us understand what students need most.",
+    ww_way_2_title: "Housing societies & RWAs",
+    ww_way_2_desc: "Explore a small, feedback-first pilot with families inside your society before wider rollout.",
+    ww_way_3_title: "Local community & hobby clubs",
+    ww_way_3_desc: "Co-host intergenerational chai mornings, phone-help tables, reading circles or chess afternoons.",
+    ww_way_4_title: "Builders, designers & city leads",
+    ww_way_4_desc: "Want to volunteer ideas, help test prototypes, or introduce {BRAND_NAME} to your neighbourhood? Reach out.",
+
+    ww_builder_badge: "Quick intro builder",
+    ww_builder_title: "Start a conversation in 10 seconds",
+    ww_builder_intro:
+      "Pick who you are and how you'd like to collaborate — we'll draft a friendly note you can send on WhatsApp or Gmail.",
+    ww_step_1_label: "1. Who are you?",
+    ww_step_2_label: "2. What sounds interesting?",
+    ww_role_college: "College / campus club",
+    ww_role_rwa: "Housing society / RWA",
+    ww_role_club: "Senior / hobby club",
+    ww_role_shop: "Local business / café",
+    ww_role_builder: "Individual / volunteer",
+    ww_goal_pilot: "Start in my area",
+    ww_goal_session: "Host an intro session",
+    ww_goal_codesign: "Share ideas & co-design",
+    ww_goal_spread: "Spread the word",
+    ww_preview_title: "Your ready-to-send message",
+    ww_preview_sub: "No forms required — pick an option below to open WhatsApp or Gmail directly.",
+    ww_send_wa: "Send on WhatsApp",
+    ww_send_gmail: "Open in Gmail",
+    ww_copy_btn: "Copy message",
+    ww_copied: "Copied to clipboard! Paste it anywhere you like.",
+    ww_copy_fail: "Could not copy automatically — please select and copy the text above.",
+
+    ww_process_badge: "What happens next",
+    ww_process_title: "Simple, human, zero pressure",
+    ww_p1_title: "Say hello",
+    ww_p1_desc: "Send a quick WhatsApp message or email introducing yourself and your neighbourhood or group.",
+    ww_p2_title: "Friendly chat",
+    ww_p2_desc: "We'll have a short, honest conversation about goals, timing and what feels useful locally.",
+    ww_p3_title: "Shape it together",
+    ww_p3_desc: "Start with a small idea — a meetup, a waitlist share, or a local pilot — and learn as we go.",
+
+    ww_cta_title: "Curious about how visits will feel?",
+    ww_cta_sub: "Explore the main overview or see the dedicated experience we're planning for college students.",
+    ww_cta_home: "Explore home page",
+    ww_cta_students: "View students page",
+
     // Coming soon
     soon_badge: "On the roadmap",
     soon_title: "Coming soon",
@@ -318,6 +488,12 @@ const TRANSLATIONS = {
     privacy_meta_title: "गोपनीयता सूचना — {BRAND_NAME}",
     privacy_meta_description:
       "{BRAND_NAME} वेटलिस्ट फ़ॉर्म क्या जानकारी लेता है, वह कहाँ सुरक्षित रखी जाती है, और उसे हटवाने का तरीका।",
+    students_meta_title: "छात्रों (18+) के लिए — {BRAND_NAME}",
+    students_meta_description:
+      "जानिए कि भारत में 18+ कॉलेज छात्र {BRAND_NAME} के ज़रिए अपने समय, कौशल और साथ से पास के लोगों और परिवारों की मदद कैसे कर सकेंगे। जल्द आ रहा है।",
+    work_meta_title: "हमारे साथ जुड़ें — {BRAND_NAME}",
+    work_meta_description:
+      "कॉलेज क्लब, हाउसिंग सोसाइटी, सामुदायिक समूह, स्थानीय व्यवसाय या स्वयंसेवक के रूप में {BRAND_NAME} के साथ जुड़ें। भारत में जल्द आ रहा है।",
 
     // Shared header & nav
     skip_to_main: "मुख्य सामग्री पर जाएँ",
@@ -334,23 +510,33 @@ const TRANSLATIONS = {
     nav_how: "प्रक्रिया",
     nav_safety: "सुरक्षा",
     nav_faq: "सवाल",
+    nav_students: "छात्रों के लिए",
+    nav_partners: "साझेदार",
+    nav_work: "हमारे साथ जुड़ें",
+    nav_home: "होम",
     nav_waitlist: "वेटलिस्ट से जुड़ें",
     back_home: "मुख्य पृष्ठ पर वापस जाएँ",
 
     // Hero
     hero_eyebrow: "भारत में जल्द आ रहा है",
-    hero_title: "महिलाओं, पुरुषों और बच्चों के लिए रोज़मर्रा की मदद — 18+ कॉलेज छात्रों से।",
+    hero_title: "रोज़मर्रा की मदद,",
+    hero_title_accent: "अब आपके पास।",
     hero_subtext:
-      "रोज़मर्रा के कामों, सीखने और साथ के लिए ज़रूरतमंद किसी भी व्यक्ति को मदद। जल्द आ रहा है।",
-    hero_btn_family: "मदद चाहने वाले किसी व्यक्ति के लिए",
-    hero_btn_student: "मैं एक छात्र हूँ",
+      "परिवारों, बुज़ुर्गों और सभी लोगों के लिए 18+ सत्यापित कॉलेज छात्रों से भरोसेमंद, रोज़मर्रा की सहायता।",
+    hero_btn_family: "मदद पाएँ",
+    hero_btn_family_sub: "आपके या आपके परिवार के लिए",
+    hero_btn_student: "छात्र के रूप में जुड़ें",
+    hero_btn_student_sub: "अपना सहयोग दें",
     hero_meta_1: "केवल 18+ छात्र",
-    hero_meta_2: "रोज़मर्रा की गैर-चिकित्सीय मदद",
+    hero_meta_2: "रोज़मर्रा की मदद",
     hero_meta_3: "निःशुल्क वेटलिस्ट",
-    hero_chip_top: "18+ कॉलेज छात्र",
-    hero_chip_bottom: "कोई डॉक्टरी काम नहीं",
-    hero_card_heading: "एक मुलाक़ात की झलक",
-    hero_card_badge: "उदाहरण मुलाक़ात",
+    hero_chip_top: "परिवारों और बुज़ुर्गों के लिए",
+    hero_chip_top_desc: "रोज़मर्रा के कामों में मदद पाएँ",
+    hero_chip_student: "छात्रों के लिए",
+    hero_chip_student_desc: "अपना समय और कौशल साझा करें",
+    hero_chip_bottom: "सत्यापित 18+ छात्र",
+    hero_card_heading: "उदाहरण मुलाक़ात",
+    hero_card_badge: "2 घंटे",
     hero_mini_1_time: "10:00",
     hero_mini_1_text: "छात्र पहुँचता है और परिवार पुष्टि करता है",
     hero_mini_2_time: "10:15",
@@ -372,7 +558,7 @@ const TRANSLATIONS = {
     gallery_intro:
       "अपनापन, शांत साथ और रोज़मर्रा की मदद — बाज़ार के छोटे कामों से लेकर फ़ोन सीखने या शतरंज खेलने तक।",
     gallery_note:
-      "ये उदाहरण चित्र हैं जो दिखाते हैं कि लॉन्च के बाद TASKDO किस तरह की गैर-चिकित्सीय मदद की योजना रखता है।",
+      "ये उदाहरण चित्र हैं जो दिखाते हैं कि लॉन्च के बाद TASKDO किस तरह की रोज़मर्रा की मदद की योजना रखता है।",
     act_1_tag: "खरीदारी",
     act_1_title: "बाज़ार और किराना के काम",
     act_1_alt:
@@ -415,7 +601,7 @@ const TRANSLATIONS = {
     services_badge: "प्रस्तावित सेवाएँ",
     services_title: "आपकी ज़रूरत के अनुसार व्यावहारिक मदद",
     services_intro:
-      "TASKDO उन लोगों और परिवारों को 18+ कॉलेज छात्रों से दोस्ताना, गैर-चिकित्सीय मदद दिलाने की योजना रखता है जिन्हें अतिरिक्त सहारे की ज़रूरत है।",
+      "TASKDO उन लोगों और परिवारों को 18+ कॉलेज छात्रों से दोस्ताना, रोज़मर्रा की मदद दिलाने की योजना रखता है जिन्हें अतिरिक्त सहारे की ज़रूरत है।",
     service_1_title: "खरीदारी और आस-पास के काम",
     service_1_desc:
       "किराने का सामान लाएँ, रोज़मर्रा की ज़रूरतें खरीदें या पास के कामों में मदद पाएँ।",
@@ -433,7 +619,7 @@ const TRANSLATIONS = {
       "किताब पढ़ें, शतरंज या बोर्ड गेम खेलें, कला बनाएँ या पसंदीदा शौक में समय बिताएँ।",
     service_6_title: "परिवार के लिए लचीली मदद",
     service_6_desc:
-      "अपने घर के लिए उपयुक्त मुलाक़ात का समय और रोज़मर्रा का काम चुनें, स्पष्ट गैर-चिकित्सीय सीमाओं के साथ।",
+      "अपने घर के लिए उपयुक्त मुलाक़ात का समय और रोज़मर्रा का काम चुनें, स्पष्ट उम्मीदों के साथ।",
 
     // Split-door audience switcher
     portal_badge: "दो पक्ष, एक मंच",
@@ -444,14 +630,14 @@ const TRANSLATIONS = {
     portal_tab_student: "कॉलेज छात्रों (18+) के लिए",
     portal_family_title: "अपने प्रियजनों के लिए रोज़मर्रा की मदद",
     portal_family_desc:
-      "रोज़मर्रा के कामों, सीखने या साथ के लिए किसी महिला, पुरुष, बच्चे या परिवार के सदस्य की मदद हेतु पास के कॉलेज छात्र (18+) को घंटे या दिन के हिसाब से बुलाएँ। यह गैर-चिकित्सीय मदद है; बच्चों के लिए माता-पिता या अभिभावक की भागीदारी होनी चाहिए।",
+      "रोज़मर्रा के कामों, सीखने या साथ के लिए किसी महिला, पुरुष, बच्चे या परिवार के सदस्य की मदद हेतु पास के कॉलेज छात्र (18+) को घंटे या दिन के हिसाब से बुलाएँ। बच्चों के लिए माता-पिता या अभिभावक की भागीदारी होनी चाहिए।",
     portal_family_p1: "मुलाक़ात शुरू और समाप्त होने की स्पष्ट पुष्टि",
     portal_family_p2: "किराना, फ़ोन और ऐप से जुड़े रोज़मर्रा के कामों में मदद",
     portal_family_p3: "नकद, कार्ड, PIN या OTP को छूना या सँभालना नहीं",
     portal_family_cta: "मदद वेटलिस्ट से जुड़ें",
     portal_student_title: "अपने कैंपस के पास सार्थक और लचीली मदद",
     portal_student_desc:
-      "अपने समुदाय के लोगों — महिलाओं, पुरुषों या बच्चों — की रोज़मर्रा के कामों, सीखने या साझा शौक में कुछ घंटे मदद करें। यह पूरी तरह गैर-चिकित्सीय है।",
+      "अपने समुदाय के लोगों — महिलाओं, पुरुषों या बच्चों — की रोज़मर्रा के कामों, सीखने या साझा शौक में कुछ घंटे मदद करें, हर मुलाक़ात के लिए स्पष्ट उम्मीदों के साथ।",
     portal_student_p1: "भारत में 18 वर्ष या अधिक उम्र के कॉलेज छात्रों के लिए",
     portal_student_p2: "घंटे या दिन के हिसाब से लचीला समय",
     portal_student_p3: "सरल रोज़मर्रा के काम, कोई नर्सिंग या उठाना नहीं",
@@ -532,6 +718,160 @@ const TRANSLATIONS = {
     safety_3_desc: "यदि मुलाक़ात के दौरान मदद की ज़रूरत हो, तो संपर्कों को सूचित करने के लिए प्रस्तावित SOS बटन।",
     safety_4_title: "परिवार को अपडेट",
     safety_4_desc: "परिवार को यह बताने के लिए प्रस्तावित छोटे अपडेट कि मुलाक़ात कब शुरू और समाप्त हुई।",
+
+    // Partners section (index.html)
+    partners_badge: "आने वाले साझेदार",
+    partners_title: "अपने समुदाय के साथ आगे बढ़ते हुए",
+    partners_intro:
+      "हम भारत भर के कॉलेजों, मोहल्लों के समूहों और स्थानीय स्थानों के साथ शुरुआती बातचीत शुरू कर रहे हैं जो हमारे साथ {BRAND_NAME} को आकार देना चाहते हैं।",
+    partner_1_title: "कॉलेज और कैंपस",
+    partner_1_desc:
+      "स्टूडेंट सेल, NSS क्लब और कैंपस समितियाँ जो 18+ छात्रों को पास की सार्थक मुलाक़ातों से जोड़ती हैं।",
+    partner_2_title: "हाउसिंग सोसाइटी और RWA",
+    partner_2_desc:
+      "रेज़िडेंट कमेटियाँ जो अपने मोहल्ले के परिवारों को भरोसेमंद रोज़मर्रा की मदद से परिचित कराएँ।",
+    partner_3_title: "वरिष्ठ और शौक क्लब",
+    partner_3_desc:
+      "सुबह की सैर, किताब पढ़ने के समूह और सामुदायिक क्लब जहाँ अपनापन पहले से बसता है।",
+    partner_4_title: "स्थानीय दुकानें और स्थान",
+    partner_4_desc:
+      "किताब की दुकानें, कैफ़े, बाज़ार और स्वागत करने वाले स्थानीय केंद्र जो पीढ़ियों को जोड़ते हैं।",
+    partners_slots_title: "शुरुआती साझेदारी के स्थान खुले हैं",
+    partners_slots_sub: "अभी कोई लोगो नहीं — हम शुरुआत कर रहे हैं। पहले साझेदारों में शामिल होने के लिए नमस्ते कहें।",
+    partner_slot_1: "आपका कॉलेज यहाँ",
+    partner_slot_2: "आपकी सोसाइटी यहाँ",
+    partner_slot_3: "आपका क्लब यहाँ",
+    partner_slot_4: "आपका समुदाय यहाँ",
+    partners_cta_work: "हमारे साथ जुड़ें",
+    partners_cta_students: "छात्र पेज देखें",
+
+    // Students page
+    st_eyebrow: "कॉलेज छात्रों (18+) के लिए",
+    st_title: "आपके खाली घंटे किसी का",
+    st_title_accent: "दिन खुशनुमा बना सकते हैं।",
+    st_lead:
+      "पास के लोगों और परिवारों की खरीदारी, स्मार्टफोन, टहलने, सीखने या शतरंज के खेल में मदद करें — स्पष्ट उम्मीदें, नज़दीकी इलाके और लचीला समय।",
+    st_cta_primary: "छात्र वेटलिस्ट से जुड़ें",
+    st_cta_secondary: "अपनी पसंद चुनें",
+    st_collage_1: "फ़ोन और टेक मदद",
+    st_collage_2: "चाय और शतरंज",
+    st_collage_3: "बाज़ार के काम",
+
+    st_vibe_badge: "इंटरैक्टिव झलक",
+    st_vibe_title: "चुनिए आपको किस तरह की मुलाक़ातें पसंद आएँगी",
+    st_vibe_intro:
+      "{BRAND_NAME} लॉन्च होने पर एक सामान्य मुलाक़ात कैसी लग सकती है — देखने के लिए नीचे कोई रुचि चुनें।",
+    st_vibe_chip_tech: "टेक और फ़ोन",
+    st_vibe_chip_errands: "खरीदारी और छोटे काम",
+    st_vibe_chip_walks: "सैर और बातचीत",
+    st_vibe_chip_chess: "शतरंज और शौक",
+    st_vibe_chip_learning: "पढ़ना और सीखना",
+    st_vibe_chip_home: "रसोई और बाग़बानी",
+
+    st_why_badge: "छात्र क्यों जुड़ते हैं",
+    st_why_title: "कॉलेज जीवन के हिसाब से बनाया गया",
+    st_why_intro:
+      "हम चाहते हैं कि हर मुलाक़ात सम्मानजनक, उपयोगी और आपकी पढ़ाई के साथ आसानी से फिट होने वाली हो।",
+    st_why_1_title: "क्लास के समय के अनुकूल",
+    st_why_1_desc: "घंटे या दिन के हिसाब से प्रस्तावित लचीला समय — परीक्षाओं के बीच कोई कठोर शिफ़्ट नहीं।",
+    st_why_2_title: "आपके मोहल्ले के पास",
+    st_why_2_desc: "नज़दीकी इलाकों पर ध्यान, ताकि आपका समय सफ़र में नहीं बल्कि मदद करने में लगे।",
+    st_why_3_title: "सच्चे जीवन कौशल",
+    st_why_3_desc: "अलग-अलग पीढ़ियों के साथ जुड़ते हुए धैर्य, संवाद और अपनापन सीखें।",
+    st_why_4_title: "स्पष्ट सीमाएँ",
+    st_why_4_desc: "हर मुलाक़ात का काम पहले से तय होगा — दोस्ताना रोज़मर्रा के काम, बिना किसी उलझन के।",
+
+    st_journey_badge: "आपका सफ़र",
+    st_journey_title: "वेटलिस्ट से पहली मुलाक़ात तक",
+    st_journey_intro: "18+ छात्रों के लिए हम यह सरल प्रक्रिया बनाने की योजना रख रहे हैं।",
+    st_j1_title: "वेटलिस्ट से जुड़ें",
+    st_j1_desc: "अपना नाम, फ़ोन, इलाका और रुचियाँ साझा करें। यह निःशुल्क है और एक मिनट लगता है।",
+    st_j2_title: "प्रस्तावित जाँच पूरी करें",
+    st_j2_desc: "मुलाक़ातें शुरू होने से पहले छात्र प्रस्तावित पहचान और कॉलेज जाँच पूरी करेंगे।",
+    st_j3_title: "पसंदीदा मुलाक़ात चुनें",
+    st_j3_desc: "अपने समय और पसंद के अनुसार रोज़मर्रा की गतिविधियाँ चुनें।",
+    st_j4_title: "मिलें और फ़ीडबैक दें",
+    st_j4_desc: "पहुँचने की पुष्टि करें, अच्छा समय बिताएँ और अनुभव साझा करें।",
+
+    st_faq_title: "छात्रों के आम सवाल",
+    st_faq_q1: "क्या पहले से कोई अनुभव ज़रूरी है?",
+    st_faq_a1:
+      "किसी औपचारिक अनुभव की ज़रूरत नहीं — बस अपनापन, धैर्य और फ़ोन, छोटे कामों या बातचीत में मदद करने की इच्छा।",
+    st_faq_q2: "क्या मैं चुन सकता/सकती हूँ कि किन कामों में मदद करूँ?",
+    st_faq_a2:
+      "यही हमारी योजना है। लॉन्च पर आप अपनी रुचियाँ — जैसे टेक मदद, शतरंज या सैर — बता सकेंगे ताकि सही मिलान हो।",
+    st_faq_q3: "क्या वेटलिस्ट में जुड़ना निःशुल्क है?",
+    st_faq_a3:
+      "हाँ। वेटलिस्ट में जुड़ना पूरी तरह निःशुल्क है और इससे आप किसी मुलाक़ात के लिए बाध्य नहीं होते।",
+
+    st_cta_title: "पहली टोली का हिस्सा बनने के लिए तैयार हैं?",
+    st_cta_sub:
+      "आज ही निःशुल्क छात्र वेटलिस्ट से जुड़ें — या किसी कॉलेज क्लब से हैं तो हमारे साथ मिलकर काम करें।",
+    st_cta_partner: "कॉलेज क्लब चलाते हैं?",
+
+    // Work with us page
+    ww_eyebrow: "सहयोग और साझेदारी",
+    ww_title: "आइए मिलकर रोज़मर्रा का",
+    ww_title_accent: "अपनापन बनाएँ।",
+    ww_lead:
+      "हम शुरुआत में हैं और भारत में ज़मीन से {BRAND_NAME} बना रहे हैं। अगर आप छात्रों, परिवारों या मज़बूत मोहल्लों की परवाह करते हैं, तो हम आपसे बात करना चाहेंगे।",
+    ww_cta_primary: "अपना परिचय संदेश बनाएँ",
+    ww_cta_secondary: "contact@taskdo.in पर ईमेल करें",
+    ww_hero_c1_title: "ईमानदार शुरुआत",
+    ww_hero_c1_desc: "कोई बढ़ा-चढ़ाकर बताए आँकड़े नहीं — बस एक विचार जिसे हम सच्चे लोगों के साथ आकार देना चाहते हैं।",
+    ww_hero_c2_title: "स्थानीय पायलट पहले",
+    ww_hero_c2_desc: "हर मोहल्ले से शुरुआत, उन समुदायों के साथ जो अपने लोगों को सबसे बेहतर जानते हैं।",
+    ww_hero_c3_title: "नए विचारों का स्वागत",
+    ww_hero_c3_desc: "कैंपस सत्र, सप्ताहांत शौक मिलन, सोसाइटी पायलट या फ़ीडबैक — अपना विचार साझा करें।",
+
+    ww_ways_badge: "साथ काम करने के तरीके",
+    ww_ways_title: "हमारे साथ कैसे जुड़ें",
+    ww_ways_intro: "चाहे आप किसी समूह का हिस्सा हों या व्यक्तिगत रूप से जुड़ना चाहें, यहाँ सबके लिए जगह है।",
+    ww_way_1_title: "कैंपस और कॉलेज साझेदारी",
+    ww_way_1_desc: "जागरूकता सत्र आयोजित करें, छात्र क्लबों के साथ वेटलिस्ट साझा करें, या छात्रों की ज़रूरतें समझने में मदद करें।",
+    ww_way_2_title: "हाउसिंग सोसाइटी और RWA",
+    ww_way_2_desc: "बड़े लॉन्च से पहले अपनी सोसाइटी में परिवारों के साथ एक छोटे पायलट की संभावना पर बात करें।",
+    ww_way_3_title: "स्थानीय और शौक क्लब",
+    ww_way_3_desc: "चाय के साथ बातचीत, फ़ोन मदद मेज़, पठन समूह या शतरंज दोपहर जैसे मिलन साथ आयोजित करें।",
+    ww_way_4_title: "बिल्डर, डिज़ाइनर और स्थानीय साथी",
+    ww_way_4_desc: "विचार साझा करना चाहते हैं, प्रोटोटाइप आज़माना चाहते हैं, या अपने इलाके में {BRAND_NAME} लाना चाहते हैं? संपर्क करें।",
+
+    ww_builder_badge: "त्वरित संदेश निर्माता",
+    ww_builder_title: "10 सेकंड में बातचीत शुरू करें",
+    ww_builder_intro:
+      "चुनें कि आप कौन हैं और कैसे जुड़ना चाहते हैं — हम WhatsApp या Gmail के लिए एक दोस्ताना संदेश तैयार कर देंगे।",
+    ww_step_1_label: "1. आप कौन हैं?",
+    ww_step_2_label: "2. किस बात में रुचि है?",
+    ww_role_college: "कॉलेज / कैंपस क्लब",
+    ww_role_rwa: "हाउसिंग सोसाइटी / RWA",
+    ww_role_club: "वरिष्ठ / शौक क्लब",
+    ww_role_shop: "स्थानीय व्यवसाय / कैफ़े",
+    ww_role_builder: "व्यक्तिगत / स्वयंसेवक",
+    ww_goal_pilot: "मेरे इलाके में शुरू करें",
+    ww_goal_session: "परिचय सत्र आयोजित करें",
+    ww_goal_codesign: "विचार और सुझाव साझा करें",
+    ww_goal_spread: "बात आगे पहुँचाएँ",
+    ww_preview_title: "भेजने के लिए तैयार संदेश",
+    ww_preview_sub: "किसी फ़ॉर्म की ज़रूरत नहीं — नीचे से सीधे WhatsApp या Gmail खोलें।",
+    ww_send_wa: "WhatsApp पर भेजें",
+    ww_send_gmail: "Gmail में खोलें",
+    ww_copy_btn: "संदेश कॉपी करें",
+    ww_copied: "क्लिपबोर्ड पर कॉपी हो गया! जहाँ चाहें पेस्ट करें।",
+    ww_copy_fail: "अपने-आप कॉपी नहीं हो सका — कृपया ऊपर का पाठ चुनकर कॉपी करें।",
+
+    ww_process_badge: "आगे क्या होगा",
+    ww_process_title: "सरल, आत्मीय और बिना किसी दबाव के",
+    ww_p1_title: "नमस्ते कहें",
+    ww_p1_desc: "अपना और अपने मोहल्ले या समूह का छोटा परिचय WhatsApp या ईमेल से भेजें।",
+    ww_p2_title: "दोस्ताना बातचीत",
+    ww_p2_desc: "हम लक्ष्यों, समय और स्थानीय ज़रूरतों पर एक छोटी और ईमानदार बातचीत करेंगे।",
+    ww_p3_title: "साथ मिलकर शुरुआत",
+    ww_p3_desc: "एक छोटे कदम से शुरू करें — एक मिलन, वेटलिस्ट साझा करना या स्थानीय पायलट।",
+
+    ww_cta_title: "जानना चाहते हैं मुलाक़ातें कैसी होंगी?",
+    ww_cta_sub: "मुख्य पेज देखें या कॉलेज छात्रों के लिए बनाया गया विशेष पेज एक्सप्लोर करें।",
+    ww_cta_home: "होम पेज देखें",
+    ww_cta_students: "छात्र पेज देखें",
 
     // Coming soon
     soon_badge: "आने वाली सुविधाएँ",
@@ -790,12 +1130,16 @@ function updateCrossPageLinks(lang) {
 function applyLanguage(lang) {
   currentLang = lang === "hi" ? "hi" : "en";
   const dict = TRANSLATIONS[currentLang];
-  const isPrivacyPage = document.body.dataset.page === "privacy";
+  const page = document.body.dataset.page || "home";
 
   document.documentElement.lang = currentLang;
 
-  const titleKey = isPrivacyPage ? "privacy_meta_title" : "meta_title";
-  const descKey = isPrivacyPage ? "privacy_meta_description" : "meta_description";
+  const metaMap = {
+    privacy: ["privacy_meta_title", "privacy_meta_description"],
+    students: ["students_meta_title", "students_meta_description"],
+    work: ["work_meta_title", "work_meta_description"],
+  };
+  const [titleKey, descKey] = metaMap[page] || ["meta_title", "meta_description"];
   document.title = formatText(dict[titleKey]);
 
   const metaDesc = document.querySelector('meta[name="description"]');
@@ -848,6 +1192,9 @@ function applyLanguage(lang) {
 
   applyConfigLinks();
   updateCrossPageLinks(currentLang);
+  if (typeof window.__refreshTaskdoInteractive === "function") {
+    window.__refreshTaskdoInteractive();
+  }
   hideConfigNotice();
 }
 
@@ -980,9 +1327,298 @@ function initMobileNavigation() {
   });
 }
 
+const STUDENT_VIBES = {
+  tech: {
+    img: "images/activity-tech-help-phone-app-video-calls.webp",
+    en: {
+      tag: "Tech & phones",
+      title: "Turn tricky apps into calm confidence",
+      desc: "Help someone set up a video call with family, sort photo albums, adjust text size, or understand everyday smartphone basics — patiently and side by side.",
+      points: [
+        "Setting up calls, messages & contact lists",
+        "Organising photos and everyday settings",
+        "Zero passwords, PINs or OTPs ever handled",
+      ],
+      alt: "A college student showing a man how to use his smartphone at home.",
+    },
+    hi: {
+      tag: "टेक और फ़ोन",
+      title: "मुश्किल ऐप्स को आसान बनाएँ",
+      desc: "किसी को परिवार के साथ वीडियो कॉल करने, फ़ोटो सँभालने, अक्षरों का आकार बदलने या स्मार्टफोन की सामान्य चीज़ें धैर्य से सिखाएँ।",
+      points: [
+        "कॉल, मैसेज और कॉन्टैक्ट्स सेट करने में मदद",
+        "फ़ोटो और सामान्य फ़ोन सेटिंग समझना",
+        "कभी कोई पासवर्ड, PIN या OTP नहीं",
+      ],
+      alt: "एक कॉलेज छात्र घर पर किसी व्यक्ति को स्मार्टफोन चलाना सिखा रहा है।",
+    },
+  },
+  errands: {
+    img: "images/activity-shopping-market-grocery-errands.webp",
+    en: {
+      tag: "Shopping & errands",
+      title: "Make neighbourhood trips lighter and brighter",
+      desc: "Walk along to the local vegetable market, grocery shop, or stationery store — lending an extra pair of hands and friendly company along the way.",
+      points: [
+        "Walking together to nearby markets",
+        "Helping carry light everyday bags",
+        "Turning routine errands into social time",
+      ],
+      alt: "A college student and a woman choosing fresh vegetables together at a neighbourhood market.",
+    },
+    hi: {
+      tag: "खरीदारी और छोटे काम",
+      title: "बाज़ार के कामों को हल्का और सुखद बनाएँ",
+      desc: "पास के सब्ज़ी बाज़ार, किराना या स्टेशनरी दुकान तक साथ चलें — एक मददगार हाथ और अच्छे साथ के साथ।",
+      points: [
+        "नज़दीकी बाज़ार तक साथ जाना",
+        "हल्के रोज़मर्रा के थैले उठाने में मदद",
+        "सामान्य कामों को मिलनसार समय बनाना",
+      ],
+      alt: "एक कॉलेज छात्र और महिला पास के बाज़ार में ताज़ी सब्ज़ियाँ चुन रहे हैं।",
+    },
+  },
+  walks: {
+    img: "images/activity-companionship-morning-walks-chats.webp",
+    en: {
+      tag: "Walks & chats",
+      title: "Unhurried morning strolls and great stories",
+      desc: "Sometimes the best help is simply showing up for a relaxed walk in the park and listening to stories from another generation.",
+      points: [
+        "Calm morning or evening park walks",
+        "Genuine conversations without rushing",
+        "Fresh air and friendly company",
+      ],
+      alt: "A college student walking and chatting with a woman along a sunlit park path.",
+    },
+    hi: {
+      tag: "सैर और बातचीत",
+      title: "सुबह की शांत सैर और प्यारी बातें",
+      desc: "कई बार सबसे अच्छी मदद बस पार्क में आराम से टहलना और दूसरी पीढ़ी की कहानियाँ सुनना होती है।",
+      points: [
+        "पार्क में सुबह या शाम की शांत सैर",
+        "बिना जल्दबाज़ी के दिल से बातचीत",
+        "ताज़ी हवा और दोस्ताना साथ",
+      ],
+      alt: "एक कॉलेज छात्रा धूप से भरे पार्क के रास्ते पर महिला के साथ टहल और बात कर रही है।",
+    },
+  },
+  chess: {
+    img: "images/activity-hobbies-tea-chess.webp",
+    en: {
+      tag: "Chess & hobbies",
+      title: "Chai, strategy, music and shared curiosity",
+      desc: "Challenge a seasoned chess player over masala chai, listen to classic songs together, or trade favourite board game moves.",
+      points: [
+        "Chess, carrom, cards & board games",
+        "Music, arts & creative afternoons",
+        "Two generations learning from each other",
+      ],
+      alt: "A man and a college student laughing together over a wooden chess board with two cups of chai.",
+    },
+    hi: {
+      tag: "शतरंज और शौक",
+      title: "चाय, खेल, संगीत और साझा रुचियाँ",
+      desc: "मसाला चाय के साथ शतरंज खेलें, पुराने गीत सुनें, या पसंदीदा बोर्ड गेम के साथ मज़ेदार दोपहर बिताएँ।",
+      points: [
+        "शतरंज, कैरम और बोर्ड गेम",
+        "संगीत, कला और रचनात्मक समय",
+        "दो पीढ़ियों का एक-दूसरे से सीखना",
+      ],
+      alt: "एक व्यक्ति और कॉलेज छात्र चाय के दो कप के साथ शतरंज खेलते हुए हँस रहे हैं।",
+    },
+  },
+  learning: {
+    img: "images/activity-reading-books-shared-stories.webp",
+    en: {
+      tag: "Reading & learning",
+      title: "Share stories, languages and study spark",
+      desc: "Read a newspaper or novel aloud, practise conversational English, or help a child with a school project while a parent is nearby.",
+      points: [
+        "Reading books, poems or newspapers aloud",
+        "Simple study & curiosity sessions",
+        "Calm encouragement at their pace",
+      ],
+      alt: "A college student reading a book together with a family member at home.",
+    },
+    hi: {
+      tag: "पढ़ना और सीखना",
+      title: "कहानियाँ, भाषा और सीखने की उमंग साझा करें",
+      desc: "किताब या अख़बार पढ़कर सुनाएँ, बोलचाल का अभ्यास करें, या अभिभावक की मौजूदगी में बच्चे को सीखने में मदद करें।",
+      points: [
+        "किताबें, कविताएँ या अख़बार पढ़ना",
+        "सरल पढ़ाई और जिज्ञासा भरे सत्र",
+        "उनकी गति के साथ शांत मार्गदर्शन",
+      ],
+      alt: "एक कॉलेज छात्र घर पर परिवार के सदस्य के साथ किताब पढ़ रहा है।",
+    },
+  },
+  home: {
+    img: "images/activity-gardening-plants-garden-time.webp",
+    en: {
+      tag: "Kitchen & garden",
+      title: "Balcony gardens and simple kitchen moments",
+      desc: "Help pot balcony plants, water herbs in the morning sun, or prep veggies together while swapping family recipes.",
+      points: [
+        "Light watering & balcony plant care",
+        "Simple meal prep side by side",
+        "Peaceful hands-on hobbies at home",
+      ],
+      alt: "A college student tending balcony plants alongside a smiling family member.",
+    },
+    hi: {
+      tag: "रसोई और बाग़बानी",
+      title: "बालकनी के पौधे और रसोई के सरल पल",
+      desc: "बालकनी के पौधों को पानी देने, गमलों की देखभाल करने या साथ में सब्ज़ी काटकर हल्का खाना बनाने में हाथ बँटाएँ।",
+      points: [
+        "बालकनी के पौधों की हल्की देखभाल",
+        "साथ में आसान खाना बनाने की तैयारी",
+        "घर पर शांत और रचनात्मक शौक",
+      ],
+      alt: "एक कॉलेज छात्र परिवार के सदस्य के साथ बालकनी के पौधों की देखभाल कर रहा है।",
+    },
+  },
+};
+
+function initStudentVibes() {
+  const chips = [...document.querySelectorAll("[data-vibe]")];
+  const imgEl = document.getElementById("vibe-img");
+  const tagEl = document.getElementById("vibe-tag");
+  const titleEl = document.getElementById("vibe-title");
+  const descEl = document.getElementById("vibe-desc");
+  const listEl = document.getElementById("vibe-points");
+  if (!chips.length || !imgEl || !titleEl) return;
+
+  let activeKey = "tech";
+
+  function render() {
+    const entry = STUDENT_VIBES[activeKey] || STUDENT_VIBES.tech;
+    const copy = entry[currentLang] || entry.en;
+    imgEl.src = entry.img;
+    imgEl.alt = copy.alt;
+    if (tagEl) tagEl.textContent = copy.tag;
+    titleEl.textContent = copy.title;
+    if (descEl) descEl.textContent = copy.desc;
+    if (listEl) {
+      listEl.innerHTML = "";
+      copy.points.forEach((point) => {
+        const li = document.createElement("li");
+        const dot = document.createElement("span");
+        dot.className = "vibe-bullet-dot";
+        dot.setAttribute("aria-hidden", "true");
+        const span = document.createElement("span");
+        span.textContent = point;
+        li.appendChild(dot);
+        li.appendChild(span);
+        listEl.appendChild(li);
+      });
+    }
+    chips.forEach((chip) => {
+      chip.setAttribute("aria-pressed", chip.dataset.vibe === activeKey ? "true" : "false");
+    });
+  }
+
+  chips.forEach((chip) => {
+    chip.addEventListener("click", () => {
+      activeKey = chip.dataset.vibe || "tech";
+      render();
+    });
+  });
+
+  render();
+  return render;
+}
+
+function initCollabBuilder() {
+  const roleBtns = [...document.querySelectorAll("[data-collab-role]")];
+  const goalBtns = [...document.querySelectorAll("[data-collab-goal]")];
+  const box = document.getElementById("collab-message-box");
+  const waBtn = document.getElementById("collab-send-wa");
+  const gmBtn = document.getElementById("collab-send-gmail");
+  const copyBtn = document.getElementById("collab-copy-btn");
+  const feedback = document.getElementById("collab-copy-feedback");
+  if (!roleBtns.length || !box) return;
+
+  let activeRole = "college";
+  let activeGoal = "pilot";
+
+  function buildMessage() {
+    const dict = TRANSLATIONS[currentLang];
+    const roleLabel = dict[`ww_role_${activeRole}`] || activeRole;
+    const goalLabel = dict[`ww_goal_${activeGoal}`] || activeGoal;
+    const brand = SITE_CONFIG.BRAND_NAME || "TASKDO";
+
+    if (currentLang === "hi") {
+      return `नमस्ते ${brand} टीम,\n\nमैं एक "${roleLabel}" से संपर्क कर रहा/रही हूँ। मेरी रुचि "${goalLabel}" में है।\n\nक्या हम इस बारे में एक छोटी बातचीत कर सकते हैं कि हम शुरुआत में साथ कैसे काम कर सकते हैं?\n\nधन्यवाद!`;
+    }
+    return `Hi ${brand} team,\n\nI'm reaching out from a ${roleLabel}, and I'd love to explore how we can "${goalLabel}" together.\n\nWould you be open to a quick chat about partnering as you get ready to launch?\n\nLooking forward to connecting!`;
+  }
+
+  function render() {
+    const message = buildMessage();
+    box.textContent = message;
+    roleBtns.forEach((b) =>
+      b.setAttribute("aria-pressed", b.dataset.collabRole === activeRole ? "true" : "false")
+    );
+    goalBtns.forEach((b) =>
+      b.setAttribute("aria-pressed", b.dataset.collabGoal === activeGoal ? "true" : "false")
+    );
+
+    const digits = (SITE_CONFIG.WHATSAPP_NUMBER || "").replace(/\D/g, "");
+    if (waBtn && digits.length >= 8) {
+      waBtn.href = `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+    }
+    const email = (SITE_CONFIG.CONTACT_EMAIL || "").trim();
+    if (gmBtn && email.includes("@")) {
+      const subject =
+        currentLang === "hi"
+          ? `${SITE_CONFIG.BRAND_NAME || "TASKDO"} साझेदारी बातचीत`
+          : `Collaborating with ${SITE_CONFIG.BRAND_NAME || "TASKDO"}`;
+      gmBtn.href = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    }
+    if (feedback) feedback.textContent = "";
+  }
+
+  roleBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      activeRole = b.dataset.collabRole || "college";
+      render();
+    })
+  );
+  goalBtns.forEach((b) =>
+    b.addEventListener("click", () => {
+      activeGoal = b.dataset.collabGoal || "pilot";
+      render();
+    })
+  );
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const dict = TRANSLATIONS[currentLang];
+      const msg = buildMessage();
+      try {
+        await navigator.clipboard.writeText(msg);
+        if (feedback) feedback.textContent = dict.ww_copied;
+      } catch (_err) {
+        if (feedback) feedback.textContent = dict.ww_copy_fail;
+      }
+    });
+  }
+
+  render();
+  return render;
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   applyTheme(getInitialTheme());
   applyLanguage(getInitialLanguage());
+
+  const refreshVibes = initStudentVibes();
+  const refreshCollab = initCollabBuilder();
+  window.__refreshTaskdoInteractive = () => {
+    if (refreshVibes) refreshVibes();
+    if (refreshCollab) refreshCollab();
+  };
 
   document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
     button.addEventListener("click", () => {

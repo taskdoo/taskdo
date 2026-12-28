@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For students (18+) — TASKDO</title>
+  <meta
+    name="description"
+    content="Explore how college students aged 18+ in India can share their time, skills and company with people and families nearby through TASKDO. Coming soon."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="For students (18+) — TASKDO" />
+  <meta
+    property="og:description"
+    content="Explore how college students aged 18+ in India can share their time, skills and company with people and families nearby through TASKDO. Coming soon."
+  />
+  <meta property="og:image" content="taskdo_icon.png" />
+  <meta property="og:locale" content="en_IN" />
+
+  <link rel="icon" type="image/png" href="taskdo_icon.png" />
+  <link rel="apple-touch-icon" href="taskdo_icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="students">
+  <a class="skip-link" href="#main" data-i18n="skip_to_main">
+    Skip to main content
+  </a>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" data-page-link="index.html" data-i18n-aria="brand_home_aria" aria-label="TASKDO home">
+        <img class="brand-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="34" />
+        <span class="brand-wordmark">
+          <span data-config="brand">TASKDO</span><span class="brand-accent" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+        data-nav-toggle data-i18n-aria="nav_toggle_open_aria" aria-label="Open navigation menu">
+        <svg class="mobile-nav-icon mobile-nav-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="mobile-nav-icon mobile-nav-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+
+      <nav class="header-nav" id="site-navigation" data-i18n-aria="nav_group_aria" aria-label="Section navigation">
+        <a class="nav-link" href="index.html" data-page-link="index.html" data-i18n="nav_home">Home</a>
+        <a class="nav-link" href="index.html#services" data-page-link="index.html" data-page-hash="#services" data-i18n="nav_help">Our services</a>
+        <a class="nav-link" href="index.html#partners" data-page-link="index.html" data-page-hash="#partners" data-i18n="nav_partners">Partners</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html" aria-current="page" data-i18n="nav_students">For students</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="lang_group_aria" aria-label="Choose language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिन्दी</button>
+        </div>
+
+        <div class="theme-controls">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="header-contact" role="group" data-i18n-aria="contact_group_aria" aria-label="Contact TASKDO">
+          <a class="header-contact-link" data-config-icon="true" data-config-link="email"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact%40taskdo.in"
+            target="_blank" rel="noopener noreferrer" aria-label="Email TASKDO" title="Email TASKDO">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </a>
+          <a class="header-contact-link" data-config-icon="true" data-config-whatsapp
+            href="https://wa.me/917470852682" target="_blank" rel="noopener noreferrer"
+            aria-label="Message TASKDO on WhatsApp" title="Message TASKDO on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.4 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.8a8.4 8.4 0 1 1 16.2-3.7Z" />
+              <path d="M8.8 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.4.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.7.5-1-.1-2.3-.7-3.6-1.8-1.1-1-2-2.3-2.2-3.3-.3-.9-.1-1.7.2-2.2Z" />
+            </svg>
+          </a>
+        </div>
+
+        <a class="header-cta" href="#student-waitlist" data-i18n="nav_waitlist">Join waitlist</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Students Hero with 3-Photo Collage -->
+    <section class="subhero" aria-labelledby="students-heading">
+      <div class="container subhero-grid">
+        <div>
+          <p class="pill-badge pill-badge--dark">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="st_eyebrow">For college students (18+)</span>
+          </p>
+          <h1 id="students-heading">
+            <span data-i18n="st_title">Your free hours can</span>
+            <span class="subhero-accent" data-i18n="st_title_accent">brighten someone's day.</span>
+          </h1>
+          <p class="subhero-lead" data-i18n="st_lead">
+            Help people and families nearby with shopping, smartphones, walks, learning or a game of chess — clear expectations, local neighbourhoods, and flexible visits.
+          </p>
+          <div class="subhero-actions" id="student-waitlist">
+            <a class="btn btn--orange" href="#student-waitlist" data-waitlist="student">
+              <span data-i18n="st_cta_primary">Join student waitlist</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost-dark" href="#vibe-explorer" data-i18n="st_cta_secondary">
+              Pick your vibe
+            </a>
+          </div>
+          <p id="config-notice" class="config-notice" role="status" aria-live="polite" hidden></p>
+        </div>
+
+        <div class="collage" aria-hidden="false">
+          <figure class="collage-tile collage-tile--wide">
+            <img src="images/activity-tech-help-phone-app-video-calls.webp" alt="A college student showing a man how to use his smartphone at home." data-i18n-alt="act_2_alt" width="1024" height="576" />
+            <figcaption class="collage-badge" data-i18n="st_collage_1">Phone &amp; tech help</figcaption>
+          </figure>
+          <figure class="collage-tile">
+            <img src="images/activity-hobbies-tea-chess.webp" alt="A man and a college student laughing together over a wooden chess board with two cups of chai." data-i18n-alt="act_4_alt" width="600" height="450" />
+            <figcaption class="collage-badge" data-i18n="st_collage_2">Chess &amp; chai</figcaption>
+          </figure>
+          <figure class="collage-tile">
+            <img src="images/activity-shopping-market-grocery-errands.webp" alt="A college student and a woman choosing fresh vegetables together at a neighbourhood market." data-i18n-alt="act_1_alt" width="600" height="450" />
+            <figcaption class="collage-badge" data-i18n="st_collage_3">Market errands</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Activity Vibe Explorer -->
+    <section class="section" id="vibe-explorer" aria-labelledby="vibe-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge pill-badge--orange" data-i18n="st_vibe_badge">Interactive preview</span>
+          <h2 id="vibe-heading" data-i18n="st_vibe_title">Pick the kind of visits you'd enjoy</h2>
+          <p class="section-intro" data-i18n="st_vibe_intro">
+            Tap an interest below to see what a typical visit could feel like once TASKDO launches.
+          </p>
+        </div>
+
+        <div class="vibe-chips" role="group" aria-label="Activity interests" data-reveal>
+          <button type="button" class="vibe-chip" data-vibe="tech" aria-pressed="true" data-i18n="st_vibe_chip_tech">Tech &amp; phones</button>
+          <button type="button" class="vibe-chip" data-vibe="errands" aria-pressed="false" data-i18n="st_vibe_chip_errands">Shopping &amp; errands</button>
+          <button type="button" class="vibe-chip" data-vibe="walks" aria-pressed="false" data-i18n="st_vibe_chip_walks">Walks &amp; chats</button>
+          <button type="button" class="vibe-chip" data-vibe="chess" aria-pressed="false" data-i18n="st_vibe_chip_chess">Chess &amp; hobbies</button>
+          <button type="button" class="vibe-chip" data-vibe="learning" aria-pressed="false" data-i18n="st_vibe_chip_learning">Reading &amp; learning</button>
+          <button type="button" class="vibe-chip" data-vibe="home" aria-pressed="false" data-i18n="st_vibe_chip_home">Kitchen &amp; garden</button>
+        </div>
+
+        <div class="vibe-stage" data-reveal>
+          <div class="vibe-photo">
+            <img id="vibe-img" src="images/activity-tech-help-phone-app-video-calls.webp" alt="A college student showing a man how to use his smartphone at home." width="1024" height="768" />
+          </div>
+          <div>
+            <span class="vibe-tag" id="vibe-tag">Tech &amp; phones</span>
+            <h3 id="vibe-title">Turn tricky apps into calm confidence</h3>
+            <p id="vibe-desc">
+              Help someone set up a video call with family, sort photo albums, adjust text size, or understand everyday smartphone basics — patiently and side by side.
+            </p>
+            <ul class="vibe-bullets" id="vibe-points"></ul>
+            <a class="btn btn--orange" href="#student-waitlist" data-waitlist="student">
+              <span data-i18n="st_cta_primary">Join student waitlist</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Why Students Join (Bento Grid) -->
+    <section class="section section--soft" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge" data-i18n="st_why_badge">Why students join</span>
+          <h2 id="why-heading" data-i18n="st_why_title">Built around student life</h2>
+          <p class="section-intro" data-i18n="st_why_intro">
+            We want every visit to feel worthwhile, respectful and easy to fit alongside college.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card" data-reveal>
+            <span class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="st_why_1_title">Fits around lectures</h3>
+              <p data-i18n="st_why_1_desc">Planned flexible visits by the hour or day — no rigid shifts getting in the way of exams.</p>
+            </div>
+          </article>
+
+          <article class="bento-card" data-reveal data-delay="1">
+            <span class="bento-icon bento-icon--orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="st_why_2_title">Close to your neighbourhood</h3>
+              <p data-i18n="st_why_2_desc">Focused on nearby communities so you spend time helping people, not stuck in long commutes.</p>
+            </div>
+          </article>
+
+          <article class="bento-card" data-reveal data-delay="2">
+            <span class="bento-icon bento-icon--green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="st_why_3_title">Real people skills</h3>
+              <p data-i18n="st_why_3_desc">Build patience, communication and empathy while connecting with different generations.</p>
+            </div>
+          </article>
+
+          <article class="bento-card" data-reveal data-delay="3">
+            <span class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" /><path d="m9 12 2 2 4-4" />
+              </svg>
+            </span>
+            <div>
+              <h3 data-i18n="st_why_4_title">Clear boundaries</h3>
+              <p data-i18n="st_why_4_desc">Every visit is scoped clearly in advance — friendly everyday tasks with no surprises.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Student Journey -->
+    <section class="section" aria-labelledby="journey-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge pill-badge--green" data-i18n="st_journey_badge">Your journey</span>
+          <h2 id="journey-heading" data-i18n="st_journey_title">From waitlist to first visit</h2>
+          <p class="section-intro" data-i18n="st_journey_intro">
+            Here is the simple flow we are planning for students aged 18+.
+          </p>
+        </div>
+
+        <ol class="journey-grid">
+          <li class="step-card" data-reveal>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3 data-i18n="st_j1_title">Join the waitlist</h3>
+            <p data-i18n="st_j1_desc">Share your name, phone, area and interests. It's free and takes a minute.</p>
+          </li>
+          <li class="step-card" data-reveal data-delay="1">
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3 data-i18n="st_j2_title">Complete planned checks</h3>
+            <p data-i18n="st_j2_desc">Before launch visits begin, students will complete planned ID and college checks.</p>
+          </li>
+          <li class="step-card" data-reveal data-delay="2">
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3 data-i18n="st_j3_title">Choose visits you like</h3>
+            <p data-i18n="st_j3_desc">Pick times and everyday activities that match your comfort and schedule.</p>
+          </li>
+          <li class="step-card" data-reveal data-delay="3">
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3 data-i18n="st_j4_title">Visit &amp; share feedback</h3>
+            <p data-i18n="st_j4_desc">Confirm arrival, enjoy the visit, close it together and share how it went.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Student FAQ -->
+    <section class="section section--soft" aria-labelledby="st-faq-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge" data-i18n="faq_badge">Questions</span>
+          <h2 id="st-faq-heading" data-i18n="st_faq_title">Questions students ask</h2>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="st_faq_q1">Do I need prior experience?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="st_faq_a1">No formal experience is needed — just kindness, patience and a willingness to help with everyday things like phones, errands or conversation.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="st_faq_q2">Can I choose which activities I help with?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="st_faq_a2">That is our plan. When we launch, you'll be able to share your interests — from tech help to chess or walks — so visits feel like a natural fit.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span data-i18n="st_faq_q3">Is joining the waitlist free?</span>
+              <span class="faq-toggle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14" /></svg>
+              </span>
+            </summary>
+            <div class="faq-answer">
+              <p data-i18n="st_faq_a3">Yes. Joining the waitlist is completely free and does not commit you to taking visits.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Closing CTA -->
+    <section class="section" aria-labelledby="st-cta-heading">
+      <div class="container">
+        <div class="cta-banner" data-reveal="scale">
+          <div>
+            <h2 id="st-cta-heading" data-i18n="st_cta_title">Ready to be part of the first wave?</h2>
+            <p data-i18n="st_cta_sub">Join the free student waitlist today — or reach out if you run a college club and want to collaborate.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--orange" href="#student-waitlist" data-waitlist="student">
+              <span data-i18n="st_cta_primary">Join student waitlist</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost-dark" href="work-with-us.html" data-page-link="work-with-us.html">
+              <span data-i18n="st_cta_partner">Running a college club?</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-row">
+            <span class="footer-logo-wrap">
+              <img class="footer-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="32" />
+            </span>
+            <p class="footer-brand" data-config="brand">TASKDO</p>
+          </div>
+          <p class="footer-status" data-i18n="footer_status">
+            Not launched yet. Waitlist open for families and college students (18+) in India.
+          </p>
+          <div class="footer-page-links">
+            <a href="index.html" data-page-link="index.html" data-i18n="nav_home">Home</a>
+            <a href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+            <a href="privacy.html" data-page-link="privacy.html" data-i18n="footer_privacy_link">Read our draft privacy notice</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <a id="link-whatsapp" class="footer-link" data-config-whatsapp href="https://wa.me/917470852682" target="_blank" rel="noopener noreferrer">
+            Message us on WhatsApp (+91 7470852682)
+          </a>
+          <a class="footer-link" data-config-link="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact%40taskdo.in" target="_blank" rel="noopener noreferrer">
+            contact@taskdo.in
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer_privacy_note">This website does not use analytics or tracking cookies.</p>
+        <a href="privacy.html" data-page-link="privacy.html" data-i18n="footer_privacy_link">Read our draft privacy notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
