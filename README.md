@@ -1,15 +1,15 @@
 # TASKDO — Coming soon website
 
-A plain HTML, CSS, and JavaScript "coming soon" website for **TASKDO**, a planned service in India where college students (18+) help older parents with shopping, errands, phone and app help, companionship, and hobbies. No medical or nursing work. No backend, database, login, payments, analytics, or tracking cookies.
+A plain HTML, CSS, and JavaScript "coming soon" website for **TASKDO**, a planned service in India where college students aged 18+ provide everyday help to women, men, children, and families. Activities include errands, phone and app help, companionship, learning, and hobbies. No medical or nursing work. No backend, database, login, payments, analytics, or tracking cookies.
 
 ## Files
 
-- `index.html` — main one-page site (glass sticky header with language picker, animated sun/moon Light/Dark toggle and Light, Dark, Teal, and Lavender theme options, scroll progress bar, split hero with `TASKDO` icon card, slow infinite activity photo carousel, dual-audience tab switcher, scroll-filling example visit timeline, help vs. will-not cards, 5-step process grid, dark planned-safety showcase band, coming soon roadmap, native `<details>` FAQ accordion, closing CTA banner, footer)
+- `index.html` — main one-page site (responsive glass header with English/Hindi picker and contact icons, animated sun/moon Light/Dark toggle, gradient backgrounds, activity carousel with ten examples, six-card services overview, dual-audience tab switcher, example visit timeline, help vs. will-not cards, planned-safety showcase, roadmap, FAQ, waitlist CTA, footer)
 - `privacy.html` — plain-language draft privacy notice (**draft — needs legal review**)
-- `styles.css` — mobile-first styles with Light, Dark, Teal, and Lavender themes, animated theme icons, `Plus Jakarta Sans` + `Inter` + `Noto Sans Devanagari` fonts, smooth CSS/scroll animations (respecting `prefers-reduced-motion`)
+- `styles.css` — mobile-first styles with Light and Dark modes, animated theme icons, `Plus Jakarta Sans` + `Inter` + `Noto Sans Devanagari` fonts, smooth CSS/scroll animations (respecting `prefers-reduced-motion`)
 - `script.js` — single `SITE_CONFIG` placeholder object, `TRANSLATIONS` object (`en` and `hi`), persistent theme selection, dual-audience tab logic, scroll progress/timeline fill, scroll-reveal observer, and link/language switching
 - `taskdo_icon.png` — `TASKDO` brand icon used in header, hero card, footer, favicon, and Open Graph tags
-- `images/` — illustrative activity photos (`activity-shopping.jpg`, `activity-phone.jpg`, `activity-walk.jpg`, `activity-chess.jpg`) used in the activity gallery and example visit timeline
+- `images/` — ten original activity illustrations used in the gallery and example visit timeline
 - `README.md` — this guide
 
 ## Before you launch

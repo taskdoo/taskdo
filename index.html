@@ -6,13 +6,13 @@
     <title>TASKDO — Coming soon</title>
     <meta
       name="description"
-      content="A planned service where college students (18+) help older parents in India with shopping, phones, companionship and hobbies. Coming soon."
+      content="Everyday help for women, men, children and families in India, provided by college students aged 18+. Coming soon."
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="TASKDO — Coming soon" />
     <meta
       property="og:description"
-      content="A planned service where college students (18+) help older parents in India with shopping, phones, companionship and hobbies. Coming soon."
+      content="Everyday help for women, men, children and families in India, provided by college students aged 18+. Coming soon."
     />
     <meta property="og:image" content="taskdo_icon.png" />
     <meta property="og:locale" content="en_IN" />
@@ -55,9 +55,26 @@
           </span>
         </a>
 
-        <nav class="header-nav" aria-label="Section navigation">
+        <button
+          class="mobile-nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-navigation"
+          data-nav-toggle
+          data-i18n-aria="nav_toggle_open_aria"
+          aria-label="Open navigation menu"
+        >
+          <svg class="mobile-nav-icon mobile-nav-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg class="mobile-nav-icon mobile-nav-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+
+        <nav class="header-nav" id="site-navigation" data-i18n-aria="nav_group_aria" aria-label="Section navigation">
           <a class="nav-link" href="#visit" data-i18n="nav_visit">Example visit</a>
-          <a class="nav-link" href="#help" data-i18n="nav_help">What we do</a>
+          <a class="nav-link" href="#services" data-i18n="nav_help">Our services</a>
           <a class="nav-link" href="#how" data-i18n="nav_how">How it works</a>
           <a class="nav-link" href="#safety" data-i18n="nav_safety">Safety</a>
           <a class="nav-link" href="#faq" data-i18n="nav_faq">FAQ</a>
@@ -95,14 +112,37 @@
                 <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
               </svg>
             </button>
-            <label class="theme-picker">
-              <select data-theme-select data-i18n-aria="theme_group_aria" aria-label="Choose theme">
-                <option value="light" data-i18n="theme_light">Light</option>
-                <option value="dark" data-i18n="theme_dark">Dark</option>
-                <option value="teal" data-i18n="theme_teal">Teal</option>
-                <option value="lavender" data-i18n="theme_lavender">Lavender</option>
-              </select>
-            </label>
+          </div>
+
+          <div class="header-contact" role="group" data-i18n-aria="contact_group_aria" aria-label="Contact TASKDO">
+            <a
+              class="header-contact-link"
+              data-config-icon="true"
+              data-config-link="email"
+              href="mailto:contact@taskdo.in"
+              aria-label="Email TASKDO"
+              title="Email TASKDO"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="m3 7 9 6 9-6" />
+              </svg>
+            </a>
+            <a
+              class="header-contact-link"
+              data-config-icon="true"
+              data-config-whatsapp
+              href="https://wa.me/917470852682"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Message TASKDO on WhatsApp"
+              title="Message TASKDO on WhatsApp"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.4 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.8a8.4 8.4 0 1 1 16.2-3.7Z" />
+                <path d="M8.8 8.2c.3-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.2.2-.2.4-.1.6.5.9 1.2 1.6 2.1 2 .2.1.4.1.6-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.3.4.5 0 .4-.2 1-.6 1.3-.4.4-1 .6-1.7.5-1-.1-2.3-.7-3.6-1.8-1.1-1-2-2.3-2.2-3.3-.3-.9-.1-1.7.2-2.2Z" />
+              </svg>
+            </a>
           </div>
 
           <a class="header-cta" href="#waitlist" data-i18n="nav_waitlist">
@@ -123,7 +163,7 @@
               <span data-i18n="hero_eyebrow">Coming soon in India</span>
             </p>
             <h1 id="hero-heading" class="hero-title" data-i18n="hero_title">
-              A college student nearby, to help your parents.
+              Everyday help for women, men and children — from 18+ college students.
             </h1>
             <p class="hero-subtext" data-i18n="hero_subtext">
               Help with shopping, phones and company, by the hour or day. Coming soon.
@@ -135,7 +175,7 @@
                 href="#waitlist"
                 data-waitlist="family"
               >
-                <span data-i18n="hero_btn_family">For my parents</span>
+                <span data-i18n="hero_btn_family">For someone who needs help</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 5l7 7-7 7" />
                 </svg>
@@ -196,7 +236,7 @@
                 <img
                   class="hero-card-logo"
                   src="taskdo_icon.png"
-                  alt="TASKDO — students helping older parents"
+                  alt="TASKDO — everyday help from college students aged 18+"
                   width="240"
                   height="160"
                 />
@@ -257,10 +297,10 @@
 
     <figure class="activity-card">
       <img
-        src="images/activity-shopping.png"
-        alt="A smiling Indian college student helping an older Indian woman carry a cloth bag of fresh vegetables at a neighbourhood market."
+        src="images/activity-shopping-market-grocery-errands.webp"
+        alt="A college student and a woman choosing fresh vegetables together at a neighbourhood market."
         data-i18n-alt="act_1_alt"
-        loading="lazy"
+        loading="eager"
         width="1024"
         height="768"
       />
@@ -272,10 +312,10 @@
 
     <figure class="activity-card">
       <img
-        src="images/activity-phone.png"
-        alt="A smiling Indian college student sitting beside an older Indian man on a sofa, showing him how to use his smartphone."
+        src="images/activity-tech-help-phone-app-video-calls.webp"
+        alt="A college student showing a man how to use his smartphone at home."
         data-i18n-alt="act_2_alt"
-        loading="lazy"
+        loading="eager"
         width="1024"
         height="768"
       />
@@ -287,10 +327,10 @@
 
     <figure class="activity-card">
       <img
-        src="images/activity-walk.png"
-        alt="A smiling Indian college student walking and chatting with an older Indian woman on a sunlit park path."
+        src="images/activity-companionship-morning-walks-chats.webp"
+        alt="A college student and a neighbour enjoying a friendly walk together in a sunny park."
         data-i18n-alt="act_3_alt"
-        loading="lazy"
+        loading="eager"
         width="1024"
         height="768"
       />
@@ -302,10 +342,10 @@
 
     <figure class="activity-card">
       <img
-        src="images/activity-chess.png"
-        alt="An older Indian man and a young Indian college student laughing together over a wooden chess board with two cups of chai."
+        src="images/activity-hobbies-tea-chess.webp"
+        alt="Two people smiling as they play chess together at home."
         data-i18n-alt="act_4_alt"
-        loading="lazy"
+        loading="eager"
         width="1024"
         height="768"
       />
@@ -315,27 +355,67 @@
       </figcaption>
     </figure>
 
-    <!-- Musical activities -->
+    <!-- A TASKDO student team helping a child learn -->
 
     <figure class="activity-card">
       <img
-        src="images/activity-music.png"
-        alt="An older Indian person enjoying a musical activity with a young volunteer."
+        src="images/activity-learning-study-time-with-a-child.webp"
+        alt="Two college students working with a child at a table on a colorful school lesson."
         data-i18n-alt="act_5_alt"
-        loading="lazy"
+        loading="eager"
         width="1024"
         height="768"
       />
       <figcaption class="activity-caption">
-        <span class="activity-tag activity-tag--blue" data-i18n="act_5_tag">Music</span>
-        <span class="activity-title" data-i18n="act_5_title">Music &amp; singing together</span>
+        <span class="activity-tag activity-tag--blue" data-i18n="act_5_tag">Learning</span>
+        <span class="activity-title" data-i18n="act_5_title">Study time with a child</span>
+      </figcaption>
+    </figure>
+
+    <figure class="activity-card">
+      <img src="images/activity-reading-books-shared-stories.webp" alt="A college student and a woman sharing a book and reading together." data-i18n-alt="act_6_alt" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption">
+        <span class="activity-tag" data-i18n="act_6_tag">Reading</span>
+        <span class="activity-title" data-i18n="act_6_title">Books &amp; shared stories</span>
+      </figcaption>
+    </figure>
+
+    <figure class="activity-card">
+      <img src="images/activity-gardening-plants-garden-time.webp" alt="A man and a college student planting flowers together in a sunny garden." data-i18n-alt="act_7_alt" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption">
+        <span class="activity-tag activity-tag--green" data-i18n="act_7_tag">Gardening</span>
+        <span class="activity-title" data-i18n="act_7_title">Plants &amp; garden time</span>
+      </figcaption>
+    </figure>
+
+    <figure class="activity-card">
+      <img src="images/activity-cooking-simple-meals-together.webp" alt="Two women preparing a simple meal together in a bright kitchen." data-i18n-alt="act_8_alt" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption">
+        <span class="activity-tag activity-tag--orange" data-i18n="act_8_tag">Cooking</span>
+        <span class="activity-title" data-i18n="act_8_title">Simple meals together</span>
+      </figcaption>
+    </figure>
+
+    <figure class="activity-card">
+      <img src="images/activity-creative-time-arts-crafts-creativity.webp" alt="A college student and a woman making a colorful art project together." data-i18n-alt="act_9_alt" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption">
+        <span class="activity-tag activity-tag--blue" data-i18n="act_9_tag">Creative time</span>
+        <span class="activity-title" data-i18n="act_9_title">Arts, crafts &amp; creativity</span>
+      </figcaption>
+    </figure>
+
+    <figure class="activity-card">
+      <img src="images/activity-game-time-board-games-for-everyone.webp" alt="Friends of different ages smiling and playing a board game together." data-i18n-alt="act_10_alt" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption">
+        <span class="activity-tag" data-i18n="act_10_tag">Game time</span>
+        <span class="activity-title" data-i18n="act_10_title">Board games for everyone</span>
       </figcaption>
     </figure>
 
     <!-- Duplicate set for seamless infinite scroll -->
 
     <figure class="activity-card" aria-hidden="true">
-      <img src="images/activity-shopping.png" alt="" loading="lazy" width="1024" height="768" />
+      <img src="images/activity-shopping-market-grocery-errands.webp" alt="" loading="eager" width="1024" height="768" />
       <figcaption class="activity-caption">
         <span class="activity-tag activity-tag--green" data-i18n="act_1_tag">Shopping</span>
         <span class="activity-title" data-i18n="act_1_title">Market &amp; grocery errands</span>
@@ -343,7 +423,7 @@
     </figure>
 
     <figure class="activity-card" aria-hidden="true">
-      <img src="images/activity-phone.png" alt="" loading="lazy" width="1024" height="768" />
+      <img src="images/activity-tech-help-phone-app-video-calls.webp" alt="" loading="eager" width="1024" height="768" />
       <figcaption class="activity-caption">
         <span class="activity-tag activity-tag--blue" data-i18n="act_2_tag">Tech help</span>
         <span class="activity-title" data-i18n="act_2_title">Phone, app &amp; video calls</span>
@@ -351,7 +431,7 @@
     </figure>
 
     <figure class="activity-card" aria-hidden="true">
-      <img src="images/activity-walk.png" alt="" loading="lazy" width="1024" height="768" />
+      <img src="images/activity-companionship-morning-walks-chats.webp" alt="" loading="eager" width="1024" height="768" />
       <figcaption class="activity-caption">
         <span class="activity-tag activity-tag--green" data-i18n="act_3_tag">Companionship</span>
         <span class="activity-title" data-i18n="act_3_title">Morning walks &amp; chats</span>
@@ -359,7 +439,7 @@
     </figure>
 
     <figure class="activity-card" aria-hidden="true">
-      <img src="images/activity-chess.png" alt="" loading="lazy" width="1024" height="768" />
+      <img src="images/activity-hobbies-tea-chess.webp" alt="" loading="eager" width="1024" height="768" />
       <figcaption class="activity-caption">
         <span class="activity-tag" data-i18n="act_4_tag">Hobbies</span>
         <span class="activity-title" data-i18n="act_4_title">Tea &amp; a game of chess</span>
@@ -367,11 +447,33 @@
     </figure>
 
     <figure class="activity-card" aria-hidden="true">
-      <img src="images/activity-music.png" alt="" loading="lazy" width="1024" height="768" />
-      <figcaption class="activity-caption">
-        <span class="activity-tag activity-tag--blue" data-i18n="act_5_tag">Music</span>
-        <span class="activity-title" data-i18n="act_5_title">Music &amp; singing together</span>
-      </figcaption>
+      <img src="images/activity-learning-study-time-with-a-child.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag activity-tag--blue" data-i18n="act_5_tag">Learning</span><span class="activity-title" data-i18n="act_5_title">Study time with a child</span></figcaption>
+    </figure>
+
+    <figure class="activity-card" aria-hidden="true">
+      <img src="images/activity-reading-books-shared-stories.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag" data-i18n="act_6_tag">Reading</span><span class="activity-title" data-i18n="act_6_title">Books &amp; shared stories</span></figcaption>
+    </figure>
+
+    <figure class="activity-card" aria-hidden="true">
+      <img src="images/activity-gardening-plants-garden-time.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag activity-tag--green" data-i18n="act_7_tag">Gardening</span><span class="activity-title" data-i18n="act_7_title">Plants &amp; garden time</span></figcaption>
+    </figure>
+
+    <figure class="activity-card" aria-hidden="true">
+      <img src="images/activity-cooking-simple-meals-together.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag activity-tag--orange" data-i18n="act_8_tag">Cooking</span><span class="activity-title" data-i18n="act_8_title">Simple meals together</span></figcaption>
+    </figure>
+
+    <figure class="activity-card" aria-hidden="true">
+      <img src="images/activity-creative-time-arts-crafts-creativity.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag activity-tag--blue" data-i18n="act_9_tag">Creative time</span><span class="activity-title" data-i18n="act_9_title">Arts, crafts &amp; creativity</span></figcaption>
+    </figure>
+
+    <figure class="activity-card" aria-hidden="true">
+      <img src="images/activity-game-time-board-games-for-everyone.webp" alt="" loading="eager" width="1024" height="768" />
+      <figcaption class="activity-caption"><span class="activity-tag" data-i18n="act_10_tag">Game time</span><span class="activity-title" data-i18n="act_10_title">Board games for everyone</span></figcaption>
     </figure>
 
   </div>
@@ -384,13 +486,70 @@
         </div>
       </section>
 
+      <section class="section section--soft" id="services" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-header" data-reveal>
+            <span class="pill-badge pill-badge--green" data-i18n="services_badge">Everyday support</span>
+            <h2 id="services-heading" data-i18n="services_title">Practical help, shaped around your needs</h2>
+            <p class="section-intro" data-i18n="services_intro">
+              TASKDO plans to connect people and families with friendly, non-medical support from college students aged 18+.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card" data-reveal>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.4a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.5L21 9H6" /><circle cx="10" cy="21" r="1" /><circle cx="18" cy="21" r="1" /></svg>
+              </span>
+              <h3 data-i18n="service_1_title">Shopping &amp; local errands</h3>
+              <p data-i18n="service_1_desc">Make a grocery run, pick up everyday essentials, or get help with nearby errands.</p>
+            </article>
+            <article class="service-card" data-reveal data-delay="1">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2" /><path d="M11 18h2m-5-12h8" /></svg>
+              </span>
+              <h3 data-i18n="service_2_title">Phone &amp; digital help</h3>
+              <p data-i18n="service_2_desc">Learn to use a phone, app, video call, or other everyday technology at your own pace.</p>
+            </article>
+            <article class="service-card" data-reveal data-delay="2">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" /><path d="M8 7h8m-8 4h8" /></svg>
+              </span>
+              <h3 data-i18n="service_3_title">Learning &amp; study time</h3>
+              <p data-i18n="service_3_desc">Get friendly support with reading, homework, and learning activities. A parent or guardian should be involved when helping children.</p>
+            </article>
+            <article class="service-card" data-reveal>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2m4-8 2-2m-18 2L1 4" /></svg>
+              </span>
+              <h3 data-i18n="service_4_title">Walks &amp; companionship</h3>
+              <p data-i18n="service_4_desc">Enjoy a relaxed walk, conversation, or a little company during the day.</p>
+            </article>
+            <article class="service-card" data-reveal data-delay="1">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" /></svg>
+              </span>
+              <h3 data-i18n="service_5_title">Hobbies &amp; games</h3>
+              <p data-i18n="service_5_desc">Share a book, play chess or board games, make art, or spend time on a favourite hobby.</p>
+            </article>
+            <article class="service-card" data-reveal data-delay="2">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="10" cy="7" r="4" /><path d="M20 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" /></svg>
+              </span>
+              <h3 data-i18n="service_6_title">Flexible family support</h3>
+              <p data-i18n="service_6_desc">Choose a visit length and everyday task that suits your household, with clear non-medical boundaries.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <!-- 3. Split-Door Audience Switcher (TimBuckDo-inspired) -->
       <section class="section" aria-labelledby="portal-heading">
         <div class="container">
           <div class="section-header" data-reveal>
             <span class="pill-badge" data-i18n="portal_badge">Two worlds, one platform</span>
             <h2 id="portal-heading" data-i18n="portal_title">
-              Built for both families and college students
+              For everyone who needs help — and 18+ students who provide it
             </h2>
             <p class="section-intro" data-i18n="portal_intro">
               Switch below to see how TASKDO is planned to work for your side before we launch.
@@ -408,7 +567,7 @@
               tabindex="0"
               data-i18n="portal_tab_family"
             >
-              For families &amp; parents
+              For people &amp; families
             </button>
             <button
               type="button"
@@ -435,10 +594,10 @@
                 Reliable everyday company when you can't be there
               </h3>
               <p data-i18n="portal_family_desc">
-                Book a nearby college student (18+) by the hour or day for shopping, tech help, conversation, and hobbies — with clear boundaries and no medical work.
+                Arrange a nearby college student (18+) by the hour or day for a woman, man, child or family member who could use help with daily tasks, learning or companionship. Visits are non-medical; a parent or guardian should be involved for children.
               </p>
               <a class="btn btn--orange" href="#waitlist" data-waitlist="family">
-                <span data-i18n="portal_family_cta">Join family waitlist</span>
+                <span data-i18n="portal_family_cta">Join the help waitlist</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 5l7 7-7 7" />
                 </svg>
@@ -479,7 +638,7 @@
                 Meaningful, flexible help near your campus
               </h3>
               <p data-i18n="portal_student_desc">
-                Spend a couple of hours helping an older neighbour with errands, smartphones, or a game of chess — clear expectations and strictly non-medical.
+                Spend a couple of hours helping people in your community — women, men or children — with everyday tasks, learning or a shared hobby. Visits are strictly non-medical.
               </p>
               <a class="btn btn--blue" href="#waitlist" data-waitlist="student">
                 <span data-i18n="portal_student_cta">Join student waitlist</span>
@@ -524,7 +683,7 @@
               A visit, hour by hour
             </h2>
             <p class="section-intro" data-i18n="timeline_intro">
-              Every visit is planned around what your parent wants to do that day. Here is one simple two-hour example.
+              Every visit is planned around what the person being helped wants to do that day. Here is one simple two-hour example.
             </p>
             <div class="duration-box">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -567,8 +726,8 @@
                   <div style="flex: 1 1 auto; min-width: 0;">
                     <div class="timeline-photo-mobile">
                       <img
-                        src="images/activity-shopping.png"
-                        alt="A smiling Indian college student helping an older Indian woman carry a cloth bag of fresh vegetables at a neighbourhood market."
+                        src="images/activity-shopping-market-grocery-errands.webp"
+                        alt="A college student and a woman choosing fresh vegetables together at a neighbourhood market."
                         data-i18n-alt="act_1_alt"
                         loading="lazy"
                         width="1024"
@@ -583,7 +742,7 @@
                   </div>
                   <div class="timeline-thumb">
                     <img
-                      src="images/activity-shopping.png"
+                      src="images/activity-shopping-market-grocery-errands.webp"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
@@ -600,8 +759,8 @@
                   <div style="flex: 1 1 auto; min-width: 0;">
                     <div class="timeline-photo-mobile">
                       <img
-                        src="images/activity-phone.png"
-                        alt="A smiling Indian college student sitting beside an older Indian man on a sofa, showing him how to use his smartphone."
+                        src="images/activity-tech-help-phone-app-video-calls.webp"
+                        alt="A college student showing a man how to use his smartphone at home."
                         data-i18n-alt="act_2_alt"
                         loading="lazy"
                         width="1024"
@@ -616,7 +775,7 @@
                   </div>
                   <div class="timeline-thumb">
                     <img
-                      src="images/activity-phone.png"
+                      src="images/activity-tech-help-phone-app-video-calls.webp"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
@@ -633,8 +792,8 @@
                   <div style="flex: 1 1 auto; min-width: 0;">
                     <div class="timeline-photo-mobile">
                       <img
-                        src="images/activity-chess.png"
-                        alt="An older Indian man and a young Indian college student laughing together over a wooden chess board with two cups of chai."
+                        src="images/activity-hobbies-tea-chess.webp"
+                        alt="Two people smiling as they play chess together at home."
                         data-i18n-alt="act_4_alt"
                         loading="lazy"
                         width="1024"
@@ -649,7 +808,7 @@
                   </div>
                   <div class="timeline-thumb">
                     <img
-                      src="images/activity-chess.png"
+                      src="images/activity-hobbies-tea-chess.webp"
                       alt=""
                       aria-hidden="true"
                       loading="lazy"
@@ -789,7 +948,7 @@
               <span class="step-num" aria-hidden="true">3</span>
               <h3 data-i18n="step_3_title">Book</h3>
               <p data-i18n="step_3_desc">
-                Choose a time by the hour or day for the help your parent wants.
+                Choose a time by the hour or day for the everyday help you need.
               </p>
             </li>
             <li class="step-card" data-reveal data-delay="3">
@@ -905,7 +1064,7 @@
             <li class="soon-card" data-reveal>
               <h3 data-i18n="soon_1_title">Family account</h3>
               <p data-i18n="soon_1_desc">
-                One simple place for adult children to manage bookings and notes for parents.
+                One simple place for people and families to manage bookings and visit notes.
               </p>
             </li>
             <li class="soon-card" data-reveal data-delay="1">
@@ -956,7 +1115,7 @@
               </summary>
               <div class="faq-answer">
                 <p data-i18n="faq_a2">
-                  Adult children looking for help for their older parents, older parents themselves, and college students aged 18 or older in India.
+                  Women, men, children (with a parent or guardian involved) and families who need everyday, non-medical help, as well as college students aged 18 or older in India who want to provide it.
                 </p>
               </div>
             </details>
@@ -1006,7 +1165,7 @@
             </div>
             <div class="cta-actions">
               <a class="btn btn--orange" href="#waitlist" data-waitlist="family">
-                <span data-i18n="hero_btn_family">For my parents</span>
+                <span data-i18n="hero_btn_family">For someone who needs help</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 5l7 7-7 7" />
                 </svg>
@@ -1049,6 +1208,7 @@
             <a
               id="link-whatsapp"
               class="footer-link"
+              data-config-whatsapp
               href="https://wa.me/917470852682"
               target="_blank"
               rel="noopener noreferrer"

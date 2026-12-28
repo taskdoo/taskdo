@@ -19,7 +19,7 @@ const TRANSLATIONS = {
     // Metadata
     meta_title: "{BRAND_NAME} — Coming soon",
     meta_description:
-      "A planned service where college students (18+) help older parents in India with shopping, phones, companionship and hobbies. Coming soon.",
+      "Everyday help for women, men, children and families in India, provided by college students aged 18+. Coming soon.",
     privacy_meta_title: "Privacy notice — {BRAND_NAME}",
     privacy_meta_description:
       "Plain-language draft privacy notice explaining what the {BRAND_NAME} waitlist form collects, where it is stored, and how to request deletion.",
@@ -28,15 +28,14 @@ const TRANSLATIONS = {
     skip_to_main: "Skip to main content",
     brand_home_aria: "{BRAND_NAME} home",
     lang_group_aria: "Choose language",
-    theme_group_aria: "Choose theme",
-    theme_light: "Light",
-    theme_dark: "Dark",
+    nav_group_aria: "Section navigation",
+    contact_group_aria: "Contact TASKDO",
+    nav_toggle_open_aria: "Open navigation menu",
+    nav_toggle_close_aria: "Close navigation menu",
     theme_toggle_dark: "Switch to dark mode",
     theme_toggle_light: "Switch to light mode",
-    theme_teal: "Teal",
-    theme_lavender: "Lavender",
     nav_visit: "Example visit",
-    nav_help: "What we do",
+    nav_help: "Our services",
     nav_how: "How it works",
     nav_safety: "Safety",
     nav_faq: "FAQ",
@@ -45,10 +44,10 @@ const TRANSLATIONS = {
 
     // Hero
     hero_eyebrow: "Coming soon in India",
-    hero_title: "A college student nearby, to help your parents.",
+    hero_title: "Everyday help for women, men and children — from 18+ college students.",
     hero_subtext:
-      "Help with shopping, phones and company, by the hour or day. Coming soon.",
-    hero_btn_family: "For my parents",
+      "A helping hand with daily tasks, learning and companionship for anyone who needs it. Coming soon.",
+    hero_btn_family: "For someone who needs help",
     hero_btn_student: "I'm a student",
     hero_meta_1: "Students 18+ only",
     hero_meta_2: "Non-medical, everyday help",
@@ -82,37 +81,79 @@ const TRANSLATIONS = {
     act_1_tag: "Shopping",
     act_1_title: "Market & grocery errands",
     act_1_alt:
-      "A smiling Indian college student helping an older Indian woman carry a cloth bag of fresh vegetables at a neighbourhood market.",
+      "A college student and a woman choosing fresh vegetables together at a neighbourhood market.",
     act_2_tag: "Tech help",
     act_2_title: "Phone, app & video calls",
     act_2_alt:
-      "A smiling Indian college student sitting beside an older Indian man on a sofa, showing him how to use his smartphone.",
+      "A college student showing a man how to use his smartphone at home.",
     act_3_tag: "Companionship",
     act_3_title: "Morning walks & chats",
     act_3_alt:
-      "A smiling Indian college student walking and chatting with an older Indian woman on a sunlit park path.",
+      "A college student and a neighbour enjoying a friendly walk together in a sunny park.",
     act_4_tag: "Hobbies",
     act_4_title: "Tea & a game of chess",
     act_4_alt:
-      "An older Indian man and a young Indian college student laughing together over a wooden chess board with two cups of chai.",
+      "Two people smiling as they play chess together at home.",
+    act_5_tag: "Learning",
+    act_5_title: "Study time with a child",
+    act_5_alt: "Two college students working with a child at a table on a colorful school lesson.",
+    act_6_tag: "Reading",
+    act_6_title: "Books & shared stories",
+    act_6_alt: "A college student and a woman sharing a book and reading together.",
+    act_7_tag: "Gardening",
+    act_7_title: "Plants & garden time",
+    act_7_alt: "A man and a college student planting flowers together in a sunny garden.",
+    act_8_tag: "Cooking",
+    act_8_title: "Simple meals together",
+    act_8_alt: "Two women preparing a simple meal together in a bright kitchen.",
+    act_9_tag: "Creative time",
+    act_9_title: "Arts, crafts & creativity",
+    act_9_alt: "A college student and a woman making a colorful art project together.",
+    act_10_tag: "Game time",
+    act_10_title: "Board games for everyone",
+    act_10_alt: "Friends of different ages smiling and playing a board game together.",
+
+    // Services overview
+    services_badge: "Planned services",
+    services_title: "Practical help, shaped around your needs",
+    services_intro:
+      "TASKDO plans to connect people and families with friendly, non-medical support from college students aged 18+.",
+    service_1_title: "Shopping & local errands",
+    service_1_desc:
+      "Make a grocery run, pick up everyday essentials, or get help with nearby errands.",
+    service_2_title: "Phone & digital help",
+    service_2_desc:
+      "Learn to use a phone, app, video call, or other everyday technology at your own pace.",
+    service_3_title: "Learning & study time",
+    service_3_desc:
+      "Get friendly support with reading, homework, and learning activities. A parent or guardian should be involved when helping children.",
+    service_4_title: "Walks & companionship",
+    service_4_desc:
+      "Enjoy a relaxed walk, conversation, or a little company during the day.",
+    service_5_title: "Hobbies & games",
+    service_5_desc:
+      "Share a book, play chess or board games, make art, or spend time on a favourite hobby.",
+    service_6_title: "Flexible family support",
+    service_6_desc:
+      "Choose a visit length and everyday task that suits your household, with clear non-medical boundaries.",
 
     // Split-door audience switcher
     portal_badge: "Two worlds, one platform",
-    portal_title: "Built for both families and college students",
+    portal_title: "For everyone who needs help — and 18+ students who provide it",
     portal_intro:
       "Switch below to see how {BRAND_NAME} is planned to work for your side before we launch.",
-    portal_tab_family: "For families & parents",
+    portal_tab_family: "For people & families",
     portal_tab_student: "For college students (18+)",
-    portal_family_title: "Reliable everyday company when you can't be there",
+    portal_family_title: "Everyday help for the people who matter to you",
     portal_family_desc:
-      "Book a nearby college student (18+) by the hour or day for shopping, tech help, conversation, and hobbies — with clear boundaries and no medical work.",
+      "Arrange a nearby college student (18+) by the hour or day for a woman, man, child or family member who could use help with daily tasks, learning or companionship. Visits are non-medical; a parent or guardian should be involved for children.",
     portal_family_p1: "Clear arrival and end-of-visit confirmation",
     portal_family_p2: "Everyday help with groceries, phones, and apps",
     portal_family_p3: "No handling of cash, cards, PINs, or OTPs",
-    portal_family_cta: "Join family waitlist",
+    portal_family_cta: "Join the help waitlist",
     portal_student_title: "Meaningful, flexible help near your campus",
     portal_student_desc:
-      "Spend a couple of hours helping an older neighbour with errands, smartphones, or a game of chess — clear expectations and strictly non-medical.",
+      "Spend a couple of hours helping people in your community — women, men or children — with everyday tasks, learning or a shared hobby. Visits are strictly non-medical.",
     portal_student_p1: "Open to college students aged 18 or older in India",
     portal_student_p2: "Flexible visits by the hour or day",
     portal_student_p3: "Simple everyday tasks, no nursing or lifting",
@@ -122,7 +163,7 @@ const TRANSLATIONS = {
     timeline_label: "Example visit",
     timeline_title: "A visit, hour by hour",
     timeline_intro:
-      "Every visit is planned around what your parent wants to do that day. Here is one simple two-hour example.",
+      "Every visit is planned around what the person being helped wants to do that day. Here is one simple two-hour example.",
     timeline_duration: "2-hour example · 5 clear stops",
     timeline_1_time: "10:00",
     timeline_1_title: "Student arrives and the family confirms",
@@ -173,7 +214,7 @@ const TRANSLATIONS = {
     step_2_title: "Get verified",
     step_2_desc: "Before visits begin, participants will complete our planned checks.",
     step_3_title: "Book",
-    step_3_desc: "Choose a time by the hour or day for the help your parent wants.",
+    step_3_desc: "Choose a time by the hour or day for the everyday help you need.",
     step_4_title: "Confirm arrival",
     step_4_desc: "Both the student and the family confirm when the visit starts.",
     step_5_title: "Give feedback",
@@ -200,7 +241,7 @@ const TRANSLATIONS = {
     soon_intro:
       "Other features we plan to build after our initial rollout:",
     soon_1_title: "Family account",
-    soon_1_desc: "One simple place for adult children to manage bookings and notes for parents.",
+    soon_1_desc: "One simple place for people and families to manage bookings and visit notes.",
     soon_2_title: "Booking by phone or WhatsApp",
     soon_2_desc: "An option to request visits without needing to use a full website or app.",
     soon_3_title: "Hobby and skill sharing",
@@ -214,7 +255,7 @@ const TRANSLATIONS = {
       "We have not set a launch date yet. This page is only to share the idea and collect waitlist interest. We will contact people on the waitlist when we are ready to start.",
     faq_q2: "Who can join?",
     faq_a2:
-      "Adult children looking for help for their older parents, older parents themselves, and college students aged 18 or older in India.",
+      "Women, men, children (with a parent or guardian involved) and families who need everyday, non-medical help, as well as college students aged 18 or older in India who want to provide it.",
     faq_q3: "What can't students do?",
     faq_a3:
       "Students will not do any medical or nursing work — no injections, medicines, bathing, or lifting. They also will not handle cash, bank cards, PINs, or OTPs.",
@@ -229,7 +270,7 @@ const TRANSLATIONS = {
 
     // Footer
     footer_status:
-      "Not launched yet. Waitlist open for families and college students (18+) in India.",
+      "Not launched yet. Waitlist open to people and families who need help, and college students (18+) who can provide it.",
     footer_whatsapp_label: "Message us on WhatsApp",
     footer_whatsapp_placeholder: "WhatsApp (WHATSAPP_NUMBER)",
     footer_email_label: "Email us",
@@ -248,7 +289,7 @@ const TRANSLATIONS = {
     privacy_s1_item1: "Your name",
     privacy_s1_item2: "Your phone number",
     privacy_s1_item3: "Your area or neighbourhood",
-    privacy_s1_item4: "Your interest (joining for a parent or as a student)",
+    privacy_s1_item4: "Your interest (seeking everyday help or joining as a student)",
     privacy_s2_title: "Why we collect it",
     privacy_s2_body:
       "We collect these details only to understand where families and students are interested, and to contact you with updates when {BRAND_NAME} is ready to launch. We do not sell your information.",
@@ -270,7 +311,7 @@ const TRANSLATIONS = {
     // Metadata
     meta_title: "{BRAND_NAME} — जल्द आ रहा है",
     meta_description:
-      "एक प्रस्तावित सेवा जहाँ कॉलेज छात्र (18+) भारत में बुज़ुर्ग माता-पिता की खरीदारी, फ़ोन, साथ और शौक में मदद करेंगे। जल्द आ रहा है।",
+      "भारत में महिलाओं, पुरुषों, बच्चों और परिवारों के लिए रोज़मर्रा की मदद — 18+ कॉलेज छात्रों द्वारा। जल्द आ रहा है।",
     privacy_meta_title: "गोपनीयता सूचना — {BRAND_NAME}",
     privacy_meta_description:
       "{BRAND_NAME} वेटलिस्ट फ़ॉर्म क्या जानकारी लेता है, वह कहाँ सुरक्षित रखी जाती है, और उसे हटवाने का तरीका।",
@@ -279,15 +320,14 @@ const TRANSLATIONS = {
     skip_to_main: "मुख्य सामग्री पर जाएँ",
     brand_home_aria: "{BRAND_NAME} मुख्य पृष्ठ",
     lang_group_aria: "भाषा चुनें",
-    theme_group_aria: "थीम चुनें",
-    theme_light: "हल्की",
-    theme_dark: "गहरी",
+    nav_group_aria: "अनुभाग नेविगेशन",
+    contact_group_aria: "TASKDO से संपर्क करें",
+    nav_toggle_open_aria: "नेविगेशन मेनू खोलें",
+    nav_toggle_close_aria: "नेविगेशन मेनू बंद करें",
     theme_toggle_dark: "डार्क मोड चालू करें",
     theme_toggle_light: "लाइट मोड चालू करें",
-    theme_teal: "टील",
-    theme_lavender: "लैवेंडर",
     nav_visit: "उदाहरण मुलाक़ात",
-    nav_help: "हम क्या करेंगे",
+    nav_help: "हमारी सेवाएँ",
     nav_how: "प्रक्रिया",
     nav_safety: "सुरक्षा",
     nav_faq: "सवाल",
@@ -296,10 +336,10 @@ const TRANSLATIONS = {
 
     // Hero
     hero_eyebrow: "भारत में जल्द आ रहा है",
-    hero_title: "आपके माता-पिता की मदद के लिए, पास का एक कॉलेज छात्र।",
+    hero_title: "महिलाओं, पुरुषों और बच्चों के लिए रोज़मर्रा की मदद — 18+ कॉलेज छात्रों से।",
     hero_subtext:
-      "खरीदारी, फ़ोन और साथ में मदद, घंटे या दिन के हिसाब से। जल्द आ रहा है।",
-    hero_btn_family: "मेरे माता-पिता के लिए",
+      "रोज़मर्रा के कामों, सीखने और साथ के लिए ज़रूरतमंद किसी भी व्यक्ति को मदद। जल्द आ रहा है।",
+    hero_btn_family: "मदद चाहने वाले किसी व्यक्ति के लिए",
     hero_btn_student: "मैं एक छात्र हूँ",
     hero_meta_1: "केवल 18+ छात्र",
     hero_meta_2: "रोज़मर्रा की गैर-चिकित्सीय मदद",
@@ -333,37 +373,79 @@ const TRANSLATIONS = {
     act_1_tag: "खरीदारी",
     act_1_title: "बाज़ार और किराना के काम",
     act_1_alt:
-      "एक मुस्कुराता हुआ भारतीय कॉलेज छात्र मोहल्ले के बाज़ार में बुज़ुर्ग महिला को ताज़ी सब्ज़ियों से भरा थैला पकड़ने में मदद कर रहा है।",
+      "एक कॉलेज छात्र और महिला मोहल्ले के बाज़ार में साथ ताज़ी सब्ज़ियाँ चुन रहे हैं।",
     act_2_tag: "फ़ोन मदद",
     act_2_title: "फ़ोन, ऐप और वीडियो कॉल",
     act_2_alt:
-      "एक मुस्कुराती हुई भारतीय कॉलेज छात्रा सोफ़े पर एक बुज़ुर्ग व्यक्ति के साथ बैठकर उन्हें स्मार्टफोन चलाना सिखा रही है।",
+      "एक कॉलेज छात्र घर पर एक पुरुष को स्मार्टफोन चलाना सिखा रहा है।",
     act_3_tag: "साथ और बातचीत",
     act_3_title: "सुबह की सैर और गपशप",
     act_3_alt:
-      "धूप से भरे पार्क के रास्ते पर एक कॉलेज छात्रा और एक बुज़ुर्ग महिला मुस्कुराते हुए साथ टहल और बातचीत कर रही हैं।",
+      "एक कॉलेज छात्र और पड़ोसी धूप वाले पार्क में साथ सैर कर रहे हैं।",
     act_4_tag: "शौक और खेल",
     act_4_title: "चाय और शतरंज का खेल",
     act_4_alt:
-      "एक बुज़ुर्ग व्यक्ति और एक कॉलेज छात्र मेज़ पर चाय के दो कप के साथ शतरंज खेलते हुए हँस रहे हैं।",
+      "दो लोग घर पर साथ शतरंज खेलते हुए मुस्कुरा रहे हैं।",
+    act_5_tag: "पढ़ाई",
+    act_5_title: "बच्चे के साथ पढ़ाई का समय",
+    act_5_alt: "दो कॉलेज छात्र एक बच्चे को मेज़ पर रंगीन पाठ पढ़ने में मदद कर रहे हैं।",
+    act_6_tag: "पढ़ना",
+    act_6_title: "किताबें और कहानियाँ",
+    act_6_alt: "एक कॉलेज छात्र और एक महिला साथ में किताब पढ़ रहे हैं।",
+    act_7_tag: "बाग़वानी",
+    act_7_title: "पौधे और बगीचे का समय",
+    act_7_alt: "एक पुरुष और कॉलेज छात्र धूप वाले बगीचे में साथ फूल लगा रहे हैं।",
+    act_8_tag: "खाना बनाना",
+    act_8_title: "साथ में सरल खाना बनाना",
+    act_8_alt: "दो महिलाएँ रोशन रसोई में साथ मिलकर सरल खाना बना रही हैं।",
+    act_9_tag: "रचनात्मक समय",
+    act_9_title: "कला, शिल्प और रचनात्मकता",
+    act_9_alt: "एक कॉलेज छात्र और महिला साथ में रंगीन कला बना रहे हैं।",
+    act_10_tag: "खेल का समय",
+    act_10_title: "सबके लिए बोर्ड गेम",
+    act_10_alt: "अलग-अलग उम्र के दोस्त मुस्कुराते हुए साथ बोर्ड गेम खेल रहे हैं।",
+
+    // Services overview
+    services_badge: "प्रस्तावित सेवाएँ",
+    services_title: "आपकी ज़रूरत के अनुसार व्यावहारिक मदद",
+    services_intro:
+      "TASKDO उन लोगों और परिवारों को 18+ कॉलेज छात्रों से दोस्ताना, गैर-चिकित्सीय मदद दिलाने की योजना रखता है जिन्हें अतिरिक्त सहारे की ज़रूरत है।",
+    service_1_title: "खरीदारी और आस-पास के काम",
+    service_1_desc:
+      "किराने का सामान लाएँ, रोज़मर्रा की ज़रूरतें खरीदें या पास के कामों में मदद पाएँ।",
+    service_2_title: "फ़ोन और डिजिटल मदद",
+    service_2_desc:
+      "अपनी गति से फ़ोन, ऐप, वीडियो कॉल या रोज़मर्रा की तकनीक चलाना सीखें।",
+    service_3_title: "सीखना और पढ़ाई",
+    service_3_desc:
+      "पढ़ने, होमवर्क और सीखने की गतिविधियों में दोस्ताना मदद पाएँ। बच्चों की मदद के समय माता-पिता या अभिभावक शामिल हों।",
+    service_4_title: "सैर और साथ",
+    service_4_desc:
+      "आराम से टहलें, बातचीत करें या दिन में किसी का साथ पाएँ।",
+    service_5_title: "शौक और खेल",
+    service_5_desc:
+      "किताब पढ़ें, शतरंज या बोर्ड गेम खेलें, कला बनाएँ या पसंदीदा शौक में समय बिताएँ।",
+    service_6_title: "परिवार के लिए लचीली मदद",
+    service_6_desc:
+      "अपने घर के लिए उपयुक्त मुलाक़ात का समय और रोज़मर्रा का काम चुनें, स्पष्ट गैर-चिकित्सीय सीमाओं के साथ।",
 
     // Split-door audience switcher
     portal_badge: "दो पक्ष, एक मंच",
-    portal_title: "परिवारों और कॉलेज छात्रों, दोनों के लिए",
+    portal_title: "मदद चाहने वाले सभी लोगों और मदद देने वाले 18+ छात्रों के लिए",
     portal_intro:
       "लॉन्च से पहले देखने के लिए नीचे चुनें कि {BRAND_NAME} आपके लिए कैसे काम करने की योजना रखता है।",
-    portal_tab_family: "परिवारों और माता-पिता के लिए",
+    portal_tab_family: "लोगों और परिवारों के लिए",
     portal_tab_student: "कॉलेज छात्रों (18+) के लिए",
-    portal_family_title: "जब आप पास न हों, तब रोज़मर्रा का भरोसेमंद साथ",
+    portal_family_title: "अपने प्रियजनों के लिए रोज़मर्रा की मदद",
     portal_family_desc:
-      "खरीदारी, फ़ोन मदद, बातचीत और शौक के लिए घंटे या दिन के हिसाब से पास के कॉलेज छात्र (18+) को बुलाएँ — स्पष्ट सीमाओं के साथ और बिना किसी डॉक्टरी काम के।",
+      "रोज़मर्रा के कामों, सीखने या साथ के लिए किसी महिला, पुरुष, बच्चे या परिवार के सदस्य की मदद हेतु पास के कॉलेज छात्र (18+) को घंटे या दिन के हिसाब से बुलाएँ। यह गैर-चिकित्सीय मदद है; बच्चों के लिए माता-पिता या अभिभावक की भागीदारी होनी चाहिए।",
     portal_family_p1: "मुलाक़ात शुरू और समाप्त होने की स्पष्ट पुष्टि",
     portal_family_p2: "किराना, फ़ोन और ऐप से जुड़े रोज़मर्रा के कामों में मदद",
     portal_family_p3: "नकद, कार्ड, PIN या OTP को छूना या सँभालना नहीं",
-    portal_family_cta: "परिवार वेटलिस्ट से जुड़ें",
+    portal_family_cta: "मदद वेटलिस्ट से जुड़ें",
     portal_student_title: "अपने कैंपस के पास सार्थक और लचीली मदद",
     portal_student_desc:
-      "कुछ घंटे किसी बुज़ुर्ग पड़ोसी के साथ खरीदारी, स्मार्टफोन समझने या शतरंज खेलने में बिताएँ — साफ़ उम्मीदें और पूरी तरह गैर-चिकित्सीय।",
+      "अपने समुदाय के लोगों — महिलाओं, पुरुषों या बच्चों — की रोज़मर्रा के कामों, सीखने या साझा शौक में कुछ घंटे मदद करें। यह पूरी तरह गैर-चिकित्सीय है।",
     portal_student_p1: "भारत में 18 वर्ष या अधिक उम्र के कॉलेज छात्रों के लिए",
     portal_student_p2: "घंटे या दिन के हिसाब से लचीला समय",
     portal_student_p3: "सरल रोज़मर्रा के काम, कोई नर्सिंग या उठाना नहीं",
@@ -373,7 +455,7 @@ const TRANSLATIONS = {
     timeline_label: "उदाहरण मुलाक़ात",
     timeline_title: "एक मुलाक़ात, घंटे के हिसाब से",
     timeline_intro:
-      "हर मुलाक़ात इस बात पर आधारित होगी कि उस दिन आपके माता-पिता क्या करना चाहते हैं। यहाँ दो घंटे का एक सरल उदाहरण है।",
+      "हर मुलाक़ात उस व्यक्ति की ज़रूरतों के अनुसार होगी जिसकी मदद की जा रही है। यहाँ दो घंटे का एक सरल उदाहरण है।",
     timeline_duration: "2 घंटे का उदाहरण · 5 स्पष्ट चरण",
     timeline_1_time: "10:00",
     timeline_1_title: "छात्र पहुँचता है और परिवार पुष्टि करता है",
@@ -424,7 +506,7 @@ const TRANSLATIONS = {
     step_2_title: "सत्यापन हो",
     step_2_desc: "मुलाक़ातें शुरू होने से पहले प्रतिभागी हमारी प्रस्तावित जाँच पूरी करेंगे।",
     step_3_title: "बुक करें",
-    step_3_desc: "आपके माता-पिता को जिस मदद की ज़रूरत हो, उसके लिए घंटे या दिन के हिसाब से समय चुनें।",
+    step_3_desc: "आपको जिस रोज़मर्रा की मदद की ज़रूरत हो, उसके लिए घंटे या दिन का समय चुनें।",
     step_4_title: "आने की पुष्टि करें",
     step_4_desc: "मुलाक़ात शुरू होते समय छात्र और परिवार दोनों पुष्टि करते हैं।",
     step_5_title: "फ़ीडबैक दें",
@@ -451,7 +533,7 @@ const TRANSLATIONS = {
     soon_intro:
       "शुरुआत के बाद हम ये अतिरिक्त सुविधाएँ बनाने की योजना बना रहे हैं:",
     soon_1_title: "परिवार खाता",
-    soon_1_desc: "माता-पिता की बुकिंग और नोट्स देखने के लिए एक सरल जगह।",
+    soon_1_desc: "लोगों और परिवारों के लिए बुकिंग और मुलाक़ात के नोट्स देखने की सरल जगह।",
     soon_2_title: "फ़ोन या WhatsApp से बुकिंग",
     soon_2_desc: "पूरी वेबसाइट या ऐप के बिना मुलाक़ात का अनुरोध करने का विकल्प।",
     soon_3_title: "शौक और कौशल साझा करना",
@@ -465,7 +547,7 @@ const TRANSLATIONS = {
       "हमने अभी लॉन्च की कोई तारीख़ तय नहीं की है। यह पेज सिर्फ़ विचार साझा करने और वेटलिस्ट रुचि इकट्ठा करने के लिए है। शुरू होने के लिए तैयार होने पर हम वेटलिस्ट में शामिल लोगों से संपर्क करेंगे।",
     faq_q2: "कौन जुड़ सकता है?",
     faq_a2:
-      "वे वयस्क बच्चे जो अपने बुज़ुर्ग माता-पिता के लिए मदद चाहते हैं, स्वयं बुज़ुर्ग माता-पिता, और भारत में 18 वर्ष या उससे अधिक उम्र के कॉलेज छात्र।",
+      "रोज़मर्रा की गैर-चिकित्सीय मदद चाहने वाली महिलाएँ, पुरुष, बच्चे (माता-पिता या अभिभावक की भागीदारी के साथ) और परिवार, साथ ही भारत में 18 वर्ष या उससे अधिक उम्र के कॉलेज छात्र जो यह मदद देना चाहते हैं।",
     faq_q3: "छात्र क्या नहीं कर सकते?",
     faq_a3:
       "छात्र कोई भी डॉक्टरी या नर्सिंग काम नहीं करेंगे — न इंजेक्शन, न दवाइयाँ, न नहलाना या उठाना। वे नकद, बैंक कार्ड, PIN या OTP भी नहीं सँभालेंगे।",
@@ -480,7 +562,7 @@ const TRANSLATIONS = {
 
     // Footer
     footer_status:
-      "अभी लॉन्च नहीं हुआ है। भारत में परिवारों और कॉलेज छात्रों (18+) के लिए वेटलिस्ट खुली है।",
+      "अभी लॉन्च नहीं हुआ है। मदद चाहने वाले लोगों और परिवारों तथा मदद देने वाले कॉलेज छात्रों (18+) के लिए वेटलिस्ट खुली है।",
     footer_whatsapp_label: "WhatsApp पर संदेश भेजें",
     footer_whatsapp_placeholder: "WhatsApp (WHATSAPP_NUMBER)",
     footer_email_label: "हमें ईमेल करें",
@@ -499,7 +581,7 @@ const TRANSLATIONS = {
     privacy_s1_item1: "आपका नाम",
     privacy_s1_item2: "आपका फ़ोन नंबर",
     privacy_s1_item3: "आपका इलाका या मोहल्ला",
-    privacy_s1_item4: "आपकी रुचि (माता-पिता के लिए या एक छात्र के रूप में)",
+    privacy_s1_item4: "आपकी रुचि (रोज़मर्रा की मदद चाहना या छात्र के रूप में जुड़ना)",
     privacy_s2_title: "हम यह जानकारी क्यों लेते हैं",
     privacy_s2_body:
       "हम यह जानकारी केवल यह समझने के लिए लेते हैं कि किन इलाकों में परिवारों और छात्रों की रुचि है, और {BRAND_NAME} लॉन्च के लिए तैयार होने पर आपसे संपर्क करने के लिए। हम आपकी जानकारी नहीं बेचते।",
@@ -520,7 +602,7 @@ const TRANSLATIONS = {
 
 let currentLang = "en";
 const THEME_STORAGE_KEY = "taskdo-theme";
-const VALID_THEMES = ["light", "dark", "teal", "lavender"];
+const VALID_THEMES = ["light", "dark"];
 
 function getInitialTheme() {
   try {
@@ -535,10 +617,6 @@ function getInitialTheme() {
 function applyTheme(theme, persist = false) {
   const selectedTheme = VALID_THEMES.includes(theme) ? theme : "light";
   document.documentElement.dataset.theme = selectedTheme;
-
-  document.querySelectorAll("[data-theme-select]").forEach((select) => {
-    select.value = selectedTheme;
-  });
 
   const isDark = selectedTheme === "dark";
   const toggleLabel = TRANSLATIONS[currentLang][isDark ? "theme_toggle_light" : "theme_toggle_dark"];
@@ -655,21 +733,41 @@ function applyConfigLinks() {
     }
   }
 
-  document.querySelectorAll("[data-config-link='email']").forEach((link) => {
-    if (isConfiguredEmail(SITE_CONFIG.CONTACT_EMAIL)) {
-      const email = SITE_CONFIG.CONTACT_EMAIL.trim();
-      link.setAttribute(
-        "href",
-        `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(email)}`
-      );
+  document.querySelectorAll("[data-config-whatsapp]").forEach((link) => {
+    if (isConfiguredPhone(SITE_CONFIG.WHATSAPP_NUMBER)) {
+      const digits = SITE_CONFIG.WHATSAPP_NUMBER.replace(/\D/g, "");
+      link.setAttribute("href", `https://wa.me/${digits}`);
       link.setAttribute("target", "_blank");
       link.setAttribute("rel", "noopener noreferrer");
-      link.textContent = email;
     } else {
       link.setAttribute("href", "#contact");
       link.removeAttribute("target");
       link.removeAttribute("rel");
-      link.textContent = `${dict.footer_email_label} (CONTACT_EMAIL)`;
+    }
+    if (link.hasAttribute("data-config-icon")) {
+      link.setAttribute("aria-label", dict.footer_whatsapp_label);
+      link.setAttribute("title", dict.footer_whatsapp_label);
+    }
+  });
+
+  document.querySelectorAll("[data-config-link='email']").forEach((link) => {
+    if (isConfiguredEmail(SITE_CONFIG.CONTACT_EMAIL)) {
+      const email = SITE_CONFIG.CONTACT_EMAIL.trim();
+      link.setAttribute("href", `mailto:${email}`);
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      if (!link.hasAttribute("data-config-icon")) link.textContent = email;
+    } else {
+      link.setAttribute("href", "#contact");
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      if (!link.hasAttribute("data-config-icon")) {
+        link.textContent = `${dict.footer_email_label} (CONTACT_EMAIL)`;
+      }
+    }
+    if (link.hasAttribute("data-config-icon")) {
+      link.setAttribute("aria-label", dict.footer_email_label);
+      link.setAttribute("title", dict.footer_email_label);
     }
   });
 }
@@ -733,6 +831,14 @@ function applyLanguage(lang) {
   document.querySelectorAll(".lang-btn[data-lang]").forEach((btn) => {
     btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === currentLang ? "true" : "false");
   });
+
+  const navToggle = document.querySelector("[data-nav-toggle]");
+  if (navToggle) {
+    const isExpanded = navToggle.getAttribute("aria-expanded") === "true";
+    const label = dict[isExpanded ? "nav_toggle_close_aria" : "nav_toggle_open_aria"];
+    navToggle.setAttribute("aria-label", label);
+    navToggle.setAttribute("title", label);
+  }
 
   applyConfigLinks();
   updateCrossPageLinks(currentLang);
@@ -845,6 +951,29 @@ function initPortalTabs() {
   });
 }
 
+function initMobileNavigation() {
+  const toggle = document.querySelector("[data-nav-toggle]");
+  const nav = document.getElementById("site-navigation");
+  if (!toggle || !nav) return;
+
+  function setExpanded(expanded) {
+    toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+    nav.classList.toggle("is-open", expanded);
+    const dict = TRANSLATIONS[currentLang];
+    const label = dict[expanded ? "nav_toggle_close_aria" : "nav_toggle_open_aria"];
+    toggle.setAttribute("aria-label", label);
+    toggle.setAttribute("title", label);
+  }
+
+  toggle.addEventListener("click", () => {
+    setExpanded(toggle.getAttribute("aria-expanded") !== "true");
+  });
+
+  nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setExpanded(false));
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   applyTheme(getInitialTheme());
   applyLanguage(getInitialLanguage());
@@ -853,12 +982,6 @@ document.addEventListener("DOMContentLoaded", () => {
     button.addEventListener("click", () => {
       const isDark = document.documentElement.dataset.theme === "dark";
       applyTheme(isDark ? "light" : "dark", true);
-    });
-  });
-
-  document.querySelectorAll("[data-theme-select]").forEach((select) => {
-    select.addEventListener("change", () => {
-      if (select.value) applyTheme(select.value, true);
     });
   });
 
@@ -881,6 +1004,11 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  window.addEventListener("popstate", () => {
+    applyLanguage(getInitialLanguage());
+  });
+
+  initMobileNavigation();
   initPortalTabs();
   initScrollEffects();
   initRevealAnimations();
