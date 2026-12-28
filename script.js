@@ -112,6 +112,9 @@ const TRANSLATIONS = {
     act_10_tag: "Game time",
     act_10_title: "Board games for everyone",
     act_10_alt: "Friends of different ages smiling and playing a board game together.",
+    act_11_tag: "Music",
+    act_11_title: "Music lessons together",
+    act_11_alt: "A college student guiding a child as they learn to play guitar.",
 
     // Services overview
     services_badge: "Planned services",
@@ -404,6 +407,9 @@ const TRANSLATIONS = {
     act_10_tag: "खेल का समय",
     act_10_title: "सबके लिए बोर्ड गेम",
     act_10_alt: "अलग-अलग उम्र के दोस्त मुस्कुराते हुए साथ बोर्ड गेम खेल रहे हैं।",
+    act_11_tag: "संगीत",
+    act_11_title: "साथ में संगीत सीखना",
+    act_11_alt: "एक कॉलेज छात्र बच्चे को गिटार बजाना सीखने में मार्गदर्शन कर रहा है।",
 
     // Services overview
     services_badge: "प्रस्तावित सेवाएँ",
