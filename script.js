@@ -11,6 +11,28 @@ const SITE_CONFIG = {
 };
 
 /**
+ * Illustrative calculator rates (INR). Change these numbers anytime.
+ * Final pricing is NOT decided yet — the UI marks all outputs as illustrative.
+ */
+const STUDENT_CALC_CONFIG = {
+  workRates: {
+    walks: 100,
+    errands: 120,
+    tech: 150,
+    hobbies: 110,
+    home: 130,
+    learning: 140,
+  },
+  vehicles: {
+    walk: { base: 0, perKm: 0, needsDistance: false },
+    cycle: { base: 20, perKm: 0, needsDistance: false },
+    bus: { base: 30, perKm: 3, needsDistance: true },
+    scooter: { base: 20, perKm: 5, needsDistance: true },
+    car: { base: 40, perKm: 10, needsDistance: true },
+  },
+};
+
+/**
  * All English and Hindi copy lives here.
  * Note: Hindi translations are drafts and need human review before launch.
  */
@@ -29,6 +51,9 @@ const TRANSLATIONS = {
     work_meta_title: "Work with us — {BRAND_NAME}",
     work_meta_description:
       "Partner or collaborate with {BRAND_NAME} as a college club, housing society, community group, local business, or volunteer builder. Coming soon in India.",
+    about_meta_title: "Our Story — Idea, Vision & Founder | {BRAND_NAME}",
+    about_meta_description:
+      "Our Idea, Our Vision and Meet Our Founder Poonam Chouksey. TaskDo is building a trusted bridge between people who need help and college students — with elders first.",
 
     // Shared header & nav
     skip_to_main: "Skip to main content",
@@ -48,6 +73,7 @@ const TRANSLATIONS = {
     nav_students: "For students",
     nav_partners: "Partners",
     nav_work: "Work with us",
+    nav_about: "Our Story",
     nav_home: "Home",
     nav_waitlist: "Join waitlist",
     back_home: "Back to home",
@@ -288,6 +314,44 @@ const TRANSLATIONS = {
       "Help people and families nearby with shopping, smartphones, walks, learning or a game of chess — clear expectations, local neighbourhoods, and flexible visits.",
     st_cta_primary: "Join student waitlist",
     st_cta_secondary: "Pick your vibe",
+    st_cta_calc: "Estimate calculator",
+    calc_badge: "Interactive calculator",
+    calc_title: "Estimate a visit by time, work & vehicle",
+    calc_intro:
+      "Adjust hours, pick the type of help, and choose how you'll travel to see an illustrative sample estimate. Final rates will be confirmed before launch.",
+    calc_step_time: "Time per visit",
+    calc_preset_1: "1 hr",
+    calc_preset_2: "2 hrs",
+    calc_preset_4: "4 hrs",
+    calc_preset_8: "Full day (8 hrs)",
+    calc_step_work: "Type of work",
+    calc_w_walks: "Walks & chats",
+    calc_w_errands: "Shopping & errands",
+    calc_w_tech: "Tech & phones",
+    calc_w_hobbies: "Chess & hobbies",
+    calc_w_home: "Kitchen & garden",
+    calc_w_learning: "Reading & study",
+    calc_step_vehicle: "Vehicle used",
+    calc_v_walk: "On foot",
+    calc_v_cycle: "Bicycle",
+    calc_v_bus: "Bus / metro",
+    calc_v_scooter: "Scooter / bike",
+    calc_v_car: "Car",
+    calc_distance_label: "Round-trip distance",
+    calc_step_visits: "Visits per month",
+    calc_summary_badge: "Assumption only · Not actual*",
+    calc_warn_title: "Not actual pricing — assumption only",
+    calc_warn_body:
+      "These numbers are only to help you imagine how a visit estimate could vary based on multiple factors like time, type of work, vehicle used, and distance. Actual pricing is not decided yet.",
+    calc_total_label: "Assumed example per visit",
+    calc_disclaimer:
+      "*Assumption only — this is NOT actual pricing. It only shows how an estimate could change based on time, work type, vehicle, distance, and other factors.",
+    calc_hr_singular: "hr",
+    calc_hr_plural: "hrs",
+    calc_visit_singular: "visit",
+    calc_visit_plural: "visits",
+    calc_monthly_prefix: "Monthly",
+    calc_flat_suffix: "flat*",
     st_collage_1: "Phone & tech help",
     st_collage_2: "Chess & chai",
     st_collage_3: "Market errands",
@@ -408,6 +472,67 @@ const TRANSLATIONS = {
     ww_cta_home: "Explore home page",
     ww_cta_students: "View students page",
 
+    // About / Our Story page
+    ab_eyebrow: "Coming soon · Our Story",
+    ab_hero_title: "Help for every age,",
+    ab_hero_accent: "with elders first.",
+    ab_hero_lead:
+      "TaskDo is being built to connect people who need a helping hand with college students who have time and skills to offer — guided by safety, trust, and genuine care.",
+    ab_jump_idea: "Our Idea",
+    ab_jump_vision: "Our Vision",
+    ab_jump_founder: "Meet Our Founder",
+    ab_orb_elders: "Elders first",
+    ab_orb_students: "Students 18+",
+    ab_orb_parents: "Working parents",
+    ab_orb_women: "Women",
+    ab_orb_men: "Men",
+    ab_orb_child: "Child",
+    ab_orb_kids: "Kids",
+
+    ab_idea_badge: "Our Idea",
+    ab_idea_title: "Our Idea",
+    ab_idea_p1:
+      "Everyone needs a helping hand sometimes: a child, a working parent, a woman or man with a packed schedule, or an elder living on their own.",
+    ab_idea_p2:
+      "TaskDo is being built to connect people who need help with college students who have time and skills to offer. You will be able to book a student for an hour or a day for shopping, errands, care support, company or learning. Students will earn through meaningful work and can share their hobbies and professional skills.",
+    ab_idea_focus:
+      "Our main focus is elders, because a little timely help can make a big difference in their daily lives.",
+    ab_coming_soon: "Coming soon.",
+    ab_who_elders_t: "Elders living alone",
+    ab_who_elders_d: "Our main focus — timely, warm help that brightens everyday life.",
+    ab_who_parents_t: "Working parents",
+    ab_who_parents_d: "An extra pair of dependable hands during busy weeks.",
+    ab_who_adults_t: "Packed schedules",
+    ab_who_adults_d: "Support for women and men balancing work, home and errands.",
+    ab_who_children_t: "Children",
+    ab_who_children_d: "Learning & hobbies, with bookings made by a parent or guardian.",
+
+    ab_vision_badge: "Our Vision",
+    ab_vision_headline: "Help for every age, with elders first.",
+    ab_vision_body:
+      "We want TaskDo to be a trusted bridge between people who need support and students ready to give it. Safety and trust will guide how we design the platform, especially for elders and children. Bookings for children will be made by a parent or guardian.",
+    ab_br_left_t: "People who need support",
+    ab_br_left_d: "Elders, working parents, busy adults, and children (booked by a parent or guardian).",
+    ab_br_center: "Safety & Trust",
+    ab_br_right_t: "College students (18+)",
+    ab_br_right_d: "Ready to earn through meaningful work and share hobbies and professional skills.",
+
+    ab_founder_badge: "Leadership",
+    ab_founder_heading: "Meet Our Founder",
+    ab_founder_alt: "Poonam Chouksey, Founder of TaskDo",
+    ab_founder_name: "Poonam Chouksey",
+    ab_founder_role: "Founder, TaskDo",
+    ab_founder_p1:
+      "Poonam Chouksey brings strong experience in IT to TaskDo. She is leading an effort to connect people who need a helping hand with college students who have the time and skills to offer it.",
+    ab_founder_p2:
+      "Her vision is a platform open to every age, from children to working adults and parents, with a special focus on elders. Through TaskDo, she aims to make everyday help easier to reach while giving students a chance to earn and grow.",
+    ab_founder_quote:
+      "Everyone needs help at some point. TaskDo is our effort to make that help easier to reach, starting with our elders.",
+
+    ab_cta_title: "Be part of the journey from day one.",
+    ab_cta_sub:
+      "Join the waitlist as a family or student, or reach out to collaborate as we build TaskDo together.",
+
     // Coming soon
     soon_badge: "On the roadmap",
     soon_title: "Coming soon",
@@ -450,6 +575,23 @@ const TRANSLATIONS = {
     footer_privacy_note:
       "This website does not use analytics or tracking cookies.",
     footer_privacy_link: "Read our draft privacy notice",
+    mf_tagline: "Help for every age, with elders first.",
+    mf_desc: "Everyone needs a helping hand sometimes. TaskDo connects you with college students (18+) nearby.",
+    mf_app_label: "TaskDo app — Coming soon",
+    mf_store_sub: "Coming soon on",
+    mf_col_you: "For you",
+    mf_col_students: "For Students",
+    mf_col_partners: "Partners",
+    mf_col_company: "Company",
+    mf_col_policies: "Policies",
+    mf_boundaries: "Clear boundaries",
+    mf_vibe: "Pick your vibe",
+    mf_calc: "Estimate calculator",
+    mf_student_wl: "Student waitlist",
+    mf_intro_builder: "Start a chat",
+    mf_privacy_short: "Privacy notice",
+    mf_cookies: "No tracking cookies",
+    mf_copyright: "© 2026 TASKDO · Not launched yet. Built with care in India.",
 
     // Privacy page
     privacy_draft_banner:
@@ -494,6 +636,9 @@ const TRANSLATIONS = {
     work_meta_title: "हमारे साथ जुड़ें — {BRAND_NAME}",
     work_meta_description:
       "कॉलेज क्लब, हाउसिंग सोसाइटी, सामुदायिक समूह, स्थानीय व्यवसाय या स्वयंसेवक के रूप में {BRAND_NAME} के साथ जुड़ें। भारत में जल्द आ रहा है।",
+    about_meta_title: "हमारी कहानी — विचार, दृष्टिकोण और संस्थापक | {BRAND_NAME}",
+    about_meta_description:
+      "हमारा विचार, हमारा दृष्टिकोण और संस्थापक पूनम चौकसे से मिलें। TaskDo हर उम्र के लोगों और कॉलेज छात्रों के बीच एक भरोसेमंद सेतु बना रहा है — बुज़ुर्गों को पहले रखते हुए।",
 
     // Shared header & nav
     skip_to_main: "मुख्य सामग्री पर जाएँ",
@@ -513,6 +658,7 @@ const TRANSLATIONS = {
     nav_students: "छात्रों के लिए",
     nav_partners: "साझेदार",
     nav_work: "हमारे साथ जुड़ें",
+    nav_about: "हमारी कहानी",
     nav_home: "होम",
     nav_waitlist: "वेटलिस्ट से जुड़ें",
     back_home: "मुख्य पृष्ठ पर वापस जाएँ",
@@ -753,6 +899,44 @@ const TRANSLATIONS = {
       "पास के लोगों और परिवारों की खरीदारी, स्मार्टफोन, टहलने, सीखने या शतरंज के खेल में मदद करें — स्पष्ट उम्मीदें, नज़दीकी इलाके और लचीला समय।",
     st_cta_primary: "छात्र वेटलिस्ट से जुड़ें",
     st_cta_secondary: "अपनी पसंद चुनें",
+    st_cta_calc: "अनुमान कैलकुलेटर",
+    calc_badge: "इंटरैक्टिव कैलकुलेटर",
+    calc_title: "समय, काम और वाहन से अनुमान देखें",
+    calc_intro:
+      "घंटे चुनें, काम का प्रकार तय करें और सफ़र का माध्यम चुनें ताकि एक उदाहरणात्मक अनुमान दिख सके। अंतिम दरें लॉन्च से पहले तय की जाएँगी।",
+    calc_step_time: "प्रति मुलाक़ात समय",
+    calc_preset_1: "1 घंटा",
+    calc_preset_2: "2 घंटे",
+    calc_preset_4: "4 घंटे",
+    calc_preset_8: "पूरा दिन (8 घंटे)",
+    calc_step_work: "काम का प्रकार",
+    calc_w_walks: "सैर और बातचीत",
+    calc_w_errands: "खरीदारी और काम",
+    calc_w_tech: "टेक और फ़ोन",
+    calc_w_hobbies: "शतरंज और शौक",
+    calc_w_home: "रसोई और बाग़बानी",
+    calc_w_learning: "पढ़ना और अध्ययन",
+    calc_step_vehicle: "उपयोग किया गया वाहन",
+    calc_v_walk: "पैदल",
+    calc_v_cycle: "साइकिल",
+    calc_v_bus: "बस / मेट्रो",
+    calc_v_scooter: "स्कूटर / बाइक",
+    calc_v_car: "कार",
+    calc_distance_label: "आने-जाने की दूरी",
+    calc_step_visits: "महीने में मुलाक़ातें",
+    calc_summary_badge: "केवल अनुमान · वास्तविक नहीं*",
+    calc_warn_title: "यह वास्तविक मूल्य नहीं है — केवल एक अनुमान है",
+    calc_warn_body:
+      "ये आँकड़े केवल यह समझने के लिए हैं कि समय, काम का प्रकार, वाहन और दूरी जैसे कई कारकों के आधार पर अनुमान कैसे बदल सकता है। वास्तविक मूल्य अभी तय नहीं हुए हैं।",
+    calc_total_label: "प्रति मुलाक़ात उदाहरणात्मक अनुमान",
+    calc_disclaimer:
+      "*केवल अनुमान — यह वास्तविक मूल्य नहीं है। यह सिर्फ़ दिखाता है कि समय, काम, वाहन, दूरी और अन्य कारकों से कुल अनुमान कैसे बदल सकता है।",
+    calc_hr_singular: "घंटा",
+    calc_hr_plural: "घंटे",
+    calc_visit_singular: "मुलाक़ात",
+    calc_visit_plural: "मुलाक़ातें",
+    calc_monthly_prefix: "मासिक",
+    calc_flat_suffix: "नियत*",
     st_collage_1: "फ़ोन और टेक मदद",
     st_collage_2: "चाय और शतरंज",
     st_collage_3: "बाज़ार के काम",
@@ -873,6 +1057,67 @@ const TRANSLATIONS = {
     ww_cta_home: "होम पेज देखें",
     ww_cta_students: "छात्र पेज देखें",
 
+    // About / Our Story page
+    ab_eyebrow: "जल्द आ रहा है · हमारी कहानी",
+    ab_hero_title: "हर उम्र के लिए मदद,",
+    ab_hero_accent: "बुज़ुर्गों को पहले रखते हुए।",
+    ab_hero_lead:
+      "TaskDo उन लोगों को जिनके पास समय और कौशल है — कॉलेज छात्रों से जोड़ने के लिए बनाया जा रहा है, सुरक्षा, भरोसे और सच्चे अपनेपन के साथ।",
+    ab_jump_idea: "हमारा विचार",
+    ab_jump_vision: "हमारा दृष्टिकोण",
+    ab_jump_founder: "संस्थापक से मिलें",
+    ab_orb_elders: "बुज़ुर्ग पहले",
+    ab_orb_students: "18+ छात्र",
+    ab_orb_parents: "कामकाजी माता-पिता",
+    ab_orb_women: "महिलाएँ",
+    ab_orb_men: "पुरुष",
+    ab_orb_child: "बालक",
+    ab_orb_kids: "बच्चे",
+
+    ab_idea_badge: "हमारा विचार",
+    ab_idea_title: "हमारा विचार",
+    ab_idea_p1:
+      "कभी न कभी हर किसी को मदद के एक हाथ की ज़रूरत होती है: एक बच्चे को, कामकाजी माता-पिता को, व्यस्त दिनचर्या वाली महिला या पुरुष को, या अकेले रहने वाले किसी बुज़ुर्ग को।",
+    ab_idea_p2:
+      "TaskDo उन लोगों को कॉलेज छात्रों से जोड़ने के लिए बनाया जा रहा है जिनके पास समय और कौशल है। आप खरीदारी, छोटे कामों, देखभाल सहयोग, साथ या सीखने के लिए घंटे या दिन के हिसाब से छात्र को बुक कर सकेंगे। छात्र सार्थक काम से कमाई करेंगे और अपने शौक व कौशल साझा कर सकेंगे।",
+    ab_idea_focus:
+      "हमारा मुख्य ध्यान बुज़ुर्गों पर है, क्योंकि समय पर मिली थोड़ी-सी मदद उनके रोज़मर्रा के जीवन में बड़ा फ़र्क ला सकती है।",
+    ab_coming_soon: "जल्द आ रहा है।",
+    ab_who_elders_t: "अकेले रहने वाले बुज़ुर्ग",
+    ab_who_elders_d: "हमारा मुख्य ध्यान — समय पर मिली आत्मीय मदद जो हर दिन आसान बनाए।",
+    ab_who_parents_t: "कामकाजी माता-पिता",
+    ab_who_parents_d: "व्यस्त हफ़्तों में मदद का एक भरोसेमंद सहारा।",
+    ab_who_adults_t: "व्यस्त दिनचर्या",
+    ab_who_adults_d: "काम, घर और रोज़मर्रा की ज़िम्मेदारियाँ सँभाल रहे लोगों के लिए सहारा।",
+    ab_who_children_t: "बच्चे",
+    ab_who_children_d: "सीखना और शौक — बुकिंग माता-पिता या अभिभावक द्वारा।",
+
+    ab_vision_badge: "हमारा दृष्टिकोण",
+    ab_vision_headline: "हर उम्र के लिए मदद, बुज़ुर्गों को पहले रखते हुए।",
+    ab_vision_body:
+      "हम चाहते हैं कि TaskDo मदद चाहने वाले लोगों और मदद देने के लिए तैयार छात्रों के बीच एक भरोसेमंद सेतु बने। सुरक्षा और भरोसा हमारे मंच की नींव होंगे, ख़ासकर बुज़ुर्गों और बच्चों के लिए। बच्चों के लिए बुकिंग माता-पिता या अभिभावक द्वारा की जाएगी।",
+    ab_br_left_t: "मदद चाहने वाले लोग",
+    ab_br_left_d: "बुज़ुर्ग, कामकाजी माता-पिता, व्यस्त वयस्क और बच्चे (अभिभावक द्वारा बुकिंग)।",
+    ab_br_center: "सुरक्षा और भरोसा",
+    ab_br_right_t: "कॉलेज छात्र (18+)",
+    ab_br_right_d: "सार्थक काम से कमाई करने और अपने शौक व कौशल साझा करने के लिए तैयार।",
+
+    ab_founder_badge: "नेतृत्व",
+    ab_founder_heading: "संस्थापक से मिलें",
+    ab_founder_alt: "पूनम चौकसे, संस्थापक TaskDo",
+    ab_founder_name: "पूनम चौकसे",
+    ab_founder_role: "संस्थापक, TaskDo",
+    ab_founder_p1:
+      "पूनम चौकसे TaskDo में IT का मज़बूत अनुभव लेकर आती हैं। वे मदद चाहने वाले लोगों को उन कॉलेज छात्रों से जोड़ने की पहल का नेतृत्व कर रही हैं जिनके पास समय और कौशल है।",
+    ab_founder_p2:
+      "उनका दृष्टिकोण एक ऐसे मंच का है जो हर उम्र के लिए खुला हो — बच्चों से लेकर कामकाजी वयस्कों और माता-पिता तक, बुज़ुर्गों पर विशेष ध्यान के साथ। TaskDo के ज़रिए उनका लक्ष्य रोज़मर्रा की मदद को आसान बनाना और छात्रों को कमाने व आगे बढ़ने का अवसर देना है।",
+    ab_founder_quote:
+      "हर किसी को कभी न कभी मदद की ज़रूरत होती है। TaskDo उसी मदद को आसान बनाने का हमारा प्रयास है — अपने बुज़ुर्गों से शुरुआत करते हुए।",
+
+    ab_cta_title: "पहले दिन से इस सफ़र का हिस्सा बनें।",
+    ab_cta_sub:
+      "परिवार या छात्र के रूप में वेटलिस्ट से जुड़ें, या हमारे साथ मिलकर TaskDo बनाने के लिए संपर्क करें।",
+
     // Coming soon
     soon_badge: "आने वाली सुविधाएँ",
     soon_title: "जल्द आ रहा है",
@@ -915,6 +1160,23 @@ const TRANSLATIONS = {
     footer_privacy_note:
       "यह वेबसाइट किसी एनालिटिक्स या ट्रैकिंग कुकी का उपयोग नहीं करती।",
     footer_privacy_link: "हमारी ड्राफ्ट गोपनीयता सूचना पढ़ें",
+    mf_tagline: "हर उम्र के लिए मदद, बुज़ुर्गों को पहले रखते हुए।",
+    mf_desc: "कभी न कभी हर किसी को मदद की ज़रूरत होती है। TaskDo आपको पास के 18+ कॉलेज छात्रों से जोड़ता है।",
+    mf_app_label: "TaskDo ऐप — जल्द आ रहा है",
+    mf_store_sub: "जल्द उपलब्ध",
+    mf_col_you: "आपके लिए",
+    mf_col_students: "छात्रों के लिए",
+    mf_col_partners: "साझेदार",
+    mf_col_company: "कंपनी",
+    mf_col_policies: "नीतियाँ",
+    mf_boundaries: "स्पष्ट सीमाएँ",
+    mf_vibe: "अपनी पसंद चुनें",
+    mf_calc: "अनुमान कैलकुलेटर",
+    mf_student_wl: "छात्र वेटलिस्ट",
+    mf_intro_builder: "बातचीत शुरू करें",
+    mf_privacy_short: "गोपनीयता सूचना",
+    mf_cookies: "कोई ट्रैकिंग कुकी नहीं",
+    mf_copyright: "© 2026 TASKDO · अभी लॉन्च नहीं हुआ है। भारत में स्नेह से निर्मित।",
 
     // Privacy page
     privacy_draft_banner:
@@ -1138,6 +1400,7 @@ function applyLanguage(lang) {
     privacy: ["privacy_meta_title", "privacy_meta_description"],
     students: ["students_meta_title", "students_meta_description"],
     work: ["work_meta_title", "work_meta_description"],
+    about: ["about_meta_title", "about_meta_description"],
   };
   const [titleKey, descKey] = metaMap[page] || ["meta_title", "meta_description"];
   document.title = formatText(dict[titleKey]);
@@ -1609,14 +1872,201 @@ function initCollabBuilder() {
   return render;
 }
 
+function initStudentCalculator() {
+  const hoursInput = document.getElementById("calc-hours");
+  const hoursLabel = document.getElementById("calc-hours-label");
+  const distInput = document.getElementById("calc-distance");
+  const distLabel = document.getElementById("calc-distance-label");
+  const distBox = document.getElementById("calc-distance-box");
+  const visitsInput = document.getElementById("calc-visits");
+  const visitsLabel = document.getElementById("calc-visits-label");
+  const presetBtns = [...document.querySelectorAll(".calc-preset[data-hours]")];
+  const workBtns = [...document.querySelectorAll("[data-calc-work]")];
+  const vehicleBtns = [...document.querySelectorAll("[data-calc-vehicle]")];
+  const totalEl = document.getElementById("calc-total");
+  const rowWorkIcon = document.getElementById("calc-row-work-icon");
+  const rowWorkText = document.getElementById("calc-row-work-text");
+  const rowWorkVal = document.getElementById("calc-row-work-val");
+  const rowVehicleIcon = document.getElementById("calc-row-vehicle-icon");
+  const rowVehicleText = document.getElementById("calc-row-vehicle-text");
+  const rowVehicleVal = document.getElementById("calc-row-vehicle-val");
+  const monthlyLabel = document.getElementById("calc-monthly-label");
+  const monthlyVal = document.getElementById("calc-monthly-val");
+
+  if (!hoursInput || !workBtns.length || !vehicleBtns.length || !totalEl) return;
+
+  let activeWork = "errands";
+  let activeVehicle = "scooter";
+  let lastTotal = -1;
+
+  function renderINR(target, num) {
+    if (!target) return;
+    target.innerHTML = "";
+    const sym = document.createElement("span");
+    sym.className = "inr-symbol";
+    sym.textContent = "₹";
+    const amt = document.createElement("span");
+    amt.className = "inr-amount";
+    amt.textContent = Math.round(num).toLocaleString("en-IN");
+    target.appendChild(sym);
+    target.appendChild(amt);
+  }
+
+  function cloneSvg(sourceBtn, target) {
+    if (!sourceBtn || !target) return;
+    const svg = sourceBtn.querySelector("svg");
+    if (!svg) return;
+    target.innerHTML = "";
+    target.appendChild(svg.cloneNode(true));
+  }
+
+  function renderRateLabels() {
+    const dict = TRANSLATIONS[currentLang];
+    document.querySelectorAll("[data-calc-rate]").forEach((el) => {
+      const k = el.getAttribute("data-calc-rate");
+      const rate = STUDENT_CALC_CONFIG.workRates[k] || 0;
+      el.textContent = `₹${rate}/${dict.calc_hr_singular}*`;
+    });
+    document.querySelectorAll("[data-calc-vrate]").forEach((el) => {
+      const k = el.getAttribute("data-calc-vrate");
+      const v = STUDENT_CALC_CONFIG.vehicles[k];
+      if (!v) return;
+      if (v.perKm > 0) {
+        el.textContent = `₹${v.base} + ₹${v.perKm}/km*`;
+      } else if (v.base > 0) {
+        el.textContent = `₹${v.base} ${dict.calc_flat_suffix}`;
+      } else {
+        el.textContent = "₹0";
+      }
+    });
+  }
+
+  function render() {
+    const dict = TRANSLATIONS[currentLang];
+    const hours = Number(hoursInput.value) || 2;
+    const dist = distInput ? Number(distInput.value) || 6 : 6;
+    const visits = visitsInput ? Number(visitsInput.value) || 8 : 8;
+
+    const workRate = STUDENT_CALC_CONFIG.workRates[activeWork] || 120;
+    const vConf = STUDENT_CALC_CONFIG.vehicles[activeVehicle] || STUDENT_CALC_CONFIG.vehicles.walk;
+
+    const workTotal = hours * workRate;
+    const travelTotal = vConf.needsDistance ? vConf.base + dist * vConf.perKm : vConf.base;
+    const perVisit = workTotal + travelTotal;
+    const monthly = perVisit * visits;
+
+    const hrUnit = hours === 1 ? dict.calc_hr_singular : dict.calc_hr_plural;
+    const visitUnit = visits === 1 ? dict.calc_visit_singular : dict.calc_visit_plural;
+
+    if (hoursLabel) hoursLabel.textContent = `${hours} ${hrUnit}`;
+    if (distLabel) distLabel.textContent = `${dist} km`;
+    if (visitsLabel) visitsLabel.textContent = `${visits} ${visitUnit}`;
+    if (distBox) distBox.hidden = !vConf.needsDistance;
+
+    presetBtns.forEach((btn) => {
+      btn.setAttribute("aria-pressed", Number(btn.dataset.hours) === hours ? "true" : "false");
+    });
+
+    const activeWorkBtn = workBtns.find((b) => b.dataset.calcWork === activeWork);
+    const activeVehicleBtn = vehicleBtns.find((b) => b.dataset.calcVehicle === activeVehicle);
+    workBtns.forEach((b) =>
+      b.setAttribute("aria-pressed", b.dataset.calcWork === activeWork ? "true" : "false")
+    );
+    vehicleBtns.forEach((b) =>
+      b.setAttribute("aria-pressed", b.dataset.calcVehicle === activeVehicle ? "true" : "false")
+    );
+
+    const workLabel = dict[`calc_w_${activeWork}`] || activeWork;
+    const vehicleLabel = dict[`calc_v_${activeVehicle}`] || activeVehicle;
+
+    cloneSvg(activeWorkBtn, rowWorkIcon);
+    cloneSvg(activeVehicleBtn, rowVehicleIcon);
+
+    if (rowWorkText) rowWorkText.textContent = `${workLabel} · ${hours} ${hrUnit}`;
+    renderINR(rowWorkVal, workTotal);
+
+    if (rowVehicleText) {
+      rowVehicleText.textContent = vConf.needsDistance
+        ? `${vehicleLabel} · ${dist} km`
+        : vehicleLabel;
+    }
+    renderINR(rowVehicleVal, travelTotal);
+
+    renderINR(totalEl, perVisit);
+    if (lastTotal !== -1 && lastTotal !== perVisit) {
+      totalEl.classList.remove("is-bumped");
+      void totalEl.offsetWidth;
+      totalEl.classList.add("is-bumped");
+      setTimeout(() => totalEl.classList.remove("is-bumped"), 220);
+    }
+    lastTotal = perVisit;
+
+    if (monthlyLabel) monthlyLabel.textContent = `${dict.calc_monthly_prefix} (${visits} ${visitUnit})`;
+    renderINR(monthlyVal, monthly);
+
+    renderRateLabels();
+  }
+
+  hoursInput.addEventListener("input", render);
+  if (distInput) distInput.addEventListener("input", render);
+  if (visitsInput) visitsInput.addEventListener("input", render);
+
+  presetBtns.forEach((btn) =>
+    btn.addEventListener("click", () => {
+      hoursInput.value = btn.dataset.hours || "2";
+      render();
+    })
+  );
+
+  workBtns.forEach((btn) =>
+    btn.addEventListener("click", () => {
+      activeWork = btn.dataset.calcWork || "errands";
+      render();
+    })
+  );
+
+  vehicleBtns.forEach((btn) =>
+    btn.addEventListener("click", () => {
+      activeVehicle = btn.dataset.calcVehicle || "walk";
+      render();
+    })
+  );
+
+  render();
+  return render;
+}
+
+function initFounderTilt() {
+  const card = document.getElementById("founder-card");
+  if (!card) return;
+  const prefersReduced =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const canHover = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+  if (prefersReduced || !canHover) return;
+
+  card.addEventListener("mousemove", (event) => {
+    const rect = card.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+    card.style.transform = `perspective(1200px) rotateY(${(x * 4).toFixed(2)}deg) rotateX(${(-y * 3).toFixed(2)}deg)`;
+  });
+
+  card.addEventListener("mouseleave", () => {
+    card.style.transform = "";
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   applyTheme(getInitialTheme());
   applyLanguage(getInitialLanguage());
 
   const refreshVibes = initStudentVibes();
+  const refreshCalc = initStudentCalculator();
   const refreshCollab = initCollabBuilder();
+  initFounderTilt();
   window.__refreshTaskdoInteractive = () => {
     if (refreshVibes) refreshVibes();
+    if (refreshCalc) refreshCalc();
     if (refreshCollab) refreshCollab();
   };
 
