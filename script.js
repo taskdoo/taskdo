@@ -297,8 +297,14 @@ const TRANSLATIONS = {
     partner_4_title: "Local shops & spaces",
     partner_4_desc:
       "Bookstores, cafés, markets and welcoming neighbourhood hubs that love bringing generations together.",
-    partners_slots_title: "Founding partner spots are open",
-    partners_slots_sub: "No logos yet — we're just getting started. Say hello to be among the first.",
+    partners_slots_title: "Organisations we'd love to collaborate with",
+    partners_slots_sub: "30 inspiring universities, clubs & communities across India",
+    partners_open_all: "We are open to partnering with anyone who is willing to work with us.",
+    partners_wishlist_note:
+      "Aspirational list only — these names represent institutions, student clubs and communities we hope to collaborate with in the future, not current partners or endorsements.",
+    wp_type_univ: "University",
+    wp_type_club: "Student club",
+    wp_type_comm: "Community",
     partner_slot_1: "Your college here",
     partner_slot_2: "Your society here",
     partner_slot_3: "Your club here",
@@ -882,8 +888,14 @@ const TRANSLATIONS = {
     partner_4_title: "स्थानीय दुकानें और स्थान",
     partner_4_desc:
       "किताब की दुकानें, कैफ़े, बाज़ार और स्वागत करने वाले स्थानीय केंद्र जो पीढ़ियों को जोड़ते हैं।",
-    partners_slots_title: "शुरुआती साझेदारी के स्थान खुले हैं",
-    partners_slots_sub: "अभी कोई लोगो नहीं — हम शुरुआत कर रहे हैं। पहले साझेदारों में शामिल होने के लिए नमस्ते कहें।",
+    partners_slots_title: "जिन संस्थानों और समूहों के साथ हम जुड़ना चाहते हैं",
+    partners_slots_sub: "भारत के 30 प्रेरणादायक विश्वविद्यालय, क्लब और समुदाय",
+    partners_open_all: "हम किसी भी ऐसे व्यक्ति या संस्थान के साथ साझेदारी के लिए खुले हैं जो हमारे साथ काम करने का इच्छुक हो।",
+    partners_wishlist_note:
+      "यह केवल आकांक्षी सूची है — ये नाम उन संस्थानों, छात्र क्लबों और समुदायों के हैं जिनके साथ हम भविष्य में सहयोग करना चाहते हैं; ये वर्तमान साझेदार या अनुमोदन नहीं हैं।",
+    wp_type_univ: "विश्वविद्यालय",
+    wp_type_club: "छात्र क्लब",
+    wp_type_comm: "समुदाय",
     partner_slot_1: "आपका कॉलेज यहाँ",
     partner_slot_2: "आपकी सोसाइटी यहाँ",
     partner_slot_3: "आपका क्लब यहाँ",
@@ -2056,6 +2068,120 @@ function initFounderTilt() {
   });
 }
 
+const WISHLIST_PARTNERS = {
+  row1: [
+    { name: "IIT Bombay", abbr: "IITB", logo: "icons/iit-bombay.webp", type: "univ", tone: "" },
+    { name: "IIT Delhi", abbr: "IITD", logo: "icons/iit-delhi.webp", type: "univ", tone: "orange" },
+    { name: "IIT Kanpur", abbr: "IITK", logo: "icons/iit-kanpur.webp", type: "univ", tone: "teal" },
+    { name: "IIT Hyderabad", abbr: "IITH", logo: "icons/iit-hyderabad.webp", type: "univ", tone: "orange" },
+    { name: "IIT Jodhpur", abbr: "IITJ", logo: "icons/iit-jodhpur.webp", type: "univ", tone: "purple" },
+    { name: "IIT Madras", abbr: "IITM", logo: "icons/iit-madras.webp", type: "univ", tone: "green" },
+    { name: "IIT Kharagpur", abbr: "KGP", logo: "icons/iit-kharagpur.webp", type: "univ", tone: "purple" },
+    { name: "IIT Roorkee", abbr: "IITR", logo: "icons/iit-roorkee.webp", type: "univ", tone: "" },
+    { name: "IISc Bengaluru", abbr: "IISc", logo: "icons/iisc-bengaluru.webp", type: "univ", tone: "orange" },
+    { name: "Delhi University", abbr: "DU", logo: "icons/delhi-university.webp", type: "univ", tone: "green" },
+    { name: "JNU New Delhi", abbr: "JNU", logo: "icons/jnu-delhi.webp", type: "univ", tone: "teal" },
+    { name: "BHU Varanasi", abbr: "BHU", logo: "icons/bhu-varanasi.webp", type: "univ", tone: "orange" },
+    { name: "BITS Pilani", abbr: "BITS", logo: "icons/bits-pilani.webp", type: "univ", tone: "purple" },
+    { name: "IIM Ahmedabad", abbr: "IIMA", logo: "icons/iim-ahmedabad.webp", type: "univ", tone: "" },
+    { name: "IIM Bangalore", abbr: "IIMB", logo: "icons/iim-bangalore.webp", type: "univ", tone: "green" },
+  ],
+  row2: [
+    { name: "Anna University", abbr: "AU", logo: "icons/anna-university.webp", type: "univ", tone: "teal" },
+    { name: "Jadavpur University", abbr: "JU", logo: "icons/jadavpur-university.webp", type: "univ", tone: "purple" },
+    { name: "NIT Trichy", abbr: "NITT", logo: "icons/nit-trichy.webp", type: "univ", tone: "" },
+    { name: "NIT Surathkal", abbr: "NITK", logo: "icons/nit-surathkal.webp", type: "univ", tone: "teal" },
+    { name: "Ashoka University", abbr: "ASH", logo: "icons/ashoka-university.webp", type: "univ", tone: "orange" },
+    { name: "Christ University", abbr: "CU", logo: "icons/christ-university.webp", type: "univ", tone: "purple" },
+    { name: "Symbiosis Pune", abbr: "SIU", logo: "icons/symbiosis-pune.webp", type: "univ", tone: "orange" },
+    { name: "Manipal (MAHE)", abbr: "MAHE", logo: "icons/manipal-mahe.webp", type: "univ", tone: "green" },
+    { name: "NSS India", abbr: "NSS", logo: "icons/nss-india.webp", type: "club", tone: "orange" },
+    { name: "Rotaract Clubs", abbr: "ROT", logo: "icons/rotaract-clubs.webp", type: "club", tone: "purple" },
+    { name: "Leo Clubs India", abbr: "LEO", logo: "icons/leo-clubs.webp", type: "club", tone: "green" },
+    { name: "Enactus India", abbr: "ENA", logo: "icons/enactus-india.webp", type: "club", tone: "orange" },
+    { name: "NCC India", abbr: "NCC", logo: "icons/ncc-india.webp", type: "club", tone: "" },
+    { name: "HelpAge India", abbr: "HAI", logo: "icons/helpage-india.webp", type: "comm", tone: "green" },
+    { name: "Robin Hood Army", abbr: "RHA", logo: "icons/robin-hood-army.webp", type: "comm", tone: "teal" },
+  ],
+};
+
+function getPartnerIconSvg(type) {
+  if (type === "club") {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
+  }
+  if (type === "comm") {
+    return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`;
+  }
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`;
+}
+
+function initWishlistPartners() {
+  const all = [...WISHLIST_PARTNERS.row1, ...WISHLIST_PARTNERS.row2];
+  const tracks = [
+    { el: document.getElementById("wishlist-track-1"), items: all.slice(0, 8) },
+    { el: document.getElementById("wishlist-track-2"), items: all.slice(8, 16) },
+    { el: document.getElementById("wishlist-track-3"), items: all.slice(16, 23) },
+    { el: document.getElementById("wishlist-track-4"), items: all.slice(23, 30) },
+  ].filter((t) => t.el);
+  if (!tracks.length) return;
+
+  function buildTrack(container, items) {
+    const dict = TRANSLATIONS[currentLang];
+    const suffix = currentLang === "hi" ? "?lang=hi" : "";
+    container.innerHTML = "";
+
+    [false, true].forEach((isClone) => {
+      items.forEach((item) => {
+        const a = document.createElement("a");
+        a.className = "wish-pill";
+        a.href = `work-with-us.html${suffix}#intro-builder`;
+        if (isClone) {
+          a.setAttribute("aria-hidden", "true");
+          a.tabIndex = -1;
+        }
+
+        const emblem = document.createElement("span");
+        emblem.className = `wish-emblem${item.tone ? ` wish-emblem--${item.tone}` : ""}`;
+        if (item.logo) {
+          const logoImg = document.createElement("img");
+          logoImg.src = item.logo;
+          logoImg.alt = "";
+          logoImg.loading = "lazy";
+          emblem.appendChild(logoImg);
+        } else if (item.abbr) {
+          emblem.textContent = item.abbr;
+        } else {
+          emblem.innerHTML = getPartnerIconSvg(item.type);
+        }
+
+        const text = document.createElement("span");
+        text.className = "wish-text";
+
+        const name = document.createElement("span");
+        name.className = "wish-name";
+        name.textContent = item.name;
+
+        const kind = document.createElement("span");
+        kind.className = "wish-kind";
+        kind.textContent = dict[`wp_type_${item.type}`] || "";
+
+        text.appendChild(name);
+        text.appendChild(kind);
+        a.appendChild(emblem);
+        a.appendChild(text);
+        container.appendChild(a);
+      });
+    });
+  }
+
+  function render() {
+    tracks.forEach(({ el, items }) => buildTrack(el, items));
+  }
+
+  render();
+  return render;
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   applyTheme(getInitialTheme());
   applyLanguage(getInitialLanguage());
@@ -2063,11 +2189,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const refreshVibes = initStudentVibes();
   const refreshCalc = initStudentCalculator();
   const refreshCollab = initCollabBuilder();
+  const refreshWishlist = initWishlistPartners();
   initFounderTilt();
   window.__refreshTaskdoInteractive = () => {
     if (refreshVibes) refreshVibes();
     if (refreshCalc) refreshCalc();
     if (refreshCollab) refreshCollab();
+    if (refreshWishlist) refreshWishlist();
   };
 
   document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
