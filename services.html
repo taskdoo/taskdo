@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — TASKDO</title>
+  <meta name="description"
+    content="Everyday help students can offer families and elders: errands, phone help, companionship and more." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="TASKDO — Coming soon" />
+  <meta property="og:description"
+    content="Everyday help for women, men, children and families in India, provided by college students aged 18+. Coming soon." />
+  <meta property="og:image" content="taskdo_icon.png" />
+  <meta property="og:locale" content="en_IN" />
+
+  <link rel="icon" type="image/jpeg" href="taskdo_icon.png" />
+  <link rel="apple-touch-icon" href="taskdo_icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="app.css" />
+</head>
+
+<body data-page="services">
+  <a class="skip-link" href="#main" data-i18n="skip_to_main">Skip to main content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" data-page-link="index.html" data-i18n-aria="brand_home_aria"
+        aria-label="TASKDO home">
+        <img class="brand-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="34" />
+        <span class="brand-wordmark">
+          <span data-config="brand">TASKDO</span><span class="brand-accent" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+        data-nav-toggle data-i18n-aria="nav_toggle_open_aria" aria-label="Open navigation menu">
+        <svg class="mobile-nav-icon mobile-nav-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="mobile-nav-icon mobile-nav-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+
+      <nav class="header-nav" id="site-navigation" data-i18n-aria="nav_group_aria" aria-label="Section navigation">
+        <a class="nav-link" aria-current="page" href="services.html" data-page-link="services.html" data-i18n="nav_help">Our services</a>
+        <a class="nav-link" href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_how">How it works</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html" data-i18n="nav_students">For students</a>
+        <a class="nav-link" href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+        <a class="nav-link" href="faq.html" data-page-link="faq.html" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="lang_group_aria" aria-label="Choose language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">
+            EN
+          </button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">
+            हिन्दी
+          </button>
+        </div>
+
+        <div class="theme-controls">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode"
+            aria-pressed="false" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="header-contact" role="group" data-i18n-aria="contact_group_aria" aria-label="Contact TASKDO">
+          <a class="header-contact-link" data-config-icon="true" data-config-link="email"
+            href="mailto:contact@taskdo.in" aria-label="Email TASKDO" title="Email TASKDO">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </a>
+          <a class="header-contact-link" data-config-icon="true" data-config-whatsapp href="https://wa.me/917470852682"
+            target="_blank" rel="noopener noreferrer" aria-label="Message TASKDO on WhatsApp"
+            title="Message TASKDO on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.07 8.07 0 0 1-1.24-4.29c0-4.47 3.64-8.1 8.11-8.1a8.07 8.07 0 0 1 8.1 8.1c0 4.47-3.64 8.15-8.04 8.15zm4.44-6.06c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.35-1.67-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.43-.58 1.63-1.15.2-.56.2-1.04.14-1.15-.06-.1-.22-.16-.46-.28z"></path></svg>
+          </a>
+        </div>
+
+        <a class="header-cta" href="join.html" data-page-link="join.html" data-i18n="nav_waitlist">
+          Join waitlist
+        </a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="services-heading">
+      <div class="container">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="index.html" data-page-link="index.html" data-i18n="nav_home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="nav_help">Our services</span>
+        </nav>
+        <h1 id="services-heading" class="page-hero-title" data-i18n="services_page_title">Everyday help, shaped around you</h1>
+        <p class="page-hero-sub" data-i18n="services_page_sub">Small, friendly tasks, from phone help to a walk to the market. Here is what TASKDO plans to offer, and what it will never do.</p>
+      </div>
+    </section>
+
+    <section class="activities-section" id="activities" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge pill-badge--green" data-i18n="gallery_badge">Everyday moments</span>
+          <h2 id="gallery-heading" data-i18n="gallery_title">
+            See what a visit looks like
+          </h2>
+          <p class="section-intro" data-i18n="gallery_intro">
+            Warm, calm, everyday help — from neighbourhood errands to learning a phone app or sharing a game of chess.
+          </p>
+        </div>
+      </div>
+
+      <div class="photo-marquee">
+        <div class="photo-marquee-track">
+          <!-- Primary set -->
+
+          <figure class="activity-card">
+            <img src="images/activity-shopping-market-grocery-errands.webp"
+              alt="A college student and a woman choosing fresh vegetables together at a neighbourhood market."
+              data-i18n-alt="act_1_alt" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--green" data-i18n="act_1_tag">Shopping</span>
+              <span class="activity-title" data-i18n="act_1_title">Market &amp; grocery errands</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-tech-help-phone-app-video-calls.webp"
+              alt="A college student showing a man how to use his smartphone at home." data-i18n-alt="act_2_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--blue" data-i18n="act_2_tag">Tech help</span>
+              <span class="activity-title" data-i18n="act_2_title">Phone, app &amp; video calls</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-companionship-morning-walks-chats.webp"
+              alt="A college student and a neighbour enjoying a friendly walk together in a sunny park."
+              data-i18n-alt="act_3_alt" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--green" data-i18n="act_3_tag">Companionship</span>
+              <span class="activity-title" data-i18n="act_3_title">Morning walks &amp; chats</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-hobbies-tea-chess.webp"
+              alt="Two people smiling as they play chess together at home." data-i18n-alt="act_4_alt" loading="eager"
+              width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag" data-i18n="act_4_tag">Hobbies</span>
+              <span class="activity-title" data-i18n="act_4_title">Tea &amp; a game of chess</span>
+            </figcaption>
+          </figure>
+
+          <!-- A TASKDO student team helping a child learn -->
+
+          <figure class="activity-card">
+            <img src="images/activity-learning-study-time-with-a-child.webp"
+              alt="Two college students working with a child at a table on a colorful school lesson."
+              data-i18n-alt="act_5_alt" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--blue" data-i18n="act_5_tag">Learning</span>
+              <span class="activity-title" data-i18n="act_5_title">Study time with a child</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-reading-books-shared-stories.webp"
+              alt="A college student and a woman sharing a book and reading together." data-i18n-alt="act_6_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag" data-i18n="act_6_tag">Reading</span>
+              <span class="activity-title" data-i18n="act_6_title">Books &amp; shared stories</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-gardening-plants-garden-time.webp"
+              alt="A man and a college student planting flowers together in a sunny garden." data-i18n-alt="act_7_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--green" data-i18n="act_7_tag">Gardening</span>
+              <span class="activity-title" data-i18n="act_7_title">Plants &amp; garden time</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-cooking-simple-meals-together.webp"
+              alt="Two women preparing a simple meal together in a bright kitchen." data-i18n-alt="act_8_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--orange" data-i18n="act_8_tag">Cooking</span>
+              <span class="activity-title" data-i18n="act_8_title">Simple meals together</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-creative-time-arts-crafts-creativity.webp"
+              alt="A college student and a woman making a colorful art project together." data-i18n-alt="act_9_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--blue" data-i18n="act_9_tag">Creative time</span>
+              <span class="activity-title" data-i18n="act_9_title">Arts, crafts &amp; creativity</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-game-time-board-games-for-everyone.webp"
+              alt="Friends of different ages smiling and playing a board game together." data-i18n-alt="act_10_alt"
+              loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag" data-i18n="act_10_tag">Game time</span>
+              <span class="activity-title" data-i18n="act_10_title">Board games for everyone</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card">
+            <img src="images/activity-music.webp" alt="A college student guiding a child as they learn to play guitar."
+              data-i18n-alt="act_11_alt" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--blue" data-i18n="act_11_tag">Music</span>
+              <span class="activity-title" data-i18n="act_11_title">Music lessons together</span>
+            </figcaption>
+          </figure>
+
+          <!-- Duplicate set for seamless infinite scroll -->
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-shopping-market-grocery-errands.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--green" data-i18n="act_1_tag">Shopping</span>
+              <span class="activity-title" data-i18n="act_1_title">Market &amp; grocery errands</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-tech-help-phone-app-video-calls.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--blue" data-i18n="act_2_tag">Tech help</span>
+              <span class="activity-title" data-i18n="act_2_title">Phone, app &amp; video calls</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-companionship-morning-walks-chats.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag activity-tag--green" data-i18n="act_3_tag">Companionship</span>
+              <span class="activity-title" data-i18n="act_3_title">Morning walks &amp; chats</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-hobbies-tea-chess.webp" alt="" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption">
+              <span class="activity-tag" data-i18n="act_4_tag">Hobbies</span>
+              <span class="activity-title" data-i18n="act_4_title">Tea &amp; a game of chess</span>
+            </figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-learning-study-time-with-a-child.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag activity-tag--blue"
+                data-i18n="act_5_tag">Learning</span><span class="activity-title" data-i18n="act_5_title">Study time
+                with a child</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-reading-books-shared-stories.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag" data-i18n="act_6_tag">Reading</span><span
+                class="activity-title" data-i18n="act_6_title">Books &amp; shared stories</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-gardening-plants-garden-time.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag activity-tag--green"
+                data-i18n="act_7_tag">Gardening</span><span class="activity-title" data-i18n="act_7_title">Plants &amp;
+                garden time</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-cooking-simple-meals-together.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag activity-tag--orange"
+                data-i18n="act_8_tag">Cooking</span><span class="activity-title" data-i18n="act_8_title">Simple meals
+                together</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-creative-time-arts-crafts-creativity.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag activity-tag--blue"
+                data-i18n="act_9_tag">Creative time</span><span class="activity-title" data-i18n="act_9_title">Arts,
+                crafts &amp; creativity</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-game-time-board-games-for-everyone.webp" alt="" loading="eager" width="1024"
+              height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag" data-i18n="act_10_tag">Game time</span><span
+                class="activity-title" data-i18n="act_10_title">Board games for everyone</span></figcaption>
+          </figure>
+
+          <figure class="activity-card" aria-hidden="true">
+            <img src="images/activity-music.webp" alt="" loading="eager" width="1024" height="768" />
+            <figcaption class="activity-caption"><span class="activity-tag activity-tag--blue"
+                data-i18n="act_11_tag">Music</span><span class="activity-title" data-i18n="act_11_title">Music lessons
+                together</span></figcaption>
+          </figure>
+
+        </div>
+      </div>
+
+      <div class="container">
+        <p class="gallery-note" data-i18n="gallery_note">
+          Illustrative images showing the kinds of everyday activities TASKDO plans to offer once launched.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge pill-badge--green" data-i18n="services_badge">Everyday support</span>
+          <h2 id="services-heading" data-i18n="services_title">Practical help, shaped around your needs</h2>
+          <p class="section-intro" data-i18n="services_intro">
+            TASKDO plans to connect people and families with friendly, everyday support from college students aged
+            18+.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M3 4h2l2.4 11.4a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 1.9-1.5L21 9H6" />
+                <circle cx="10" cy="21" r="1" />
+                <circle cx="18" cy="21" r="1" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_1_title">Shopping &amp; local errands</h3>
+            <p data-i18n="service_1_desc">Make a grocery run, pick up everyday essentials, or get help with nearby
+              errands.</p>
+          </article>
+          <article class="service-card" data-reveal data-delay="1">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="7" y="2" width="10" height="20" rx="2" />
+                <path d="M11 18h2m-5-12h8" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_2_title">Phone &amp; digital help</h3>
+            <p data-i18n="service_2_desc">Learn to use a phone, app, video call, or other everyday technology at your
+              own pace.</p>
+          </article>
+          <article class="service-card" data-reveal data-delay="2">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z" />
+                <path d="M8 7h8m-8 4h8" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_3_title">Learning &amp; study time</h3>
+            <p data-i18n="service_3_desc">Get friendly support with reading, homework, and learning activities. A parent
+              or guardian should be involved when helping children.</p>
+          </article>
+          <article class="service-card" data-reveal>
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2m4-8 2-2m-18 2L1 4" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_4_title">Walks &amp; companionship</h3>
+            <p data-i18n="service_4_desc">Enjoy a relaxed walk, conversation, or a little company during the day.</p>
+          </article>
+          <article class="service-card" data-reveal data-delay="1">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_5_title">Hobbies &amp; games</h3>
+            <p data-i18n="service_5_desc">Share a book, play chess or board games, make art, or spend time on a
+              favourite hobby.</p>
+          </article>
+          <article class="service-card" data-reveal data-delay="2">
+            <span class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="10" cy="7" r="4" />
+                <path d="M20 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" />
+              </svg>
+            </span>
+            <h3 data-i18n="service_6_title">Flexible family support</h3>
+            <p data-i18n="service_6_desc">Choose a visit length and everyday task that suits your household.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="help" aria-labelledby="scope-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="pill-badge pill-badge--green" data-i18n="scope_badge">Clear boundaries</span>
+          <h2 id="scope-heading" data-i18n="scope_title">
+            What students will help with, and what they will not
+          </h2>
+          <p class="section-intro" data-i18n="scope_intro">
+            We want expectations to be clear and respectful for both families and students from day one.
+          </p>
+        </div>
+
+        <div class="scope-grid">
+          <div class="scope-card" data-reveal>
+            <h3 data-i18n="scope_yes_title">What students will help with</h3>
+            <ul class="scope-list">
+              <li class="scope-item">
+                <span class="scope-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m5 12 5 5L20 7" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_yes_1">Shopping and everyday errands nearby</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m5 12 5 5L20 7" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_yes_2">Phone, app, and video call help</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m5 12 5 5L20 7" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_yes_3">Companionship, walks, and friendly conversation</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="m5 12 5 5L20 7" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_yes_4">Hobbies, reading, chess, and games</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="scope-card scope-card--no" data-reveal data-delay="1">
+            <h3 data-i18n="scope_no_title">What students will not do</h3>
+            <ul class="scope-list">
+              <li class="scope-item">
+                <span class="scope-badge scope-badge--no" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_no_1">No medical care, nursing, or injections</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge scope-badge--no" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_no_2">No giving or managing medicines</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge scope-badge--no" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_no_3">No bathing, lifting, or personal care</span>
+              </li>
+              <li class="scope-item">
+                <span class="scope-badge scope-badge--no" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                    <path d="M18 6 6 18M6 6l12 12" />
+                  </svg>
+                </span>
+                <span data-i18n="scope_no_4">No handling of cash, cards, PINs, or OTPs</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mega-footer" id="contact">
+    <div class="container">
+      <div class="mega-footer-grid">
+        <div>
+          <div class="footer-brand-row" style="margin-bottom: 0.25rem;">
+            <span class="footer-logo-wrap">
+              <img class="footer-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="32" />
+            </span>
+            <p class="footer-brand" data-config="brand">TASKDO</p>
+          </div>
+          <span class="mega-brand-sub" data-i18n="mf_tagline">Help for every age, with elders first.</span>
+          <p class="mega-brand-copy" data-i18n="mf_desc">
+            Everyone needs a helping hand sometimes. TaskDo connects you with college students (18+) nearby.
+          </p>
+
+          <p class="mega-app-label" data-i18n="mf_app_label">TaskDo app — Coming soon</p>
+          <div class="app-badges">
+            <div class="app-badge" role="note" aria-label="App Store coming soon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.36 12.76c0-2.16 1.76-3.2 1.84-3.25-1-1.47-2.57-1.67-3.12-1.69-1.33-.14-2.6.79-3.27.79-.67 0-1.71-.77-2.82-.75-1.45.02-2.79.85-3.54 2.15-1.51 2.62-.39 6.5 1.08 8.63.72 1.04 1.58 2.21 2.71 2.17 1.09-.04 1.5-.7 2.81-.7 1.32 0 1.69.7 2.84.68 1.17-.02 1.91-1.06 2.62-2.11.83-1.21 1.17-2.39 1.19-2.45-.03-.01-2.34-.9-2.34-3.47ZM14.2 6.38c.6-.73 1-1.73.89-2.74-.86.03-1.91.57-2.53 1.3-.55.64-1.04 1.66-.91 2.64.96.08 1.95-.49 2.55-1.2Z" />
+              </svg>
+              <span>
+                <small data-i18n="mf_store_sub">Coming soon on</small>
+                <strong>App Store</strong>
+              </span>
+            </div>
+
+            <div class="app-badge" role="note" aria-label="Google Play coming soon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.6 2.4c-.36.38-.58.96-.58 1.72v15.76c0 .76.22 1.34.58 1.72l.1.09L13 12.4v-.2L3.7 2.31l-.1.09Zm12.4 13.06-3.1-3.1v-.22l3.1-3.1.07.04 3.67 2.09c1.05.6 1.05 1.57 0 2.17l-3.67 2.08-.07.04Zm-.14.08L12.7 12.3 3.6 21.4c.35.37.94.42 1.6.05l10.66-5.91Zm0-7.08L5.2 2.55c-.66-.37-1.25-.32-1.6.05l9.1 9.1 3.16-3.24Z" />
+              </svg>
+              <span>
+                <small data-i18n="mf_store_sub">Coming soon on</small>
+                <strong>Google Play</strong>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <nav class="mega-columns" aria-label="Footer navigation">
+          <div class="mega-col">
+            <h3 data-i18n="mf_col_you">For you</h3>
+            <ul>
+              <li><a href="services.html" data-page-link="services.html" data-i18n="nav_help">Our services</a></li>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_visit">Example visit</a></li>
+              <li><a href="services.html" data-page-link="services.html" data-i18n="mf_boundaries">Clear boundaries</a></li>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_how">How it works</a></li>
+              <li><a href="join.html" data-page-link="join.html" data-i18n="nav_waitlist">Join waitlist</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-col">
+            <h3 data-i18n="mf_col_students">For Students</h3>
+            <ul>
+              <li><a href="students.html" data-page-link="students.html" data-i18n="nav_students">For students</a></li>
+              <li><a href="students.html#vibe-explorer" data-page-link="students.html" data-page-hash="#vibe-explorer" data-i18n="mf_vibe">Pick your vibe</a></li>
+              <li><a href="students.html#calculator" data-page-link="students.html" data-page-hash="#calculator" data-i18n="mf_calc">Estimate calculator</a></li>
+              <li><a href="students.html#student-waitlist" data-page-link="students.html" data-page-hash="#student-waitlist" data-i18n="mf_student_wl">Student waitlist</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-col">
+            <h3 data-i18n="mf_col_partners">Partners</h3>
+            <ul>
+              <li><a href="about.html#partners" data-page-link="about.html" data-page-hash="#partners" data-i18n="nav_partners">Partners</a></li>
+              <li><a href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a></li>
+              <li><a href="work-with-us.html#intro-builder" data-page-link="work-with-us.html" data-page-hash="#intro-builder" data-i18n="mf_intro_builder">Start a chat</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-col">
+            <h3 data-i18n="mf_col_company">Company</h3>
+            <ul>
+              <li><a href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a></li>
+              <li><a href="about.html#idea" data-page-link="about.html" data-page-hash="#idea" data-i18n="ab_jump_idea">Our Idea</a></li>
+              <li><a href="about.html#vision" data-page-link="about.html" data-page-hash="#vision" data-i18n="ab_jump_vision">Our Vision</a></li>
+              <li><a href="about.html#founder" data-page-link="about.html" data-page-hash="#founder" data-i18n="ab_jump_founder">Meet Our Founder</a></li>
+            </ul>
+          </div>
+
+          <div class="mega-col">
+            <h3 data-i18n="mf_col_policies">Policies</h3>
+            <ul>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_safety">Safety</a></li>
+              <li><a href="faq.html" data-page-link="faq.html" data-i18n="nav_faq">FAQ</a></li>
+              <li><a href="privacy.html" data-page-link="privacy.html" data-i18n="mf_privacy_short">Privacy notice</a></li>
+              <li><a href="privacy.html#p-cookies" data-page-link="privacy.html" data-page-hash="#p-cookies" data-i18n="mf_cookies">No tracking cookies</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="mega-footer-bottom">
+        <p data-i18n="mf_copyright">© 2026 TASKDO · Not launched yet. Built with care in India.</p>
+        <a href="privacy.html" data-page-link="privacy.html" data-i18n="footer_privacy_link">Read our draft privacy notice</a>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="app-tabbar" aria-label="App navigation" data-i18n-aria="tabbar_aria">
+  <a class="app-tab" href="index.html" data-page-link="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="tab_home">Home</span></a>
+  <a class="app-tab" href="services.html" data-page-link="services.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="tab_services">Services</span></a>
+  <a class="app-tab" href="how-it-works.html" data-page-link="how-it-works.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="19" cy="18" r="2"/></svg><span data-i18n="tab_how">How</span></a>
+  <a class="app-tab" href="join.html" data-page-link="join.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg><span data-i18n="tab_join">Join</span></a>
+  <a class="app-tab" href="faq.html" data-page-link="faq.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg><span data-i18n="tab_faq">FAQ</span></a>
+</nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -27,6 +27,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="app.css" />
   </head>
   <body data-page="privacy">
     <a class="skip-link" href="#main" data-i18n="skip_to_main">
@@ -34,73 +35,85 @@
     </a>
 
     <header class="site-header">
-      <div class="container header-inner">
-        <a
-          class="brand-link"
-          href="index.html"
-          data-page-link="index.html"
-          data-i18n-aria="brand_home_aria"
-          aria-label="TASKDO home"
-        >
-          <img
-            class="brand-logo"
-            src="taskdo_icon.png"
-            alt="TASKDO logo"
-            width="44"
-            height="34"
-          />
-          <span class="brand-wordmark">
-            <span data-config="brand">TASKDO</span><span class="brand-accent" aria-hidden="true">.</span>
-          </span>
-        </a>
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" data-page-link="index.html" data-i18n-aria="brand_home_aria"
+        aria-label="TASKDO home">
+        <img class="brand-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="34" />
+        <span class="brand-wordmark">
+          <span data-config="brand">TASKDO</span><span class="brand-accent" aria-hidden="true">.</span>
+        </span>
+      </a>
 
-        <div class="header-actions">
-          <div
-            class="lang-switch"
-            role="group"
-            data-i18n-aria="lang_group_aria"
-            aria-label="Choose language"
-          >
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">
-              EN
-            </button>
-            <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">
-              हिन्दी
-            </button>
-          </div>
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+        data-nav-toggle data-i18n-aria="nav_toggle_open_aria" aria-label="Open navigation menu">
+        <svg class="mobile-nav-icon mobile-nav-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="mobile-nav-icon mobile-nav-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
 
-          <div class="theme-controls">
-            <button
-              type="button"
-              class="theme-toggle"
-              data-theme-toggle
-              aria-label="Switch to dark mode"
-              aria-pressed="false"
-              title="Switch to dark mode"
-            >
-              <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
-              </svg>
-              <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
-              </svg>
-            </button>
-          </div>
+      <nav class="header-nav" id="site-navigation" data-i18n-aria="nav_group_aria" aria-label="Section navigation">
+        <a class="nav-link" href="services.html" data-page-link="services.html" data-i18n="nav_help">Our services</a>
+        <a class="nav-link" href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_how">How it works</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html" data-i18n="nav_students">For students</a>
+        <a class="nav-link" href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+        <a class="nav-link" href="faq.html" data-page-link="faq.html" data-i18n="nav_faq">FAQ</a>
+      </nav>
 
-          <a
-            class="header-cta"
-            href="index.html#waitlist"
-            data-page-link="index.html"
-            data-page-hash="#waitlist"
-            data-i18n="nav_waitlist"
-          >
-            Join waitlist
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="lang_group_aria" aria-label="Choose language">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">
+            EN
+          </button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">
+            हिन्दी
+          </button>
+        </div>
+
+        <div class="theme-controls">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode"
+            aria-pressed="false" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="header-contact" role="group" data-i18n-aria="contact_group_aria" aria-label="Contact TASKDO">
+          <a class="header-contact-link" data-config-icon="true" data-config-link="email"
+            href="mailto:contact@taskdo.in" aria-label="Email TASKDO" title="Email TASKDO">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+          </a>
+          <a class="header-contact-link" data-config-icon="true" data-config-whatsapp href="https://wa.me/917470852682"
+            target="_blank" rel="noopener noreferrer" aria-label="Message TASKDO on WhatsApp"
+            title="Message TASKDO on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm0 18.02h-.01a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-3.14.82.84-3.06-.19-.31a8.07 8.07 0 0 1-1.24-4.29c0-4.47 3.64-8.1 8.11-8.1a8.07 8.07 0 0 1 8.1 8.1c0 4.47-3.64 8.15-8.04 8.15zm4.44-6.06c-.24-.12-1.43-.71-1.65-.79-.22-.08-.38-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.35-1.67-.14-.24-.02-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42-.14 0-.3-.02-.46-.02s-.42.06-.64.3c-.22.24-.85.83-.85 2.02 0 1.19.87 2.34.99 2.5.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.43-.58 1.63-1.15.2-.56.2-1.04.14-1.15-.06-.1-.22-.16-.46-.28z"></path></svg>
           </a>
         </div>
+
+        <a class="header-cta" href="join.html" data-page-link="join.html" data-i18n="nav_waitlist">
+          Join waitlist
+        </a>
       </div>
-      <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-    </header>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
 
     <main id="main" class="privacy-main">
       <div class="container">
@@ -238,11 +251,11 @@
           <div class="mega-col">
             <h3 data-i18n="mf_col_you">For you</h3>
             <ul>
-              <li><a href="index.html#services" data-page-link="index.html" data-page-hash="#services" data-i18n="nav_help">Our services</a></li>
-              <li><a href="index.html#visit" data-page-link="index.html" data-page-hash="#visit" data-i18n="nav_visit">Example visit</a></li>
-              <li><a href="index.html#help" data-page-link="index.html" data-page-hash="#help" data-i18n="mf_boundaries">Clear boundaries</a></li>
-              <li><a href="index.html#how" data-page-link="index.html" data-page-hash="#how" data-i18n="nav_how">How it works</a></li>
-              <li><a href="index.html#waitlist" data-page-link="index.html" data-page-hash="#waitlist" data-i18n="nav_waitlist">Join waitlist</a></li>
+              <li><a href="services.html" data-page-link="services.html" data-i18n="nav_help">Our services</a></li>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_visit">Example visit</a></li>
+              <li><a href="services.html" data-page-link="services.html" data-i18n="mf_boundaries">Clear boundaries</a></li>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_how">How it works</a></li>
+              <li><a href="join.html" data-page-link="join.html" data-i18n="nav_waitlist">Join waitlist</a></li>
             </ul>
           </div>
 
@@ -259,7 +272,7 @@
           <div class="mega-col">
             <h3 data-i18n="mf_col_partners">Partners</h3>
             <ul>
-              <li><a href="index.html#partners" data-page-link="index.html" data-page-hash="#partners" data-i18n="nav_partners">Partners</a></li>
+              <li><a href="about.html#partners" data-page-link="about.html" data-page-hash="#partners" data-i18n="nav_partners">Partners</a></li>
               <li><a href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a></li>
               <li><a href="work-with-us.html#intro-builder" data-page-link="work-with-us.html" data-page-hash="#intro-builder" data-i18n="mf_intro_builder">Start a chat</a></li>
             </ul>
@@ -272,16 +285,14 @@
               <li><a href="about.html#idea" data-page-link="about.html" data-page-hash="#idea" data-i18n="ab_jump_idea">Our Idea</a></li>
               <li><a href="about.html#vision" data-page-link="about.html" data-page-hash="#vision" data-i18n="ab_jump_vision">Our Vision</a></li>
               <li><a href="about.html#founder" data-page-link="about.html" data-page-hash="#founder" data-i18n="ab_jump_founder">Meet Our Founder</a></li>
-              <li><a data-config-link="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact%40taskdo.in" target="_blank" rel="noopener noreferrer">contact@taskdo.in</a></li>
-              <li><a id="link-whatsapp" data-config-whatsapp href="https://wa.me/917470852682" target="_blank" rel="noopener noreferrer">+91 7470852682</a></li>
             </ul>
           </div>
 
           <div class="mega-col">
             <h3 data-i18n="mf_col_policies">Policies</h3>
             <ul>
-              <li><a href="index.html#safety" data-page-link="index.html" data-page-hash="#safety" data-i18n="nav_safety">Safety</a></li>
-              <li><a href="index.html#faq" data-page-link="index.html" data-page-hash="#faq" data-i18n="nav_faq">FAQ</a></li>
+              <li><a href="how-it-works.html" data-page-link="how-it-works.html" data-i18n="nav_safety">Safety</a></li>
+              <li><a href="faq.html" data-page-link="faq.html" data-i18n="nav_faq">FAQ</a></li>
               <li><a href="privacy.html" data-page-link="privacy.html" data-i18n="mf_privacy_short">Privacy notice</a></li>
               <li><a href="privacy.html#p-cookies" data-page-link="privacy.html" data-page-hash="#p-cookies" data-i18n="mf_cookies">No tracking cookies</a></li>
             </ul>
@@ -295,7 +306,14 @@
       </div>
     </div>
   </footer>
+  <nav class="app-tabbar" aria-label="App navigation" data-i18n-aria="tabbar_aria">
+  <a class="app-tab" href="index.html" data-page-link="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-i18n="tab_home">Home</span></a>
+  <a class="app-tab" href="services.html" data-page-link="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-i18n="tab_services">Services</span></a>
+  <a class="app-tab" href="how-it-works.html" data-page-link="how-it-works.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="19" cy="18" r="2"/></svg><span data-i18n="tab_how">How</span></a>
+  <a class="app-tab" href="join.html" data-page-link="join.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg><span data-i18n="tab_join">Join</span></a>
+  <a class="app-tab" href="faq.html" data-page-link="faq.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg><span data-i18n="tab_faq">FAQ</span></a>
+</nav>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
   </body>
 </html>

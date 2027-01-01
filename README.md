@@ -4,10 +4,20 @@ A plain HTML, CSS, and JavaScript "coming soon" website for **TASKDO**, a planne
 
 ## Files
 
-- `index.html` — main one-page site (responsive glass header with English/Hindi picker and contact icons, animated sun/moon Light/Dark toggle, gradient backgrounds, activity carousel with eleven examples, six-card services overview, dual-audience tab switcher, example visit timeline, help vs. will-not cards, planned-safety showcase, roadmap, FAQ, waitlist CTA, footer)
+The site is a small multi-page app. Every page shares the same header, mobile bottom tab bar and footer.
+
+- `index.html` — Home: hero with "Find Help" / "Join as Student" buttons, tile grid linking to each section, closing waitlist CTA
+- `services.html` — Our services: activity gallery, services overview, clear boundaries (what volunteers will and will not do)
+- `how-it-works.html` — Example visit timeline, how it will work, planned safety, coming-soon roadmap
+- `join.html` — Waitlist page with Family / Student tabs. Deep links: `join.html#family` and `join.html#student`
+- `faq.html` — Common questions and closing CTA
+- `about.html` — Our Story, vision, founder, and partners
+- `students.html` — For students: vibe explorer, earnings estimate calculator, journey, FAQ
+- `work-with-us.html` — Partners and collaborators: intro message builder and process
 - `privacy.html` — plain-language draft privacy notice (**draft — needs legal review**)
 - `styles.css` — mobile-first styles with Light and Dark modes, animated theme icons, `Plus Jakarta Sans` + `Inter` + `Noto Sans Devanagari` fonts, smooth CSS/scroll animations (respecting `prefers-reduced-motion`)
-- `script.js` — single `SITE_CONFIG` placeholder object, `TRANSLATIONS` object (`en` and `hi`), persistent theme selection, dual-audience tab logic, scroll progress/timeline fill, scroll-reveal observer, and link/language switching
+- `app.css` — app layer loaded after `styles.css`: page heroes with breadcrumbs, home tile grid, mobile bottom tab bar, and the mobile header layout
+- `script.js` — single `SITE_CONFIG` placeholder object, `TRANSLATIONS` object (`en` and `hi`), persistent theme selection, dual-audience tab logic (including `#student` deep links), scroll progress/timeline fill, scroll-reveal observer, and link/language switching
 - `taskdo_icon.png` — `TASKDO` brand icon used in header, hero card, footer, favicon, and Open Graph tags
 - `images/` — activity images used in the gallery and example visit timeline
 - `README.md` — this guide

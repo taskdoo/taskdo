@@ -38,6 +38,43 @@ const STUDENT_CALC_CONFIG = {
  */
 const TRANSLATIONS = {
   en: {
+    tabbar_aria: "App navigation",
+    tab_home: "Home",
+    tab_services: "Services",
+    tab_how: "How",
+    tab_join: "Join",
+    tab_faq: "FAQ",
+    tiles_badge: "Start here",
+    tiles_title: "Everything you need, in a few taps",
+    tile_services_title: "Services",
+    tile_services_desc: "See the everyday help students can offer.",
+    tile_how_title: "How it works",
+    tile_how_desc: "A step-by-step example of a visit, and our safety approach.",
+    tile_join_title: "Join the waitlist",
+    tile_join_desc: "Families and students: register your interest for free.",
+    tile_students_title: "For students",
+    tile_students_desc: "Pick your vibe, estimate earnings, and see the journey.",
+    tile_about_title: "Our Story",
+    tile_about_desc: "Why TASKDO exists, our vision, and our founder.",
+    tile_faq_title: "FAQ",
+    tile_faq_desc: "Quick answers to common questions.",
+    services_page_title: "Everyday help, shaped around you",
+    services_page_sub: "Small, friendly tasks, from phone help to a walk to the market. Here is what TASKDO plans to offer, and what it will never do.",
+    how_page_title: "How a TASKDO visit will work",
+    how_page_sub: "From the first message to the last cup of tea, each step is planned to be simple, safe and clear for everyone.",
+    join_page_title: "Someone to help, close to home",
+    join_page_sub: "Find help for your family, or offer your time as a student. Tell us a little, and we will reach out on WhatsApp when TASKDO launches.",
+    faq_page_title: "Questions, answered simply",
+    faq_page_sub: "Everything you might wonder about before joining: cost, safety, who can help, and what we are still deciding.",
+    services_meta_title: "Services — {BRAND_NAME}",
+    services_meta_description: "Everyday help students can offer families and elders: errands, phone help, companionship and more.",
+    how_meta_title: "How it works — {BRAND_NAME}",
+    how_meta_description: "A simple, safe, step-by-step look at how a TASKDO visit is planned to work.",
+    join_meta_title: "Join — {BRAND_NAME}",
+    join_meta_description: "Join the free TASKDO waitlist as a family or as a college student (18+).",
+    faq_meta_title: "FAQ — {BRAND_NAME}",
+    faq_meta_description: "Answers to common questions about TASKDO: cost, safety, eligibility and launch.",
+    // ---- end app navigation strings ----
     // Metadata
     meta_title: "{BRAND_NAME} — Coming soon",
     meta_description:
@@ -629,6 +666,43 @@ const TRANSLATIONS = {
   },
 
   hi: {
+    tabbar_aria: "ऐप नेविगेशन",
+    tab_home: "होम",
+    tab_services: "सेवाएँ",
+    tab_how: "कैसे",
+    tab_join: "जुड़ें",
+    tab_faq: "सवाल",
+    tiles_badge: "यहाँ से शुरू करें",
+    tiles_title: "ज़रूरी सब कुछ, कुछ ही टैप में",
+    tile_services_title: "सेवाएँ",
+    tile_services_desc: "छात्र रोज़मर्रा में किन कामों में मदद कर सकते हैं, देखें।",
+    tile_how_title: "यह कैसे काम करेगा",
+    tile_how_desc: "एक विज़िट का चरण-दर-चरण उदाहरण और हमारा सुरक्षा तरीका।",
+    tile_join_title: "वेटलिस्ट में जुड़ें",
+    tile_join_desc: "परिवार और छात्र: मुफ़्त में अपनी रुचि दर्ज करें।",
+    tile_students_title: "छात्रों के लिए",
+    tile_students_desc: "अपना मिज़ाज चुनें, कमाई का अनुमान देखें और सफ़र समझें।",
+    tile_about_title: "हमारी कहानी",
+    tile_about_desc: "TASKDO क्यों बना, हमारा विज़न और हमारे संस्थापक।",
+    tile_faq_title: "सवाल-जवाब",
+    tile_faq_desc: "आम सवालों के त्वरित जवाब।",
+    services_page_title: "आपकी ज़रूरत के हिसाब से रोज़मर्रा की मदद",
+    services_page_sub: "छोटे, दोस्ताना काम, फ़ोन की मदद से लेकर बाज़ार तक साथ चलने तक। देखें TASKDO क्या देने की योजना बना रहा है, और क्या कभी नहीं करेगा।",
+    how_page_title: "TASKDO की एक विज़िट कैसे होगी",
+    how_page_sub: "पहले संदेश से लेकर आख़िरी कप चाय तक, हर कदम सरल, सुरक्षित और सबके लिए साफ़ रखा गया है।",
+    join_page_title: "पास का साथ, पास ही मदद",
+    join_page_sub: "परिवार के लिए मदद खोजें, या छात्र के रूप में अपना समय दें। थोड़ा बताएँ, लॉन्च पर हम WhatsApp पर संपर्क करेंगे।",
+    faq_page_title: "सवालों के सीधे जवाब",
+    faq_page_sub: "जुड़ने से पहले आपके मन में आने वाले सवाल: लागत, सुरक्षा, मदद कौन करेगा, और अभी क्या तय होना बाकी है।",
+    services_meta_title: "सेवाएँ — {BRAND_NAME}",
+    services_meta_description: "परिवारों और बुज़ुर्गों के लिए छात्रों की रोज़मर्रा की मदद: काम-काज, फ़ोन सहायता, साथ और बहुत कुछ।",
+    how_meta_title: "यह कैसे काम करेगा — {BRAND_NAME}",
+    how_meta_description: "TASKDO की एक विज़िट कैसे होगी, इसका सरल, सुरक्षित और चरण-दर-चरण विवरण।",
+    join_meta_title: "जुड़ें — {BRAND_NAME}",
+    join_meta_description: "परिवार या कॉलेज छात्र (18+) के रूप में मुफ़्त TASKDO वेटलिस्ट में जुड़ें।",
+    faq_meta_title: "सवाल-जवाब — {BRAND_NAME}",
+    faq_meta_description: "TASKDO के बारे में आम सवालों के जवाब: लागत, सुरक्षा, पात्रता और लॉन्च।",
+    // ---- end app navigation strings ----
     // Metadata
     meta_title: "{BRAND_NAME} — जल्द आ रहा है",
     meta_description:
@@ -1413,6 +1487,10 @@ function applyLanguage(lang) {
     students: ["students_meta_title", "students_meta_description"],
     work: ["work_meta_title", "work_meta_description"],
     about: ["about_meta_title", "about_meta_description"],
+    services: ["services_meta_title", "services_meta_description"],
+    how: ["how_meta_title", "how_meta_description"],
+    join: ["join_meta_title", "join_meta_description"],
+    faq: ["faq_meta_title", "faq_meta_description"],
   };
   const [titleKey, descKey] = metaMap[page] || ["meta_title", "meta_description"];
   document.title = formatText(dict[titleKey]);
@@ -1565,6 +1643,12 @@ function initPortalTabs() {
     }
   }
 
+  // Deep links such as join.html#student open the matching tab.
+  if (window.location.hash === "#student") {
+    const studentTab = tabs.find((t) => t.id === "tab-student");
+    if (studentTab) activate(studentTab);
+  }
+
   tabs.forEach((tab, index) => {
     tab.addEventListener("click", () => activate(tab));
     tab.addEventListener("keydown", (event) => {
@@ -1575,6 +1659,63 @@ function initPortalTabs() {
         activate(next);
         next.focus();
       }
+    });
+  });
+}
+
+/**
+ * Join forms: no backend. Submitting opens WhatsApp with the answers filled in,
+ * and the person presses send there. Nothing is stored on the site.
+ */
+const JOIN_FIELD_LABELS = {
+  name: "Name",
+  phone: "WhatsApp",
+  area: "City / area",
+  who: "Who needs help",
+  notes: "Notes",
+  email: "Email",
+  college: "College",
+  city: "City",
+  availability: "Availability",
+};
+const JOIN_MULTI_LABELS = { help: "Help needed", interests: "Interests" };
+
+function initJoinForms() {
+  const forms = [...document.querySelectorAll("[data-join-form]")];
+  if (!forms.length) return;
+  const whatsappDigits = (SITE_CONFIG.WHATSAPP_NUMBER || "").replace(/\D/g, "");
+
+  forms.forEach((form) => {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const status = form.querySelector(".form-status");
+      const setStatus = (text) => { if (status) status.textContent = text; };
+
+      if (!form.reportValidity()) {
+        setStatus("Please fill in the required fields.");
+        return;
+      }
+      if (!whatsappDigits) {
+        setStatus("WhatsApp number is not set up yet. Please email us instead.");
+        return;
+      }
+
+      const kind = form.dataset.joinForm === "student" ? "Student helper (18+) waitlist" : "Find help waitlist";
+      const data = new FormData(form);
+      const lines = [`TASKDO — ${kind}`, ""];
+      Object.entries(JOIN_FIELD_LABELS).forEach(([name, label]) => {
+        const value = (data.get(name) || "").toString().trim();
+        if (value) lines.push(`${label}: ${value}`);
+      });
+      Object.entries(JOIN_MULTI_LABELS).forEach(([name, label]) => {
+        const values = data.getAll(name);
+        if (values.length) lines.push(`${label}: ${values.join(", ")}`);
+      });
+      if (data.get("age18")) lines.push("Confirmed 18+ college student: yes");
+
+      const url = `https://wa.me/${whatsappDigits}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+      setStatus("WhatsApp opened with your answers. Press send there to finish.");
     });
   });
 }
@@ -2230,6 +2371,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   initMobileNavigation();
   initPortalTabs();
+  initJoinForms();
   initScrollEffects();
   initRevealAnimations();
 });

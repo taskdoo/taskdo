@@ -1,0 +1,494 @@
+/* ==========================================================================
+   TASKDO — App-style navigation and page layout
+   Loaded after styles.css. Adds: page heroes with breadcrumbs, home tiles,
+   and a mobile bottom tab bar so every page feels like a small app.
+   ========================================================================== */
+
+/* ---------- Page hero (inner pages) ---------- */
+.page-hero {
+  padding: clamp(36px, 6vw, 64px) 0 clamp(26px, 4vw, 40px);
+  background:
+    radial-gradient(900px 380px at 12% -10%, var(--hero-glow-1), transparent 60%),
+    radial-gradient(800px 360px at 96% 0%, var(--hero-glow-2), transparent 60%),
+    var(--page-gradient);
+  border-bottom: 1px solid var(--border);
+}
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 0.875rem;
+  color: var(--ink-muted);
+}
+
+.crumbs a {
+  color: var(--blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.crumbs a:hover,
+.crumbs a:focus-visible {
+  text-decoration: underline;
+}
+
+.crumbs [aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.page-hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 12px;
+  max-width: 20ch;
+}
+
+.page-hero-sub {
+  margin: 0;
+  max-width: 62ch;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+/* ---------- Home tiles ("everything in a few taps") ---------- */
+.tile-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+@media (min-width: 560px) {
+  .tile-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 980px) {
+  .tile-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 170px;
+  padding: 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.tile:hover,
+.tile:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-strong);
+}
+
+.tile:focus-visible,
+.app-tab:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.tile-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--pill-orange-bg);
+  color: var(--orange-text);
+}
+
+.tile:nth-child(3n + 2) .tile-icon {
+  background: var(--tag-blue-bg);
+  color: var(--blue);
+}
+
+.tile:nth-child(3n) .tile-icon {
+  background: var(--pill-green-bg);
+  color: var(--green);
+}
+
+.tile-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tile strong {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.tile-desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.tile-arrow {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+/* ---------- Mobile bottom tab bar (app feel) ---------- */
+.app-tabbar {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+
+  .app-tabbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 4px;
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    background: var(--header-bg);
+    border-top: 1px solid var(--border);
+    box-shadow: 0 -6px 24px rgba(11, 27, 53, 0.08);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+
+  .app-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 58px;
+    border-radius: 14px;
+    color: var(--ink-muted);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .app-tab svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .app-tab[aria-current="page"] {
+    color: var(--blue);
+    background: color-mix(in srgb, var(--blue) 14%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
+  }
+
+  .tile:hover,
+  .tile:focus-visible {
+    transform: none;
+  }
+}
+
+/* ---------- Mobile header: brand + menu on row 1, utilities on row 2 ---------- */
+@media (max-width: 899px) {
+  .header-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 10px;
+  }
+
+  .mobile-nav-toggle {
+    grid-column: 2;
+    grid-row: 1;
+    order: initial;
+  }
+
+  .header-actions {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    order: initial;
+    width: 100%;
+    margin-left: 0;
+    justify-content: space-between;
+  }
+
+  .header-nav {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    order: initial;
+  }
+}
+
+@media (max-width: 767px) {
+  /* The bottom tab bar already offers "Join", so the header CTA is hidden on phones. */
+  .header-cta {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+}
+
+/* The header is always dark, so its brand name must stay light on phones too. */
+.site-header .brand-link {
+  color: #FFFFFF;
+}
+
+/* ---------- Join page: background photo hero + forms ---------- */
+.join-hero {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(56px, 8vw, 96px) 0 clamp(64px, 9vw, 110px);
+  color: #FFFFFF;
+  background-image:
+    linear-gradient(90deg, rgba(6, 30, 56, 0.92) 0%, rgba(6, 30, 56, 0.72) 48%, rgba(6, 30, 56, 0.28) 100%),
+    url("images/activity-companionship-morning-walks-chats.webp");
+  background-size: cover;
+  background-position: center 30%;
+}
+
+.join-hero .crumbs,
+.join-hero .crumbs a {
+  color: #DCEBFA;
+}
+
+.join-hero .crumbs [aria-current="page"] {
+  color: #FFFFFF;
+}
+
+.join-hero .page-hero-title {
+  color: #FFFFFF;
+  max-width: 18ch;
+}
+
+.join-hero .page-hero-sub {
+  color: #DCEBFA;
+  max-width: 56ch;
+}
+
+.join-section {
+  margin-top: -36px;
+  position: relative;
+  z-index: 2;
+}
+
+.join-section .portal-tabs {
+  margin-bottom: 22px;
+}
+
+.join-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: clamp(22px, 4vw, 40px);
+}
+
+.join-intro h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  color: var(--ink);
+  margin: 0 0 6px;
+}
+
+.join-intro p {
+  margin: 0 0 22px;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.join-panel[hidden] {
+  display: none;
+}
+
+.join-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field > span,
+.field-set legend {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px; /* avoids zoom on iOS */
+  color: var(--ink);
+  background: var(--bg-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible,
+.check-chip input:focus-visible,
+.consent input:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.field-set {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.check-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.check-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--bg-soft);
+  color: var(--ink);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.check-chip input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check-chip:has(input:checked) {
+  background: color-mix(in srgb, var(--blue) 14%, transparent);
+  border-color: var(--blue);
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.consent input {
+  margin-top: 4px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--blue);
+}
+
+.form-actions .btn {
+  width: 100%;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .form-actions .btn {
+    width: auto;
+  }
+}
+
+.form-status {
+  margin: 0;
+  min-height: 1.4em;
+  font-weight: 600;
+  color: var(--green-text);
+}
+
+.form-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Join tabs: two equal buttons on every width */
+.join-section .portal-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  width: 100%;
+  max-width: 560px;
+  padding: 6px;
+}
+
+.join-section .portal-tab {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  font-size: 0.92rem;
+  line-height: 1.25;
+  text-align: center;
+}
