@@ -22,7 +22,7 @@ const TASKDO_BLOG_POSTS = [
       "### What makes TASKDO different?",
       "- **People-first matching:** Every visit is shaped around what the person actually wants to do that day.",
       "- **Strict 18+ student verification:** Only college students aged 18+ will participate after planned ID and college checks.",
-      "- **Clear boundaries from day one:** No handling of cash, bank cards, PINs, OTPs, nursing, or heavy lifting.",
+      "- **Clear boundaries from day one:** Everyday, non-medical support agreed upon in advance — see our FAQ and Privacy Notice for full guidelines.",
       "- **Transparent visit flow:** Both sides confirm arrival and visit completion, keeping families informed and at ease.",
       "Whether you're a family looking for dependable company for a loved one or a student ready to make your free hours meaningful, TASKDO makes everyday kindness simple and local."
     ],
@@ -102,7 +102,7 @@ const TASKDO_BLOG_POSTS = [
       "### What a tech-help visit looks like",
       "- **Comfortable screen setup:** Increasing text size, simplifying home screens, and organizing important contacts.",
       "- **Video call confidence:** Practising WhatsApp or video calls step by step without rushing.",
-      "- **Digital safety basics:** Explaining how to spot suspicious messages while **never** asking for passwords, PINs, or OTPs.",
+      "- **Digital safety basics:** Explaining how to spot suspicious messages and use everyday apps with confidence.",
       "- **Photos & memories:** Backing up cherished family photos and showing how to share albums easily.",
       "Most importantly, students explain things in the family's preferred language — English, Hindi, or a regional tongue — at whatever pace feels comfortable."
     ],
@@ -149,7 +149,7 @@ const TASKDO_BLOG_POSTS = [
       "Trust doesn't happen by accident — it comes from clear expectations. Before any visit begins, TASKDO ensures both the household and the student know exactly what is included and what is off-limits.",
       "### Key safety commitments",
       "- **18+ college students only:** Minors are never eligible to register or conduct visits.",
-      "- **Zero financial handling:** Students never handle cash payments, debit/credit cards, banking apps, PINs, or OTPs.",
+      "- **Respectful visit scope:** Every visit stays focused on agreed everyday support — full safety guidelines are listed in our FAQ.",
       "- **No medical or nursing tasks:** TASKDO is everyday support only — never medication management, injections, or physical lifting.",
       "- **Parent/guardian presence for children:** Any learning or music visit involving a child should include a parent or guardian.",
       "- **Arrival & close confirmations:** Visits start and end with clear check-ins so families always know when support begins and wraps up.",
