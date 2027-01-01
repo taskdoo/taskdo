@@ -4,7 +4,7 @@
  * to the Spring Boot backend (taskdo-backend).
  */
 const TASKDO_AUTH = (() => {
-  const API_BASE_URL = "http://localhost:8080/api";
+  const API_BASE_URL = "https://taskdo-backend-production.up.railway.app/api";
   const TOKEN_KEY = "taskdo_auth_token";
   const USER_KEY = "taskdo_student";
 
@@ -64,7 +64,7 @@ const TASKDO_AUTH = (() => {
       });
     } catch {
       const err = new Error(
-        "Cannot connect to the TASKDO server at http://localhost:8080. Please make sure taskdo-backend and MySQL are running."
+        "Cannot connect to the TASKDO server right now. Please try again in a moment."
       );
       err.isNetworkError = true;
       throw err;

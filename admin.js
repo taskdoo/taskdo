@@ -4,7 +4,7 @@
  * Mobile (WhatsApp) & Email contact icons and XLS export.
  */
 (() => {
-  const API_BASE_URL = "http://localhost:8080/api";
+  const API_BASE_URL = "https://taskdo-backend-production.up.railway.app/api";
   const ADMIN_TOKEN_KEY = "taskdo_admin_token";
   const ADMIN_USER_KEY = "taskdo_admin_user";
 
@@ -132,7 +132,7 @@
       response = await fetch(`${API_BASE_URL}${path}`, { ...options, headers });
     } catch {
       throw new Error(
-        "Cannot connect to the TASKDO backend at http://localhost:8080. Please make sure the server is running."
+        "Cannot connect to the TASKDO backend right now. Please check that the server is online and try again."
       );
     }
 
