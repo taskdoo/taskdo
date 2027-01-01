@@ -54,12 +54,12 @@
       </button>
 
       <nav class="header-nav" id="site-navigation" data-i18n-aria="nav_group_aria" aria-label="Section navigation">
-        <a class="nav-link" href="#services" data-i18n="nav_help">Our services</a>
-        <a class="nav-link" href="#visit" data-i18n="nav_visit">Example visit</a>
-        <a class="nav-link" href="#partners" data-i18n="nav_partners">Partners</a>
-        <a class="nav-link" href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a>
-        <a class="nav-link" href="students.html" data-page-link="students.html" data-i18n="nav_students">For students</a>
-        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+        <a class="nav-link" href="#services" data-i18n="nav_help">Services</a>
+        <a class="nav-link" href="#visit" data-i18n="nav_visit">Visit</a>
+        <a class="nav-link" href="about.html" data-page-link="about.html" data-i18n="nav_about">About</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html" data-i18n="nav_students">Students</a>
+        <a class="nav-link" href="blog.html" data-page-link="blog.html">Blog</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Partner</a>
       </nav>
 
       <div class="header-actions">
@@ -1302,6 +1302,29 @@
         </div>
       </div>
     </section>
+    <!-- Featured Blog Preview -->
+    <section class="section section--soft" id="blog" aria-labelledby="home-blog-heading">
+      <div class="container">
+        <div class="section-header blog-home-head" data-reveal>
+          <div>
+            <span class="pill-badge pill-badge--orange">TASKDO Journal</span>
+            <h2 id="home-blog-heading">Latest from our blog</h2>
+            <p class="section-intro">
+              Stories, guides, and practical tips for families, elders, and college students (18+) across India.
+            </p>
+          </div>
+          <a class="btn btn--blue" href="blog.html">
+            <span>View all 10 articles</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+        <div id="home-blog-preview" class="blog-grid blog-grid--3"></div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -1379,9 +1402,10 @@
             <h3 data-i18n="mf_col_company">Company</h3>
             <ul>
               <li><a href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a></li>
-              <li><a href="about.html#idea" data-page-link="about.html" data-page-hash="#idea" data-i18n="ab_jump_idea">Our Idea</a></li>
+              <li><a href="about.html#idea" data-page-link="about.html" data-page-hash="#idea" data-i18n="ab_jump_idea">Our Mission</a></li>
               <li><a href="about.html#vision" data-page-link="about.html" data-page-hash="#vision" data-i18n="ab_jump_vision">Our Vision</a></li>
               <li><a href="about.html#founder" data-page-link="about.html" data-page-hash="#founder" data-i18n="ab_jump_founder">Meet Our Founder</a></li>
+              <li><a href="blog.html">Blog &amp; Stories</a></li>
               <li><a href="admin.html">Admin Portal</a></li>
             </ul>
           </div>
@@ -1407,6 +1431,7 @@
 
   <script src="script.js"></script>
   <script src="auth.js"></script>
+  <script src="blog.js"></script>
 </body>
 
 </html>

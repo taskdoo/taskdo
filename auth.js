@@ -4,7 +4,9 @@
  * to the Spring Boot backend (taskdo-backend).
  */
 const TASKDO_AUTH = (() => {
-  const API_BASE_URL = "https://taskdo-backend-production.up.railway.app/api";
+  const API_BASE_URL = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+    ? "http://localhost:8080/api"
+    : "https://taskdo-backend-production.up.railway.app/api";
   const TOKEN_KEY = "taskdo_auth_token";
   const USER_KEY = "taskdo_student";
 
@@ -421,10 +423,68 @@ const TASKDO_AUTH = (() => {
     });
   }
 
+  function renderChips(containerId, csv, fallbackText) {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    const items = String(csv || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+    if (!items.length) {
+      el.innerHTML = `<span class="dash-muted">${escapeHtml(fallbackText)}</span>`;
+      return;
+    }
+    el.innerHTML = items.map((item) => `<span class="dash-mini-chip">${escapeHtml(item)}</span>`).join("");
+  }
+
+  function calculateCompletion(student) {
+    const checks = [
+      Boolean(student.fullName),
+      Boolean(student.phone),
+      Boolean(student.email),
+      Boolean(student.age),
+      Boolean(student.college),
+      Boolean(student.cityArea),
+      Boolean(student.courseYear),
+      Boolean(student.languages),
+      Boolean(student.availability),
+      Boolean(student.preferredServices),
+      Boolean(student.hobbies),
+      Boolean(student.vehicleAccess),
+      Boolean(student.hourlyRateExpectation),
+      Boolean(student.emergencyContact),
+      Boolean(student.bio),
+    ];
+    const done = checks.filter(Boolean).length;
+    return Math.round((done / checks.length) * 100);
+  }
+
+  function setCheckboxGroup(form, inputName, csv) {
+    const selected = new Set(
+      String(csv || "")
+        .split(",")
+        .map((s) => s.trim())
+        .filter(Boolean)
+    );
+    form.querySelectorAll(`input[name="${inputName}"]`).forEach((box) => {
+      box.checked = selected.has(box.value);
+    });
+  }
+
+  function getCheckboxGroup(form, inputName) {
+    return Array.from(form.querySelectorAll(`input[name="${inputName}"]:checked`))
+      .map((box) => box.value)
+      .join(", ");
+  }
+
   function populateDashboard(student) {
-    const setText = (id, value) => {
+    const setText = (id, value, mutedIfEmpty = false) => {
       const el = document.getElementById(id);
-      if (el) el.textContent = value || "—";
+      if (!el) return;
+      el.textContent = value || "—";
+      if (mutedIfEmpty) {
+        el.classList.toggle("dash-muted", !value);
+      }
     };
 
     const fullName = student.fullName || "Student";
@@ -436,16 +496,58 @@ const TASKDO_AUTH = (() => {
     setText("dash-email", student.email);
     setText("dash-phone", student.phone);
     setText("dash-college", student.college);
+    setText("dash-course", student.courseYear || "Add your course & year");
     setText("dash-city", student.cityArea);
+    setText("dash-languages", student.languages || "Not added yet");
+    setText("dash-vehicle", student.vehicleAccess || "Travel mode not set");
+    setText(
+      "dash-rate",
+      student.hourlyRateExpectation
+        ? `₹${student.hourlyRateExpectation}/hr (expected)`
+        : "Flexible / To be discussed"
+    );
+    setText(
+      "dash-hobbies",
+      student.hobbies || "Share hobbies like chess, music, gardening...",
+      !student.hobbies
+    );
+    setText(
+      "dash-bio",
+      student.bio || "Write a short intro so families can get to know you.",
+      !student.bio
+    );
     setText("dash-joined", formatDate(student.createdAt));
+
+    renderChips("dash-services-chips", student.preferredServices, "Select services on the right");
+    renderChips("dash-availability-chips", student.availability, "Select when you're free");
+
+    const pct = calculateCompletion(student);
+    const pctEl = document.getElementById("dash-completion-pct");
+    const fillEl = document.getElementById("dash-completion-fill");
+    if (pctEl) pctEl.textContent = `${pct}%`;
+    if (fillEl) fillEl.style.width = `${pct}%`;
 
     const form = document.getElementById("profile-form");
     if (form) {
       form.fullName.value = student.fullName || "";
       form.phone.value = student.phone || "";
       form.age.value = student.age || "";
+      form.gender.value = student.gender || "";
       form.college.value = student.college || "";
+      form.courseYear.value = student.courseYear || "";
       form.cityArea.value = student.cityArea || "";
+      form.languages.value = student.languages || "";
+      form.vehicleAccess.value = student.vehicleAccess || "";
+      form.hourlyRateExpectation.value = student.hourlyRateExpectation || "";
+      form.hobbies.value = student.hobbies || "";
+      form.bio.value = student.bio || "";
+      form.emergencyContact.value = student.emergencyContact || "";
+
+      setCheckboxGroup(form, "serviceOption", student.preferredServices);
+      setCheckboxGroup(form, "availabilityOption", student.availability);
+
+      const bioCount = document.getElementById("bio-char-count");
+      if (bioCount) bioCount.textContent = `${(student.bio || "").length} / 600 characters`;
     }
   }
 
@@ -462,7 +564,7 @@ const TASKDO_AUTH = (() => {
     if (params.get("welcome") === "1") {
       showAlert(
         alertEl,
-        "Welcome to TASKDO! Your student account is saved in the database and ready for next login.",
+        "Welcome to TASKDO! Complete your hobbies, skills, and availability below to finish your student profile.",
         "success"
       );
     }
@@ -496,21 +598,40 @@ const TASKDO_AUTH = (() => {
 
     const form = document.getElementById("profile-form");
     if (form) {
+      const bioEl = form.querySelector('[name="bio"]');
+      const bioCount = document.getElementById("bio-char-count");
+      if (bioEl && bioCount) {
+        bioEl.addEventListener("input", () => {
+          bioCount.textContent = `${bioEl.value.length} / 600 characters`;
+        });
+      }
+
       const saveBtn = form.querySelector('button[type="submit"]');
       form.addEventListener("submit", async (event) => {
         event.preventDefault();
         hideAlert(alertEl);
         clearFieldErrors(form);
 
+        const rateRaw = form.hourlyRateExpectation.value.trim();
         const payload = {
           fullName: form.fullName.value.trim(),
           phone: form.phone.value.trim(),
           age: Number(form.age.value.trim()),
+          gender: form.gender.value.trim(),
           college: form.college.value.trim(),
+          courseYear: form.courseYear.value.trim(),
           cityArea: form.cityArea.value.trim(),
+          languages: form.languages.value.trim(),
+          vehicleAccess: form.vehicleAccess.value.trim(),
+          hourlyRateExpectation: rateRaw ? Number(rateRaw) : null,
+          preferredServices: getCheckboxGroup(form, "serviceOption"),
+          availability: getCheckboxGroup(form, "availabilityOption"),
+          hobbies: form.hobbies.value.trim(),
+          bio: form.bio.value.trim(),
+          emergencyContact: form.emergencyContact.value.trim(),
         };
 
-        setButtonLoading(saveBtn, true, "Saving changes...");
+        setButtonLoading(saveBtn, true, "Saving profile...");
         try {
           const updated = await apiRequest("/student/me", {
             method: "PUT",
@@ -519,7 +640,7 @@ const TASKDO_AUTH = (() => {
           saveSession(null, updated);
           populateDashboard(updated);
           renderHeaderAuth();
-          showAlert(alertEl, "Your profile details have been updated!", "success");
+          showAlert(alertEl, "Your complete student profile has been saved!", "success");
         } catch (err) {
           if (err.fields && typeof err.fields === "object") {
             Object.entries(err.fields).forEach(([field, msg]) => showFieldError(form, field, msg));

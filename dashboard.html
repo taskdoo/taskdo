@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Student Dashboard — TASKDO</title>
-  <meta name="description" content="Manage your TASKDO student account and profile details." />
+  <meta name="description" content="Complete and manage your TASKDO student profile, hobbies, skills, availability, and preferences." />
   <link rel="icon" type="image/png" href="taskdo_icon.png" />
   <link rel="apple-touch-icon" href="taskdo_icon.png" />
 
@@ -41,10 +41,11 @@
       </button>
 
       <nav class="header-nav" id="site-navigation" aria-label="Section navigation">
-        <a class="nav-link" href="index.html" data-page-link="index.html" data-i18n="nav_home">Home</a>
-        <a class="nav-link" href="about.html" data-page-link="about.html" data-i18n="nav_about">Our Story</a>
-        <a class="nav-link" href="students.html" data-page-link="students.html" data-i18n="nav_students">For students</a>
-        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html" data-i18n="nav_work">Work with us</a>
+        <a class="nav-link" href="index.html" data-page-link="index.html">Home</a>
+        <a class="nav-link" href="about.html" data-page-link="about.html">Our Story</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html">For students</a>
+        <a class="nav-link" href="blog.html" data-page-link="blog.html">Blog</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html">Work with us</a>
       </nav>
 
       <div class="header-actions">
@@ -73,6 +74,7 @@
     <div class="container">
       <div id="dash-alert" class="auth-alert" role="status" aria-live="polite" hidden></div>
 
+      <!-- Top Summary Banner -->
       <section class="dash-hero" aria-label="Student summary">
         <div class="dash-identity">
           <div id="dash-avatar" class="dash-avatar" aria-hidden="true">S</div>
@@ -81,93 +83,236 @@
             <div class="dash-meta">
               <span id="dash-username">@student</span>
               <span id="dash-age-pill" class="dash-pill">18+ Student</span>
-              <span class="dash-pill dash-pill--green">Account Active</span>
+              <span class="dash-pill dash-pill--green">Profile Active</span>
             </div>
           </div>
         </div>
 
-        <button type="button" id="dash-logout-btn" class="btn btn--outline">
-          <span>Log out</span>
-        </button>
+        <div class="dash-hero-right">
+          <div class="dash-progress-box">
+            <div class="dash-progress-head">
+              <span>Profile completion</span>
+              <strong id="dash-completion-pct">0%</strong>
+            </div>
+            <div class="dash-progress-track">
+              <div id="dash-completion-fill" class="dash-progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+          <button type="button" id="dash-logout-btn" class="btn btn--outline">
+            <span>Log out</span>
+          </button>
+        </div>
       </section>
 
-      <div class="dash-grid">
-        <section class="auth-card" aria-labelledby="dash-details-heading">
-          <div class="auth-card-head">
-            <h2 id="dash-details-heading">Saved Account Details</h2>
-            <p>Stored safely in your MySQL database.</p>
-          </div>
+      <div class="dash-grid dash-grid--wide">
+        <!-- Left Summary Sidebar -->
+        <aside class="dash-sidebar">
+          <section class="auth-card" aria-labelledby="dash-details-heading">
+            <div class="auth-card-head">
+              <h2 id="dash-details-heading">Your Helper Snapshot</h2>
+              <p>How families and TASKDO Support see your profile.</p>
+            </div>
 
-          <dl class="dash-info-list">
-            <div class="dash-info-item">
-              <dt>Email</dt>
-              <dd id="dash-email">—</dd>
-            </div>
-            <div class="dash-info-item">
-              <dt>Phone</dt>
-              <dd id="dash-phone">—</dd>
-            </div>
-            <div class="dash-info-item">
-              <dt>College / University</dt>
-              <dd id="dash-college">—</dd>
-            </div>
-            <div class="dash-info-item">
-              <dt>City / Area</dt>
-              <dd id="dash-city">—</dd>
-            </div>
-            <div class="dash-info-item">
-              <dt>Member Since</dt>
-              <dd id="dash-joined">—</dd>
-            </div>
-          </dl>
+            <dl class="dash-info-list">
+              <div class="dash-info-item">
+                <dt>Email &amp; Phone</dt>
+                <dd id="dash-email">—</dd>
+                <dd id="dash-phone" class="dash-sub-val">—</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>College &amp; Course</dt>
+                <dd id="dash-college">—</dd>
+                <dd id="dash-course" class="dash-sub-val">Add your course &amp; year</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>City / Area</dt>
+                <dd id="dash-city">—</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Languages &amp; Travel</dt>
+                <dd id="dash-languages">Not added yet</dd>
+                <dd id="dash-vehicle" class="dash-sub-val">Travel mode not set</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Expected Rate</dt>
+                <dd id="dash-rate">Flexible / To be discussed</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Preferred Services</dt>
+                <dd id="dash-services-chips" class="dash-chip-row"><span class="dash-muted">Select services on the right</span></dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Availability</dt>
+                <dd id="dash-availability-chips" class="dash-chip-row"><span class="dash-muted">Select when you're free</span></dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Hobbies &amp; Interests</dt>
+                <dd id="dash-hobbies" class="dash-muted">Share hobbies like chess, music, gardening...</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>About Me</dt>
+                <dd id="dash-bio" class="dash-muted">Write a short intro so families can get to know you.</dd>
+              </div>
+              <div class="dash-info-item">
+                <dt>Member Since</dt>
+                <dd id="dash-joined">—</dd>
+              </div>
+            </dl>
 
-          <div class="dash-quick-links">
-            <a class="btn btn--blue" href="students.html#calculator">Estimate calculator</a>
-            <a class="btn btn--outline" href="index.html">Back to home</a>
-          </div>
-        </section>
+            <div class="dash-quick-links">
+              <a class="btn btn--blue" href="students.html#calculator">Estimate calculator</a>
+              <a class="btn btn--outline" href="blog.html">Read Blog</a>
+            </div>
+          </section>
+        </aside>
 
+        <!-- Right Complete Profile Form -->
         <section class="auth-card" aria-labelledby="dash-edit-heading">
           <div class="auth-card-head">
-            <h2 id="dash-edit-heading">Edit Your Profile</h2>
-            <p>Keep your college, phone, and city up to date.</p>
+            <h2 id="dash-edit-heading">Complete Your Student Job Profile</h2>
+            <p>Adding your hobbies, languages, preferred tasks, and availability helps us match you with the best nearby visits.</p>
           </div>
 
           <form id="profile-form" class="auth-form" novalidate>
-            <div class="form-field">
-              <label for="prof-fullName">Full Name</label>
-              <input type="text" id="prof-fullName" name="fullName" required />
-              <span class="field-error" data-error-for="fullName" hidden></span>
+            <!-- Section 1: Basic Info -->
+            <div class="dash-form-section">
+              <h3 class="dash-section-title">1. Basic &amp; Academic Details</h3>
+
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="prof-fullName">Full Name *</label>
+                  <input type="text" id="prof-fullName" name="fullName" required />
+                  <span class="field-error" data-error-for="fullName" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-phone">Phone Number *</label>
+                  <input type="tel" id="prof-phone" name="phone" required />
+                  <span class="field-error" data-error-for="phone" hidden></span>
+                </div>
+              </div>
+
+              <div class="form-grid-3">
+                <div class="form-field">
+                  <label for="prof-age">Age (18+) *</label>
+                  <input type="number" id="prof-age" name="age" min="18" max="100" required />
+                  <span class="field-error" data-error-for="age" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-gender">Gender (optional)</label>
+                  <select id="prof-gender" name="gender" class="dash-select">
+                    <option value="">Prefer not to say</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Non-binary">Non-binary</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-cityArea">City / Area *</label>
+                  <input type="text" id="prof-cityArea" name="cityArea" placeholder="e.g. Indiranagar, Bengaluru" required />
+                  <span class="field-error" data-error-for="cityArea" hidden></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-field">
+                  <label for="prof-college">College / University *</label>
+                  <input type="text" id="prof-college" name="college" required />
+                  <span class="field-error" data-error-for="college" hidden></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-courseYear">Course &amp; Year</label>
+                  <input type="text" id="prof-courseYear" name="courseYear" placeholder="e.g. B.Tech 2nd Year / B.Com Final Year" />
+                </div>
+              </div>
             </div>
 
-            <div class="form-grid-2">
+            <!-- Section 2: Work Preferences -->
+            <div class="dash-form-section">
+              <h3 class="dash-section-title">2. Visits You'd Like to Help With</h3>
+              <p class="field-hint" style="margin-top: -0.35rem;">Select all everyday tasks you feel comfortable doing:</p>
+
+              <div class="chip-checkbox-grid" id="services-checkboxes">
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Shopping & Errands" /><span>Shopping &amp; Errands</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Phone & Tech Help" /><span>Phone &amp; Tech Help</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Walks & Companionship" /><span>Walks &amp; Companionship</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Learning & Study Time" /><span>Learning &amp; Study Time</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Hobbies & Board Games" /><span>Hobbies &amp; Board Games</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Reading & Stories" /><span>Reading &amp; Stories</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Gardening & Plants" /><span>Gardening &amp; Plants</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Simple Meal Prep" /><span>Simple Meal Prep</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Arts & Crafts" /><span>Arts &amp; Crafts</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="serviceOption" value="Music Lessons" /><span>Music Lessons</span></label>
+              </div>
+            </div>
+
+            <!-- Section 3: Availability & Logistics -->
+            <div class="dash-form-section">
+              <h3 class="dash-section-title">3. Availability, Travel &amp; Languages</h3>
+
+              <div class="chip-checkbox-grid" id="availability-checkboxes">
+                <label class="chip-checkbox"><input type="checkbox" name="availabilityOption" value="Weekday Mornings" /><span>Weekday Mornings</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="availabilityOption" value="Weekday Afternoons" /><span>Weekday Afternoons</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="availabilityOption" value="Weekday Evenings" /><span>Weekday Evenings</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="availabilityOption" value="Weekends" /><span>Weekends</span></label>
+                <label class="chip-checkbox"><input type="checkbox" name="availabilityOption" value="Flexible / Exam-aware" /><span>Flexible</span></label>
+              </div>
+
+              <div class="form-grid-3" style="margin-top: 0.75rem;">
+                <div class="form-field">
+                  <label for="prof-languages">Languages Spoken</label>
+                  <input type="text" id="prof-languages" name="languages" placeholder="e.g. English, Hindi" />
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-vehicleAccess">Vehicle / Travel Mode</label>
+                  <select id="prof-vehicleAccess" name="vehicleAccess" class="dash-select">
+                    <option value="">Select travel mode</option>
+                    <option value="On foot">On foot</option>
+                    <option value="Bicycle">Bicycle</option>
+                    <option value="Scooter / Bike">Scooter / Bike</option>
+                    <option value="Car">Car</option>
+                    <option value="Public Transport">Bus / Metro / Auto</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="prof-hourlyRate">Expected Rate (₹/hr)</label>
+                  <input type="number" id="prof-hourlyRate" name="hourlyRateExpectation" min="50" max="5000" placeholder="e.g. 150" />
+                  <span class="field-error" data-error-for="hourlyRateExpectation" hidden></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: Hobbies, Bio & Emergency Contact -->
+            <div class="dash-form-section">
+              <h3 class="dash-section-title">4. Hobbies, Introduction &amp; Safety</h3>
+
               <div class="form-field">
-                <label for="prof-phone">Phone Number</label>
-                <input type="tel" id="prof-phone" name="phone" required />
-                <span class="field-error" data-error-for="phone" hidden></span>
+                <label for="prof-hobbies">Hobbies &amp; Special Interests</label>
+                <input type="text" id="prof-hobbies" name="hobbies" placeholder="e.g. Chess, Guitar, Reading, Gardening, Painting, Cooking" />
+                <span class="field-hint">Separate multiple hobbies with commas — families love matching over shared interests!</span>
               </div>
 
               <div class="form-field">
-                <label for="prof-age">Age (18+)</label>
-                <input type="number" id="prof-age" name="age" min="18" max="100" required />
-                <span class="field-error" data-error-for="age" hidden></span>
+                <label for="prof-bio">Short Introduction (About Me)</label>
+                <textarea id="prof-bio" name="bio" class="dash-textarea" rows="3" maxlength="600" placeholder="Tell families a bit about yourself, your patience, and why you'd enjoy helping..."></textarea>
+                <span id="bio-char-count" class="field-hint">0 / 600 characters</span>
               </div>
-            </div>
 
-            <div class="form-field">
-              <label for="prof-college">College / University</label>
-              <input type="text" id="prof-college" name="college" required />
-              <span class="field-error" data-error-for="college" hidden></span>
-            </div>
-
-            <div class="form-field">
-              <label for="prof-cityArea">City / Area</label>
-              <input type="text" id="prof-cityArea" name="cityArea" required />
-              <span class="field-error" data-error-for="cityArea" hidden></span>
+              <div class="form-field">
+                <label for="prof-emergencyContact">Emergency Contact (Name &amp; Phone)</label>
+                <input type="text" id="prof-emergencyContact" name="emergencyContact" placeholder="e.g. Sunita Sharma (Mother) — 98XXXXXXXX" />
+                <span class="field-hint">Used strictly by TASKDO Support in case of emergencies during future visits.</span>
+              </div>
             </div>
 
             <button type="submit" class="btn btn--orange auth-submit">
-              <span>Save Profile Changes</span>
+              <span>Save Complete Profile</span>
             </button>
           </form>
         </section>

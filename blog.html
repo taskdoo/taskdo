@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Stories — TASKDO</title>
+  <meta name="description"
+    content="Explore 10 articles about TASKDO's mission, everyday services, family & elder support, safety boundaries, and how college students (18+) can earn flexibly." />
+  <link rel="icon" type="image/png" href="taskdo_icon.png" />
+  <link rel="apple-touch-icon" href="taskdo_icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body data-page="blog">
+  <a class="skip-link" href="#main" data-i18n="skip_to_main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" data-page-link="index.html" aria-label="TASKDO home">
+        <img class="brand-logo" src="taskdo_icon.png" alt="TASKDO logo" width="44" height="34" />
+        <span class="brand-wordmark">
+          <span data-config="brand">TASKDO</span><span class="brand-accent" aria-hidden="true">.</span>
+        </span>
+      </a>
+
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+        data-nav-toggle aria-label="Open navigation menu">
+        <svg class="mobile-nav-icon mobile-nav-icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="mobile-nav-icon mobile-nav-icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+
+      <nav class="header-nav" id="site-navigation" aria-label="Section navigation">
+        <a class="nav-link" href="index.html" data-page-link="index.html">Home</a>
+        <a class="nav-link" href="about.html" data-page-link="about.html">Our Story</a>
+        <a class="nav-link" href="students.html" data-page-link="students.html">For students</a>
+        <a class="nav-link" href="blog.html" data-page-link="blog.html" aria-current="page">Blog</a>
+        <a class="nav-link" href="work-with-us.html" data-page-link="work-with-us.html">Work with us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-controls">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+            <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="header-auth" data-auth-nav>
+          <a class="header-auth-btn header-auth-btn--ghost" href="login.html">Log in</a>
+          <a class="header-auth-btn header-auth-btn--primary" href="register.html">Sign up</a>
+        </div>
+
+        <a class="header-cta" href="index.html#waitlist">Join waitlist</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="blog-hero" aria-labelledby="blog-heading">
+      <div class="container">
+        <p class="pill-badge pill-badge--dark">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>TASKDO Journal · 10 Articles</span>
+        </p>
+        <h1 id="blog-heading">Stories, guides &amp; everyday kindness.</h1>
+        <p class="blog-hero-lead">
+          Everything you need to know about TASKDO — our mission, everyday services, family &amp; elder support, safety boundaries, and how college students (18+) can earn flexibly.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 2.5rem;">
+      <div class="container">
+        <div class="blog-controls">
+          <div class="blog-filters" role="group" aria-label="Filter blog articles by category">
+            <button type="button" class="blog-filter-btn" data-blog-filter="All" aria-pressed="true">All (10)</button>
+            <button type="button" class="blog-filter-btn" data-blog-filter="Students &amp; Earning" aria-pressed="false">Students &amp; Earning</button>
+            <button type="button" class="blog-filter-btn" data-blog-filter="Families &amp; Elders" aria-pressed="false">Families &amp; Elders</button>
+            <button type="button" class="blog-filter-btn" data-blog-filter="Services &amp; Safety" aria-pressed="false">Services &amp; Safety</button>
+            <button type="button" class="blog-filter-btn" data-blog-filter="Our Mission" aria-pressed="false">Our Mission</button>
+          </div>
+
+          <div class="blog-search-wrap">
+            <svg class="admin-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <input type="search" id="blog-search" class="admin-search-input" placeholder="Search articles..." aria-label="Search blog articles" />
+          </div>
+        </div>
+
+        <p id="blog-count" class="blog-count">Showing 10 of 10 articles</p>
+
+        <div id="blog-grid" class="blog-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to be part of TASKDO?</h2>
+            <p>Create your student account (18+) today or join the family waitlist to hear when we launch nearby.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn--orange" href="register.html">
+              <span>Student Sign Up</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost-dark" href="index.html#waitlist">
+              <span>Find Help</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer mega-footer">
+    <div class="container">
+      <div class="mega-footer-bottom" style="border-top: 0; padding-top: 0;">
+        <p>© 2027 TASKDO · Built with care in India.</p>
+        <div style="display: flex; gap: 1.25rem; flex-wrap: wrap;">
+          <a href="index.html">Home</a>
+          <a href="students.html">For students</a>
+          <a href="about.html">Our Story</a>
+          <a href="admin.html">Admin Portal</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="auth.js"></script>
+  <script src="blog.js"></script>
+</body>
+
+</html>

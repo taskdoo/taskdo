@@ -4,7 +4,9 @@
  * Mobile (WhatsApp) & Email contact icons and XLS export.
  */
 (() => {
-  const API_BASE_URL = "https://taskdo-backend-production.up.railway.app/api";
+  const API_BASE_URL = ["localhost", "127.0.0.1"].includes(window.location.hostname)
+    ? "http://localhost:8080/api"
+    : "https://taskdo-backend-production.up.railway.app/api";
   const ADMIN_TOKEN_KEY = "taskdo_admin_token";
   const ADMIN_USER_KEY = "taskdo_admin_user";
 
@@ -183,7 +185,7 @@
       const hasQuery = Boolean(searchInput.value.trim());
       tableBody.innerHTML = `
         <tr>
-          <td colspan="9" class="admin-table-state">
+          <td colspan="13" class="admin-table-state">
             ${
               hasQuery
                 ? "No students match your search. Try a different phone number, email, name, or college."
@@ -245,8 +247,18 @@
             <td class="col-name"><strong>${escapeHtml(s.fullName)}</strong></td>
             <td><span class="username-chip">@${escapeHtml(s.username)}</span></td>
             <td class="col-age">${escapeHtml(s.age)}</td>
-            <td class="col-college">${escapeHtml(s.college)}</td>
+            <td class="col-college">
+              <strong>${escapeHtml(s.college)}</strong>
+              ${s.courseYear ? `<div class="admin-cell-sub">${escapeHtml(s.courseYear)}</div>` : ""}
+            </td>
             <td>${escapeHtml(s.cityArea)}</td>
+            <td class="col-wrap">${s.preferredServices ? escapeHtml(s.preferredServices) : `<span class="dash-muted">—</span>`}</td>
+            <td class="col-wrap">${s.hobbies ? escapeHtml(s.hobbies) : `<span class="dash-muted">—</span>`}</td>
+            <td class="col-wrap">${s.availability ? escapeHtml(s.availability) : `<span class="dash-muted">—</span>`}</td>
+            <td class="col-date">
+              ${s.vehicleAccess ? escapeHtml(s.vehicleAccess) : "—"}
+              ${s.hourlyRateExpectation ? `<div class="admin-cell-sub">₹${escapeHtml(s.hourlyRateExpectation)}/hr</div>` : ""}
+            </td>
             <td class="col-date">${escapeHtml(formatDate(s.createdAt))}</td>
           </tr>`;
       })
@@ -273,15 +285,26 @@
       return;
     }
     const filtered = allStudents.filter((s) =>
-      [s.phone, s.email, s.fullName, s.username, s.college, s.cityArea]
-        .some((field) => String(field || "").toLowerCase().includes(q))
+      [
+        s.phone,
+        s.email,
+        s.fullName,
+        s.username,
+        s.college,
+        s.courseYear,
+        s.cityArea,
+        s.preferredServices,
+        s.hobbies,
+        s.availability,
+        s.languages,
+      ].some((field) => String(field || "").toLowerCase().includes(q))
     );
     renderTable(filtered);
   }
 
   async function loadStudents() {
     hideAlert(dashAlert);
-    tableBody.innerHTML = `<tr><td colspan="9" class="admin-table-state">Loading registered students...</td></tr>`;
+    tableBody.innerHTML = `<tr><td colspan="13" class="admin-table-state">Loading registered students...</td></tr>`;
     try {
       const response = await apiFetch("/admin/students");
       allStudents = await response.json();
@@ -294,7 +317,7 @@
         return;
       }
       showAlert(dashAlert, err.message, "error");
-      tableBody.innerHTML = `<tr><td colspan="9" class="admin-table-state">Unable to load student records.</td></tr>`;
+      tableBody.innerHTML = `<tr><td colspan="13" class="admin-table-state">Unable to load student records.</td></tr>`;
     }
   }
 

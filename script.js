@@ -53,7 +53,7 @@ const TRANSLATIONS = {
       "Partner or collaborate with {BRAND_NAME} as a college club, housing society, community group, local business, or volunteer builder. Coming soon in India.",
     about_meta_title: "Our Story — Idea, Vision & Founder | {BRAND_NAME}",
     about_meta_description:
-      "Our Idea, Our Vision and Meet Our Founder Poonam Chouksey. TaskDo is building a trusted bridge between people who need help and college students — with elders first.",
+      "Our Mission, Our Vision and Meet Our Founder Poonam Chouksey. TaskDo is building a trusted bridge between people who need help and college students — with elders first.",
 
     // Shared header & nav
     skip_to_main: "Skip to main content",
@@ -65,17 +65,18 @@ const TRANSLATIONS = {
     nav_toggle_close_aria: "Close navigation menu",
     theme_toggle_dark: "Switch to dark mode",
     theme_toggle_light: "Switch to light mode",
-    nav_visit: "Example visit",
-    nav_help: "Our services",
+    nav_visit: "Visit",
+    nav_help: "Services",
     nav_how: "How it works",
     nav_safety: "Safety",
     nav_faq: "FAQ",
-    nav_students: "For students",
+    nav_students: "Students",
+    nav_blog: "Blog",
     nav_partners: "Partners",
-    nav_work: "Work with us",
-    nav_about: "Our Story",
+    nav_work: "Partner",
+    nav_about: "About",
     nav_home: "Home",
-    nav_waitlist: "Join waitlist",
+    nav_waitlist: "Waitlist",
     back_home: "Back to home",
 
     // Hero
@@ -484,7 +485,7 @@ const TRANSLATIONS = {
     ab_hero_accent: "with elders first.",
     ab_hero_lead:
       "TaskDo is being built to connect people who need a helping hand with college students who have time and skills to offer — guided by safety, trust, and genuine care.",
-    ab_jump_idea: "Our Idea",
+    ab_jump_idea: "Our Mission",
     ab_jump_vision: "Our Vision",
     ab_jump_founder: "Meet Our Founder",
     ab_orb_elders: "Elders first",
@@ -495,8 +496,8 @@ const TRANSLATIONS = {
     ab_orb_child: "Child",
     ab_orb_kids: "Kids",
 
-    ab_idea_badge: "Our Idea",
-    ab_idea_title: "Our Idea",
+    ab_idea_badge: "Our Mission",
+    ab_idea_title: "Our Mission",
     ab_idea_p1:
       "Everyone needs a helping hand sometimes: a child, a working parent, a woman or man with a packed schedule, or an elder living on their own.",
     ab_idea_p2:
@@ -1075,7 +1076,7 @@ const TRANSLATIONS = {
     ab_hero_accent: "बुज़ुर्गों को पहले रखते हुए।",
     ab_hero_lead:
       "TaskDo उन लोगों को जिनके पास समय और कौशल है — कॉलेज छात्रों से जोड़ने के लिए बनाया जा रहा है, सुरक्षा, भरोसे और सच्चे अपनेपन के साथ।",
-    ab_jump_idea: "हमारा विचार",
+    ab_jump_idea: "हमारा मिशन",
     ab_jump_vision: "हमारा दृष्टिकोण",
     ab_jump_founder: "संस्थापक से मिलें",
     ab_orb_elders: "बुज़ुर्ग पहले",
@@ -1086,8 +1087,8 @@ const TRANSLATIONS = {
     ab_orb_child: "बालक",
     ab_orb_kids: "बच्चे",
 
-    ab_idea_badge: "हमारा विचार",
-    ab_idea_title: "हमारा विचार",
+    ab_idea_badge: "हमारा मिशन",
+    ab_idea_title: "हमारा मिशन",
     ab_idea_p1:
       "कभी न कभी हर किसी को मदद के एक हाथ की ज़रूरत होती है: एक बच्चे को, कामकाजी माता-पिता को, व्यस्त दिनचर्या वाली महिला या पुरुष को, या अकेले रहने वाले किसी बुज़ुर्ग को।",
     ab_idea_p2:
